@@ -1,6 +1,39 @@
 {
-  "updatedAt": "2026-12-06T05:04:42.529Z",
+  "updatedAt": "2026-12-06T14:57:14.291Z",
   "jobs": [
+    {
+      "id": "wd-salesforce-External_Career_Site-JR370117",
+      "source": "Company · Salesforce",
+      "title": "Senior Software Engineer - Enterprise Knowledge",
+      "company": "Salesforce",
+      "location": "Israel - Tel Aviv",
+      "tags": [],
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Israel---Tel-Aviv/Senior-Software-Engineer---Enterprise-Knowledge_JR370117-1",
+      "description": "",
+      "date": "2026-12-06T14:57:13.786Z"
+    },
+    {
+      "id": "wd-salesforce-External_Career_Site-JR273691",
+      "source": "Company · Salesforce",
+      "title": "Account Executive - Data & Analytics",
+      "company": "Salesforce",
+      "location": "Australia - Sydney",
+      "tags": [],
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Australia---Sydney/Account-Executive_JR273691",
+      "description": "",
+      "date": "2026-12-06T14:57:13.786Z"
+    },
+    {
+      "id": "wd-salesforce-External_Career_Site-JR340412",
+      "source": "Company · Salesforce",
+      "title": "Director, Growth Multiplier (Salesforce Practice)",
+      "company": "Salesforce",
+      "location": "2 Locations",
+      "tags": [],
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Director--Delivery-Management_JR340412",
+      "description": "",
+      "date": "2026-12-06T14:57:13.786Z"
+    },
     {
       "id": "wd-salesforce-External_Career_Site-JR360044",
       "source": "Company · Salesforce",
@@ -10,7 +43,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/SVP--Experience-Strategy---Studio---Experience---Design-Org_JR360044",
       "description": "",
-      "date": "2026-12-06T05:04:41.540Z"
+      "date": "2026-12-05T14:57:13.787Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR367123",
@@ -21,7 +54,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Salesforce-Experience-Architect_JR367123",
       "description": "",
-      "date": "2026-12-06T05:04:41.541Z"
+      "date": "2026-12-05T14:57:13.787Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR361157",
@@ -32,7 +65,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Manager--Technical-Consulting--Salesforce-Lifesciences-exp-mandatory-_JR361157",
       "description": "",
-      "date": "2026-12-06T05:04:41.541Z"
+      "date": "2026-12-05T14:57:13.787Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR370480",
@@ -43,7 +76,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Director--Technical-Consulting---Life-Sciences_JR370480",
       "description": "",
-      "date": "2026-12-06T05:04:41.541Z"
+      "date": "2026-12-05T14:57:13.787Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR370485",
@@ -54,7 +87,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Business-Development-Representative_JR370485",
       "description": "",
-      "date": "2026-12-06T05:04:41.541Z"
+      "date": "2026-12-05T14:57:13.787Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR369214",
@@ -65,7 +98,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Indiana---Indianapolis/Lead-Program-Manager--Research---Insights_JR369214",
       "description": "",
-      "date": "2026-12-05T05:04:41.541Z"
+      "date": "2026-12-04T14:57:13.787Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR369959",
@@ -76,7 +109,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Success-Analyst_JR369959",
       "description": "",
-      "date": "2026-12-05T05:04:41.541Z"
+      "date": "2026-12-04T14:57:13.787Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR364980",
@@ -87,7 +120,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Canada---Toronto/Business-Development-Representative---Toronto_JR364980",
       "description": "",
-      "date": "2026-12-05T05:04:41.541Z"
+      "date": "2026-12-04T14:57:13.787Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR368732",
@@ -98,7 +131,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Sr-Manager-Technology-Risk-and-Controls---Quote-to-Cash_JR368732",
       "description": "",
-      "date": "2026-12-05T05:04:41.541Z"
+      "date": "2026-12-04T14:57:13.787Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR368731",
@@ -109,7 +142,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Sr-Manager-Technology-Risk-and-Controls---Quote-to-Cash_JR368731",
       "description": "",
-      "date": "2026-12-05T05:04:41.541Z"
+      "date": "2026-12-04T14:57:13.787Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR369871",
@@ -120,7 +153,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Research-Systems-Architect_JR369871",
       "description": "",
-      "date": "2026-12-05T05:04:41.541Z"
+      "date": "2026-12-04T14:57:13.787Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR369486",
@@ -131,7 +164,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Director--Product-Management--Core-Platform_JR369486",
       "description": "",
-      "date": "2026-12-05T05:04:41.541Z"
+      "date": "2026-12-04T14:57:13.787Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR352007",
@@ -142,7 +175,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Qualified-Success-Architect--University_JR352007",
       "description": "",
-      "date": "2026-12-05T05:04:41.541Z"
+      "date": "2026-12-04T14:57:13.787Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR370559",
@@ -153,7 +186,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/New-York---New-York/Portfolio-Delivery-Leader---Technology--Media-and-Telco--TMT-_JR370559",
       "description": "",
-      "date": "2026-12-05T05:04:41.541Z"
+      "date": "2026-12-04T14:57:13.787Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR369580",
@@ -164,7 +197,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/United-Kingdom---London/Regulated-Content-Management--Practice-Director_JR369580-1",
       "description": "",
-      "date": "2026-12-05T05:04:41.541Z"
+      "date": "2026-12-04T14:57:13.787Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR370010",
@@ -175,7 +208,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineering-LMTS_JR370010",
       "description": "",
-      "date": "2026-12-05T05:04:41.541Z"
+      "date": "2026-12-04T14:57:13.787Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR369849",
@@ -186,7 +219,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Indiana---Indianapolis/Customer-Success-Manager--Senior-Manager_JR369849",
       "description": "",
-      "date": "2026-12-05T05:04:41.541Z"
+      "date": "2026-12-04T14:57:13.787Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR369665",
@@ -197,7 +230,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Washington---Bellevue/Software-Engineering-PMTS_JR369665",
       "description": "",
-      "date": "2026-12-05T05:04:41.541Z"
+      "date": "2026-12-04T14:57:14.291Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR359263",
@@ -208,7 +241,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Virginia---Washington-DC-Metro---Remote/Sr-Agentic-Developer_JR359263",
       "description": "",
-      "date": "2026-12-05T05:04:41.541Z"
+      "date": "2026-12-04T14:57:14.291Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR370552",
@@ -219,7 +252,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Director--Performance-Analytics---Global-Field-Readiness_JR370552",
       "description": "",
-      "date": "2026-12-05T05:04:41.541Z"
+      "date": "2026-12-04T14:57:14.291Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR369872",
@@ -230,7 +263,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Principal-Software-Engineer--PMTS---Research---Insights_JR369872",
       "description": "",
-      "date": "2026-12-05T05:04:42.040Z"
+      "date": "2026-12-04T14:57:14.291Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR368538",
@@ -241,7 +274,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Washington---Bellevue/MuleSoft-Compliance-Engineer_JR368538-1",
       "description": "",
-      "date": "2026-12-05T05:04:42.040Z"
+      "date": "2026-12-04T14:57:14.291Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR370331",
@@ -252,7 +285,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineering-MTS_JR370331",
       "description": "",
-      "date": "2026-12-05T05:04:42.040Z"
+      "date": "2026-12-04T14:57:14.291Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR369873",
@@ -263,7 +296,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Sr-Director--Research-Systems---Operations_JR369873-1",
       "description": "",
-      "date": "2026-12-05T05:04:42.040Z"
+      "date": "2026-12-04T14:57:14.291Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR370548",
@@ -274,7 +307,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Ireland---Dublin/ECS-Account-Executive--Ireland-_JR370548",
       "description": "",
-      "date": "2026-12-05T05:04:42.040Z"
+      "date": "2026-12-04T14:57:14.291Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR349572",
@@ -285,7 +318,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/United-Kingdom---London/ECS-Account-Executive_JR349572-1",
       "description": "",
-      "date": "2026-12-05T05:04:42.040Z"
+      "date": "2026-12-04T14:57:14.291Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR368869",
@@ -296,7 +329,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Georgia---Atlanta/Indirect-Tax-Director_JR368869",
       "description": "",
-      "date": "2026-12-05T05:04:42.040Z"
+      "date": "2026-12-04T14:57:14.291Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR368431",
@@ -307,7 +340,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Director--Data-Quality---Trust_JR368431",
       "description": "",
-      "date": "2026-12-05T05:04:42.040Z"
+      "date": "2026-12-04T14:57:14.291Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR367801",
@@ -318,7 +351,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Brazil---Sao-Paulo/Prime-Territory-Account-Executive---Marketing-Cloud_JR367801",
       "description": "",
-      "date": "2026-12-05T05:04:42.040Z"
+      "date": "2026-12-04T14:57:14.291Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR370541",
@@ -329,7 +362,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Italy---Milan/Prime-Account-Executive---Data-Foundation_JR370541",
       "description": "",
-      "date": "2026-12-05T05:04:42.040Z"
+      "date": "2026-12-04T14:57:14.291Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR368681",
@@ -340,7 +373,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineer--Customer-Centric-Engineering_JR368681",
       "description": "",
-      "date": "2026-12-05T05:04:42.040Z"
+      "date": "2026-12-04T14:57:14.291Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR252142",
@@ -351,7 +384,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Architect_JR252142",
       "description": "",
-      "date": "2026-12-05T05:04:42.040Z"
+      "date": "2026-12-04T14:57:14.291Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR264438",
@@ -362,7 +395,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/New-York---New-York/Consumption-Lead--Data-Cloud--Marketing-Cloud-_JR264438-1",
       "description": "",
-      "date": "2026-12-05T05:04:42.040Z"
+      "date": "2026-12-04T14:57:14.291Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR370001",
@@ -373,7 +406,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Canada---Toronto/Partner-Marketing-Senior-Manager_JR370001",
       "description": "",
-      "date": "2026-12-05T05:04:42.040Z"
+      "date": "2026-12-04T14:57:14.291Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR362005",
@@ -384,7 +417,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---Remote/Senior-Product-Marketing-Manager--Sales-Enablement--Qualified-_JR362005",
       "description": "",
-      "date": "2026-12-05T05:04:42.040Z"
+      "date": "2026-12-04T14:57:14.291Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR369130",
@@ -395,7 +428,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Lead-Partner-Solution-Engineer_JR369130",
       "description": "",
-      "date": "2026-12-05T05:04:42.040Z"
+      "date": "2026-12-04T14:57:14.291Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR347430",
@@ -406,480 +439,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Illinois---Chicago/Business-Development-Associate_JR347430-1",
       "description": "",
-      "date": "2026-12-05T05:04:42.040Z"
-    },
-    {
-      "id": "wd-salesforce-External_Career_Site-JR285647",
-      "source": "Company · Salesforce",
-      "title": "Enterprise Account Executive - Canada",
-      "company": "Salesforce",
-      "location": "3 Locations",
-      "tags": [],
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Canada---Toronto/Enterprise-Account-Executive---Canada_JR285647",
-      "description": "",
-      "date": "2026-12-05T05:04:42.040Z"
-    },
-    {
-      "id": "wd-salesforce-External_Career_Site-JR361440",
-      "source": "Company · Salesforce",
-      "title": "Senior Experience Architect / Design Lead",
-      "company": "Salesforce",
-      "location": "14 Locations",
-      "tags": [],
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Illinois---Remote/Senior-Experience-Architect--Professional-Services-_JR361440-1",
-      "description": "",
-      "date": "2026-12-05T05:04:42.040Z"
-    },
-    {
-      "id": "wd-salesforce-External_Career_Site-JR370444",
-      "source": "Company · Salesforce",
-      "title": "Specialist Solution Engineer 8",
-      "company": "Salesforce",
-      "location": "United Kingdom - London",
-      "tags": [],
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/United-Kingdom---London/Specialist-Solution-Engineer-8_JR370444",
-      "description": "",
-      "date": "2026-12-05T05:04:42.040Z"
-    },
-    {
-      "id": "wd-hp-ExternalCareerSite-3164195",
-      "source": "Company · HP",
-      "title": "Print Service Desk Technical Customer Support Engineer",
-      "company": "HP",
-      "location": "Dalian, Liaoning, China",
-      "tags": [],
-      "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Dalian-Liaoning-China/Print-Service-Desk-Technical-Customer-Support-Engineer---Level-4_3164195",
-      "description": "",
-      "date": "2026-11-06T05:04:41.813Z"
-    },
-    {
-      "id": "wd-hp-ExternalCareerSite-UNI4775",
-      "source": "Company · HP",
-      "title": "Engineering Modeling & Analysis Group Intern: Thermal Fluidics Modeling",
-      "company": "HP",
-      "location": "Corvallis, Oregon, United States of America",
-      "tags": [],
-      "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Corvallis-Oregon-United-States-of-America/Engineering-Modeling---Analysis-Group-Intern--Thermal-Fluidics-Modeling_UNI4775-1",
-      "description": "",
-      "date": "2026-12-05T05:04:41.813Z"
-    },
-    {
-      "id": "wd-hp-ExternalCareerSite-3171830",
-      "source": "Company · HP",
-      "title": "Process Engineer, MEMS Manufacturing",
-      "company": "HP",
-      "location": "Corvallis, Oregon, United States of America",
-      "tags": [],
-      "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Corvallis-Oregon-United-States-of-America/Process-Engineer--MEMS-Manufacturing_3171830-1",
-      "description": "",
-      "date": "2026-12-05T05:04:41.813Z"
-    },
-    {
-      "id": "wd-hp-ExternalCareerSite-3160366",
-      "source": "Company · HP",
-      "title": "Indigo Remote Technical Specialist",
-      "company": "HP",
-      "location": "Tlaquepaque, Jalisco, Mexico",
-      "tags": [],
-      "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Tlaquepaque-Jalisco-Mexico/Indigo-Remote-Support-Engineer_3160366-1",
-      "description": "",
-      "date": "2026-12-05T05:04:41.813Z"
-    },
-    {
-      "id": "wd-hp-ExternalCareerSite-3170277",
-      "source": "Company · HP",
-      "title": "Presales Solution Engineer - Edge AI",
-      "company": "HP",
-      "location": "3 Locations",
-      "tags": [],
-      "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/All-Cities-Georgia-United-States-of-America/Presales-Solution-Engineer---Edge-AI_3170277-1",
-      "description": "",
-      "date": "2026-12-05T05:04:41.813Z"
-    },
-    {
-      "id": "wd-hp-ExternalCareerSite-3169772",
-      "source": "Company · HP",
-      "title": "Principal Data Scientist",
-      "company": "HP",
-      "location": "Austin, Texas, United States of America",
-      "tags": [],
-      "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Austin-Texas-United-States-of-America/Principal-Data-Scientist_3169772",
-      "description": "",
-      "date": "2026-12-05T05:04:41.813Z"
-    },
-    {
-      "id": "wd-hp-ExternalCareerSite-3171458",
-      "source": "Company · HP",
-      "title": "PC Retail Sales Representation",
-      "company": "HP",
-      "location": "3 Locations",
-      "tags": [],
-      "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/All-Cities-Florida-United-States-of-America/PC-Retail-Sales-Representation_3171458-1",
-      "description": "",
-      "date": "2026-12-05T05:04:41.813Z"
-    },
-    {
-      "id": "wd-hp-ExternalCareerSite-3171369",
-      "source": "Company · HP",
-      "title": "Business Strategy Manager",
-      "company": "HP",
-      "location": "2 Locations",
-      "tags": [],
-      "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Palo-Alto-California-United-States-of-America/Business-Strategy-Manager_3171369",
-      "description": "",
-      "date": "2026-12-05T05:04:41.813Z"
-    },
-    {
-      "id": "wd-hp-ExternalCareerSite-3169271",
-      "source": "Company · HP",
-      "title": "Executive Assistant, SVP Deputy General Counsel",
-      "company": "HP",
-      "location": "2 Locations",
-      "tags": [],
-      "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Spring-Texas-United-States-of-America/Executive-Assistant--SVP-Deputy-General-Counsel_3169271-1",
-      "description": "",
-      "date": "2026-12-05T05:04:41.813Z"
-    },
-    {
-      "id": "wd-hp-ExternalCareerSite-3168573",
-      "source": "Company · HP",
-      "title": "Operational Account Management",
-      "company": "HP",
-      "location": "Alpharetta, Georgia, United States of America",
-      "tags": [],
-      "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Alpharetta-Georgia-United-States-of-America/Operational-Account-Management_3168573-2",
-      "description": "",
-      "date": "2026-12-05T05:04:41.813Z"
-    },
-    {
-      "id": "wd-hp-ExternalCareerSite-3170685",
-      "source": "Company · HP",
-      "title": "PWP Field Service Tech",
-      "company": "HP",
-      "location": "All Cities, Michigan, United States of America",
-      "tags": [],
-      "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/All-Cities-Michigan-United-States-of-America/PWP-Field-Service-Tech_3170685-1",
-      "description": "",
-      "date": "2026-12-05T05:04:41.813Z"
-    },
-    {
-      "id": "wd-hp-ExternalCareerSite-3171235",
-      "source": "Company · HP",
-      "title": "End User And Country Director Sweden",
-      "company": "HP",
-      "location": "Stockholm - Solna, Stockholm County, Sweden",
-      "tags": [],
-      "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Stockholm---Solna-Stockholm-County-Sweden/End-User-And-Country-Director-Sweden_3171235-2",
-      "description": "",
-      "date": "2026-12-05T05:04:41.813Z"
-    },
-    {
-      "id": "wd-hp-ExternalCareerSite-3171410",
-      "source": "Company · HP",
-      "title": "Inside Sales Account Representative",
-      "company": "HP",
-      "location": "2 Locations",
-      "tags": [],
-      "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Rio-Rancho-New-Mexico-United-States-of-America/Inside-Sales-Account-Representative_3171410",
-      "description": "",
-      "date": "2026-12-05T05:04:41.813Z"
-    },
-    {
-      "id": "wd-hp-ExternalCareerSite-3171646",
-      "source": "Company · HP",
-      "title": "Pre-Sales Technical Consultant - HP Print",
-      "company": "HP",
-      "location": "2 Locations",
-      "tags": [],
-      "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/All-Cities-Michigan-United-States-of-America/Pre-Sales-Technical-Consultant---HP-Print_3171646-1",
-      "description": "",
-      "date": "2026-12-05T05:04:41.813Z"
-    },
-    {
-      "id": "wd-hp-ExternalCareerSite-3171404",
-      "source": "Company · HP",
-      "title": "Personal Systems Engineering Internship",
-      "company": "HP",
-      "location": "Spring, Texas, United States of America",
-      "tags": [],
-      "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Spring-Texas-United-States-of-America/Personal-Systems-Engineering-Internship_3171404-1",
-      "description": "",
-      "date": "2026-12-05T05:04:41.813Z"
-    },
-    {
-      "id": "wd-hp-ExternalCareerSite-JET0273",
-      "source": "Company · HP",
-      "title": "Inside Account Executive (iAE)",
-      "company": "HP",
-      "location": "Rio Rancho, New Mexico, United States of America",
-      "tags": [],
-      "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Rio-Rancho-New-Mexico-United-States-of-America/Inside-Account-Executive--iAE-_JET0273-1",
-      "description": "",
-      "date": "2026-12-05T05:04:41.813Z"
-    },
-    {
-      "id": "wd-hp-ExternalCareerSite-3165100",
-      "source": "Company · HP",
-      "title": "Financial Analyst",
-      "company": "HP",
-      "location": "Tlaquepaque, Jalisco, Mexico",
-      "tags": [],
-      "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Tlaquepaque-Jalisco-Mexico/Financial-Analyst_3165100-2",
-      "description": "",
-      "date": "2026-12-05T05:04:41.813Z"
-    },
-    {
-      "id": "wd-hp-ExternalCareerSite-3170913",
-      "source": "Company · HP",
-      "title": "Service Operations Analyst & Quote Representative",
-      "company": "HP",
-      "location": "Bengaluru, Karnataka, India",
-      "tags": [],
-      "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karnataka-India/Service-Operations-Analyst---Quote-Representative_3170913-1",
-      "description": "",
-      "date": "2026-12-05T05:04:41.813Z"
-    },
-    {
-      "id": "wd-hp-ExternalCareerSite-3171596",
-      "source": "Company · HP",
-      "title": "Finance Costing COE Data & Transformation Lead",
-      "company": "HP",
-      "location": "Bengaluru, Karnataka, India",
-      "tags": [],
-      "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karnataka-India/Finance-Costing-COE-Data---Transformation-Lead_3171596-1",
-      "description": "",
-      "date": "2026-12-05T05:04:41.813Z"
-    },
-    {
-      "id": "wd-hp-ExternalCareerSite-3167556",
-      "source": "Company · HP",
-      "title": "Supply Chain Business Operations Manager (Chonburi Based)",
-      "company": "HP",
-      "location": "T.Nongchak  A.Ban Bueng, Chon Buri, Thailand",
-      "tags": [],
-      "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/TNongchak--ABan-Bueng-Chon-Buri-Thailand/Supply-Chain-Business-Operations-Manager--Samut-Prakan-Based-_3167556-1",
-      "description": "",
-      "date": "2026-12-05T05:04:41.813Z"
-    },
-    {
-      "id": "wd-hp-ExternalCareerSite-3165324",
-      "source": "Company · HP",
-      "title": "Desktop Support Associate",
-      "company": "HP",
-      "location": "2 Locations",
-      "tags": [],
-      "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Pune-Maharashtra-India/Desktop-Support-Engineer_3165324-1",
-      "description": "",
-      "date": "2026-12-05T05:04:42.529Z"
-    },
-    {
-      "id": "wd-hp-ExternalCareerSite-3168323",
-      "source": "Company · HP",
-      "title": "Contra Financial Analyst EMEA (m/f)",
-      "company": "HP",
-      "location": "2 Locations",
-      "tags": [],
-      "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Wroclaw-Lower-Silesian-Poland/Contra-Financial-Analyst-EMEA--m-f-_3168323-1",
-      "description": "",
-      "date": "2026-12-05T05:04:42.529Z"
-    },
-    {
-      "id": "wd-hp-ExternalCareerSite-3169164",
-      "source": "Company · HP",
-      "title": "College Intern - Technical",
-      "company": "HP",
-      "location": "4 Locations",
-      "tags": [],
-      "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karnataka-India/College-Intern---Technical_3169164-1",
-      "description": "",
-      "date": "2026-12-04T05:04:42.529Z"
-    },
-    {
-      "id": "wd-hp-ExternalCareerSite-3164246",
-      "source": "Company · HP",
-      "title": "HR Global Services Specialist for Türkiye and Greece",
-      "company": "HP",
-      "location": "2 Locations",
-      "tags": [],
-      "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Athens-Attiki-Greece/HR-Global-Services-Advisor-for-Trkiye-and-Greece_3164246-2",
-      "description": "",
-      "date": "2026-12-04T05:04:42.529Z"
-    },
-    {
-      "id": "wd-hp-ExternalCareerSite-3171169",
-      "source": "Company · HP",
-      "title": "ECモール運営担当(Amazon・楽天などの販売促進)",
-      "company": "HP",
-      "location": "Tokyo, Tokyo, Japan",
-      "tags": [],
-      "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Tokyo-Tokyo-Japan/EC-Amazon--_3171169-3",
-      "description": "",
-      "date": "2026-12-04T05:04:42.529Z"
-    },
-    {
-      "id": "wd-hp-ExternalCareerSite-3170839",
-      "source": "Company · HP",
-      "title": "Customer program manager & PMO",
-      "company": "HP",
-      "location": "Shanghai, Shanghai, China",
-      "tags": [],
-      "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Shanghai-Shanghai-China/Customer-program-manager---PMO_3170839-1",
-      "description": "",
-      "date": "2026-12-04T05:04:42.529Z"
-    },
-    {
-      "id": "wd-hp-ExternalCareerSite-3157745",
-      "source": "Company · HP",
-      "title": "Partner Business Specialist",
-      "company": "HP",
-      "location": "Mumbai, Maharashtra, India",
-      "tags": [],
-      "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Mumbai-Maharashtra-India/Partner-Business-Specialist---Print_3157745-1",
-      "description": "",
-      "date": "2026-12-04T05:04:42.529Z"
-    },
-    {
-      "id": "wd-hp-ExternalCareerSite-3165250",
-      "source": "Company · HP",
-      "title": "Worldwide Global Business Unit Home Hardware Portfolio Analyst",
-      "company": "HP",
-      "location": "2 Locations",
-      "tags": [],
-      "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Tlaquepaque-Jalisco-Mexico/Worldwide-Global-Business-Unit-Home-Hardware-Portfolio-Analyst_3165250-1",
-      "description": "",
-      "date": "2026-12-04T05:04:42.529Z"
-    },
-    {
-      "id": "wd-hp-ExternalCareerSite-3169917",
-      "source": "Company · HP",
-      "title": "MEMS Wafer Fab G5 KKM Process Engineer",
-      "company": "HP",
-      "location": "Singapore, South West, Singapore",
-      "tags": [],
-      "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Singapore-South-West-Singapore/MEMS-Wafer-Fab-G5-KKM-Process-Engineer_3169917-2",
-      "description": "",
-      "date": "2026-12-04T05:04:42.529Z"
-    },
-    {
-      "id": "wd-hp-ExternalCareerSite-3167951",
-      "source": "Company · HP",
-      "title": "China Cloud Technical Marketing Engineer",
-      "company": "HP",
-      "location": "Shanghai, Shanghai, China",
-      "tags": [],
-      "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Shanghai-Shanghai-China/China-Cloud-Technical-Marketing-Engineer_3167951-1",
-      "description": "",
-      "date": "2026-12-04T05:04:42.529Z"
-    },
-    {
-      "id": "wd-hp-ExternalCareerSite-3168142",
-      "source": "Company · HP",
-      "title": "Software and Engineering Intern Roles - Imaging and Print",
-      "company": "HP",
-      "location": "Corvallis, Oregon, United States of America",
-      "tags": [],
-      "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Corvallis-Oregon-United-States-of-America/Software-and-Engineering-Intern-Roles---Imaging-and-Print_3168142-1",
-      "description": "",
-      "date": "2026-12-04T05:04:42.529Z"
-    },
-    {
-      "id": "wd-hp-ExternalCareerSite-3167415",
-      "source": "Company · HP",
-      "title": "Page Wide Industrial Remote Service Engineer",
-      "company": "HP",
-      "location": "2 Locations",
-      "tags": [],
-      "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Corvallis-Oregon-United-States-of-America/Page-Wide-Industrial-Remote-Service-Engineer_3167415-1",
-      "description": "",
-      "date": "2026-12-04T05:04:42.529Z"
-    },
-    {
-      "id": "wd-hp-ExternalCareerSite-3171464",
-      "source": "Company · HP",
-      "title": "Advanced Compute and Solutions Program Manager",
-      "company": "HP",
-      "location": "2 Locations",
-      "tags": [],
-      "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Fort-Collins-Colorado-United-States-of-America/Advanced-Compute-and-Solutions-Program-Manager_3171464-1",
-      "description": "",
-      "date": "2026-12-04T05:04:42.529Z"
-    },
-    {
-      "id": "wd-hp-ExternalCareerSite-3168677",
-      "source": "Company · HP",
-      "title": "Customer Lifecycle Manager",
-      "company": "HP",
-      "location": "Vancouver, Washington, United States of America",
-      "tags": [],
-      "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Vancouver-Washington-United-States-of-America/Customer-Lifecycle-Manager_3168677-1",
-      "description": "",
-      "date": "2026-12-04T05:04:42.529Z"
-    },
-    {
-      "id": "wd-hp-ExternalCareerSite-3170505",
-      "source": "Company · HP",
-      "title": "Field Technical Support",
-      "company": "HP",
-      "location": "All Cities, Illinois, United States of America",
-      "tags": [],
-      "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/All-Cities-Illinois-United-States-of-America/Field-Technical-Support_3170505-1",
-      "description": "",
-      "date": "2026-12-04T05:04:42.529Z"
-    },
-    {
-      "id": "wd-hp-ExternalCareerSite-3169521",
-      "source": "Company · HP",
-      "title": "Technology Services Category Manager",
-      "company": "HP",
-      "location": "Tlaquepaque, Jalisco, Mexico",
-      "tags": [],
-      "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Tlaquepaque-Jalisco-Mexico/Technology-Services-Category-Manager_3169521-1",
-      "description": "",
-      "date": "2026-12-04T05:04:42.529Z"
-    },
-    {
-      "id": "wd-hp-ExternalCareerSite-UNI4756",
-      "source": "Company · HP",
-      "title": "Product Marketing / Portfolio Strategy Intern : Insight & Strategy (Agentic AI Focus)",
-      "company": "HP",
-      "location": "Spring, Texas, United States of America",
-      "tags": [],
-      "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Spring-Texas-United-States-of-America/Quality-Engineering-Intern_UNI4756-1",
-      "description": "",
-      "date": "2026-12-04T05:04:42.529Z"
-    },
-    {
-      "id": "wd-hp-ExternalCareerSite-3170591",
-      "source": "Company · HP",
-      "title": "Enterprise Account Manager, HP Additive Manufacturing",
-      "company": "HP",
-      "location": "All Cities, California, United States of America",
-      "tags": [],
-      "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/All-Cities-California-United-States-of-America/Enterprise-Account-Manager--HP-Additive-Manufacturing_3170591-1",
-      "description": "",
-      "date": "2026-12-04T05:04:42.529Z"
-    },
-    {
-      "id": "wd-hp-ExternalCareerSite-JET0108",
-      "source": "Company · HP",
-      "title": "Inside Sales Rep (ISR)",
-      "company": "HP",
-      "location": "Rio Rancho, New Mexico, United States of America",
-      "tags": [],
-      "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Rio-Rancho-New-Mexico-United-States-of-America/Inside-Sales-Rep--ISR-_JET0108-1",
-      "description": "",
-      "date": "2026-12-04T05:04:42.529Z"
-    },
-    {
-      "id": "wd-hp-ExternalCareerSite-3162299",
-      "source": "Company · HP",
-      "title": "HP Indigo Field Service Engineer",
-      "company": "HP",
-      "location": "All Cities, California, United States of America",
-      "tags": [],
-      "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/All-Cities-California-United-States-of-America/HP-Indigo-Field-Service-Engineer_3162299-1",
-      "description": "",
-      "date": "2026-12-04T05:04:42.529Z"
+      "date": "2026-12-04T14:57:14.291Z"
     }
   ]
 }
