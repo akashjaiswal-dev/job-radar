@@ -1,6 +1,258 @@
 {
-  "updatedAt": "2026-12-16T05:26:25.401Z",
+  "updatedAt": "2026-12-16T16:31:38.945Z",
   "jobs": [
+    {
+      "id": "wd-salesforce-External_Career_Site-JR371691",
+      "source": "Company · Salesforce",
+      "title": "Named Account Executive - State Government",
+      "company": "Salesforce",
+      "location": "2 Locations",
+      "tags": [],
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Mississippi---Remote/Named-Account-Executive---State-Government_JR371691",
+      "description": "",
+      "date": "2026-12-16T16:31:38.213Z"
+    },
+    {
+      "id": "wd-salesforce-External_Career_Site-JR359638",
+      "source": "Company · Salesforce",
+      "title": "Summer 2027 Intern - Finance Operations Associate",
+      "company": "Salesforce",
+      "location": "2 Locations",
+      "tags": [],
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Indiana---Indianapolis/Summer-2027-Intern---Finance-Operations-Associate_JR359638-2",
+      "description": "",
+      "date": "2026-12-16T16:31:38.213Z"
+    },
+    {
+      "id": "wd-salesforce-External_Career_Site-JR368053",
+      "source": "Company · Salesforce",
+      "title": "Director  Strategy & Programs",
+      "company": "Salesforce",
+      "location": "India - Bangalore",
+      "tags": [],
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Director--Strategy---Programs_JR368053",
+      "description": "",
+      "date": "2026-12-16T16:31:38.213Z"
+    },
+    {
+      "id": "wd-salesforce-External_Career_Site-JR370159",
+      "source": "Company · Salesforce",
+      "title": "Analyst, Federal Affairs",
+      "company": "Salesforce",
+      "location": "District of Columbia - Washington",
+      "tags": [],
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/District-of-Columbia---Washington/Analyst--Federal-Affairs_JR370159",
+      "description": "",
+      "date": "2026-12-16T16:31:38.213Z"
+    },
+    {
+      "id": "wd-salesforce-External_Career_Site-JR372564",
+      "source": "Company · Salesforce",
+      "title": "Associate Marketing Ops Manager",
+      "company": "Salesforce",
+      "location": "California - Palo Alto",
+      "tags": [],
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---Palo-Alto/Associate-Marketing-Ops-Manager_JR372564",
+      "description": "",
+      "date": "2026-12-16T16:31:38.213Z"
+    },
+    {
+      "id": "wd-salesforce-External_Career_Site-JR370401",
+      "source": "Company · Salesforce",
+      "title": "Experimentation Developer, Lead",
+      "company": "Salesforce",
+      "location": "Mexico - Mexico City",
+      "tags": [],
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Mexico---Mexico-City/Experimentation-Developer--Lead_JR370401",
+      "description": "",
+      "date": "2026-12-16T16:31:38.213Z"
+    },
+    {
+      "id": "wd-salesforce-External_Career_Site-JR368529",
+      "source": "Company · Salesforce",
+      "title": "Senior Manager, Workplace Services",
+      "company": "Salesforce",
+      "location": "New York - New York",
+      "tags": [],
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/New-York---New-York/Senior-Manager--Workplace-Services_JR368529",
+      "description": "",
+      "date": "2026-12-16T16:31:38.213Z"
+    },
+    {
+      "id": "wd-salesforce-External_Career_Site-JR372354",
+      "source": "Company · Salesforce",
+      "title": "Senior Account Solution Engineer",
+      "company": "Salesforce",
+      "location": "Italy - Milan",
+      "tags": [],
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Italy---Milan/Senior-Account-Solution-Engineer_JR372354",
+      "description": "",
+      "date": "2026-12-16T16:31:38.213Z"
+    },
+    {
+      "id": "wd-salesforce-External_Career_Site-JR371580",
+      "source": "Company · Salesforce",
+      "title": "Credit & Collections Analyst",
+      "company": "Salesforce",
+      "location": "Netherlands - Amsterdam",
+      "tags": [],
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Netherlands---Amsterdam/Credit---Collections-Analyst_JR371580",
+      "description": "",
+      "date": "2026-12-16T16:31:38.213Z"
+    },
+    {
+      "id": "wd-salesforce-External_Career_Site-JR370615",
+      "source": "Company · Salesforce",
+      "title": "Associate Technical Support Engineer — Cloud Success (multilingual)",
+      "company": "Salesforce",
+      "location": "Ireland - Dublin",
+      "tags": [],
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Ireland---Dublin/Associate-Technical-Support-Engineer---Cloud-Success--multilingual-_JR370615",
+      "description": "",
+      "date": "2026-12-16T16:31:38.213Z"
+    },
+    {
+      "id": "wd-salesforce-External_Career_Site-JR372193",
+      "source": "Company · Salesforce",
+      "title": "Data Analyst Interns",
+      "company": "Salesforce",
+      "location": "France - Paris",
+      "tags": [],
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/France---Paris/Data-Analyst-Interns_JR372193",
+      "description": "",
+      "date": "2026-12-16T16:31:38.213Z"
+    },
+    {
+      "id": "wd-salesforce-External_Career_Site-JR368325",
+      "source": "Company · Salesforce",
+      "company": "Salesforce",
+      "location": "See listing",
+      "tags": [],
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Siteundefined",
+      "description": "",
+      "date": "2026-12-16T16:31:38.213Z"
+    },
+    {
+      "id": "wd-salesforce-External_Career_Site-JR371746",
+      "source": "Company · Salesforce",
+      "title": "Sr. Account Executive - Finland",
+      "company": "Salesforce",
+      "location": "Finland - Espoo",
+      "tags": [],
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Finland---Espoo/Named-Account-Executive_JR371746",
+      "description": "",
+      "date": "2026-12-16T16:31:38.213Z"
+    },
+    {
+      "id": "wd-salesforce-External_Career_Site-JR371843",
+      "source": "Company · Salesforce",
+      "title": "Named Account Executive - TTH, Aviation",
+      "company": "Salesforce",
+      "location": "India - Gurgaon",
+      "tags": [],
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Gurgaon/Named-Account-Executive---TTH--Aviation_JR371843",
+      "description": "",
+      "date": "2026-12-16T16:31:38.213Z"
+    },
+    {
+      "id": "wd-salesforce-External_Career_Site-JR358253",
+      "source": "Company · Salesforce",
+      "title": "Forward Deployed Engineer",
+      "company": "Salesforce",
+      "location": "Spain - Madrid",
+      "tags": [],
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Spain---Madrid/Forward-Deployed-Engineer---Voice_JR358253",
+      "description": "",
+      "date": "2026-12-16T16:31:38.213Z"
+    },
+    {
+      "id": "wd-salesforce-External_Career_Site-JR368588",
+      "source": "Company · Salesforce",
+      "title": "Software Engineering PMTS (NodeJs, Javascript, Distributed Systems)",
+      "company": "Salesforce",
+      "location": "India - Hyderabad",
+      "tags": [],
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Software-Engineering-PMTS--Full-Stack-_JR368588-1",
+      "description": "",
+      "date": "2026-12-16T16:31:38.213Z"
+    },
+    {
+      "id": "wd-salesforce-External_Career_Site-JR338174",
+      "source": "Company · Salesforce",
+      "title": "Software Engineering LMTS - Backend Distributed Systems",
+      "company": "Salesforce",
+      "location": "2 Locations",
+      "tags": [],
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Software-Engineering-LMTS_JR338174",
+      "description": "",
+      "date": "2026-12-16T16:31:38.213Z"
+    },
+    {
+      "id": "wd-salesforce-External_Career_Site-JR372488",
+      "source": "Company · Salesforce",
+      "title": "Sr. Account Executive - Finland",
+      "company": "Salesforce",
+      "location": "Finland - Espoo",
+      "tags": [],
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Finland---Espoo/Sr-Account-Executive---Finland_JR372488",
+      "description": "",
+      "date": "2026-12-16T16:31:38.213Z"
+    },
+    {
+      "id": "wd-salesforce-External_Career_Site-JR368161",
+      "source": "Company · Salesforce",
+      "title": "Sales Development Representative (Taiwan Market)",
+      "company": "Salesforce",
+      "location": "Taiwan - Remote",
+      "tags": [],
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Taiwan---Remote/Sales-Development-Representative--Taiwan-Market-_JR368161",
+      "description": "",
+      "date": "2026-12-16T16:31:38.213Z"
+    },
+    {
+      "id": "wd-salesforce-External_Career_Site-JR370093",
+      "source": "Company · Salesforce",
+      "title": "Field Marketing Analyst",
+      "company": "Salesforce",
+      "location": "France - Paris",
+      "tags": [],
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/France---Paris/Field-Marketing-Analyst_JR370093-1",
+      "description": "",
+      "date": "2026-12-16T16:31:38.213Z"
+    },
+    {
+      "id": "wd-salesforce-External_Career_Site-JR370384",
+      "source": "Company · Salesforce",
+      "title": "Senior Motion Designer",
+      "company": "Salesforce",
+      "location": "2 Locations",
+      "tags": [],
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Senior-Motion-Designer_JR370384",
+      "description": "",
+      "date": "2026-12-16T16:31:38.945Z"
+    },
+    {
+      "id": "wd-salesforce-External_Career_Site-JR368953",
+      "source": "Company · Salesforce",
+      "title": "Data Scientist - MTS",
+      "company": "Salesforce",
+      "location": "2 Locations",
+      "tags": [],
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Washington---Bellevue/Member-of-Technical-Staff--Data-Science-Engineering_JR368953",
+      "description": "",
+      "date": "2026-12-15T16:31:38.945Z"
+    },
+    {
+      "id": "wd-salesforce-External_Career_Site-JR364993",
+      "source": "Company · Salesforce",
+      "title": "Public Sector Account Executive",
+      "company": "Salesforce",
+      "location": "2 Locations",
+      "tags": [],
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Australia---Sydney/Public-Sector-Account-Executive_JR364993",
+      "description": "",
+      "date": "2026-12-16T16:31:38.945Z"
+    },
     {
       "id": "wd-salesforce-External_Career_Site-JR372173",
       "source": "Company · Salesforce",
@@ -10,7 +262,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Director--Technical-Consulting--AI---Data_JR372173",
       "description": "",
-      "date": "2026-12-16T05:26:24.823Z"
+      "date": "2026-12-16T16:31:38.945Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR368314",
@@ -21,7 +273,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/LMTS---Lead-AI-ML-Engineer--LLM-Post-Training-_JR368314",
       "description": "",
-      "date": "2026-12-16T05:26:24.823Z"
+      "date": "2026-12-16T16:31:38.945Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR365355",
@@ -32,7 +284,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Customer-Success-Manager--Tableau-Exp-Mandatory--AMER-Shift_JR365355",
       "description": "",
-      "date": "2026-12-16T05:26:24.823Z"
+      "date": "2026-12-16T16:31:38.945Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR307116",
@@ -43,7 +295,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Software-Engineering-AMTS_JR307116",
       "description": "",
-      "date": "2026-12-16T05:26:24.823Z"
+      "date": "2026-12-16T16:31:38.945Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR370327",
@@ -54,7 +306,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Australia---Sydney/Customer-Success-Manager_JR370327",
       "description": "",
-      "date": "2026-12-16T05:26:24.823Z"
+      "date": "2026-12-16T16:31:38.945Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR368687",
@@ -65,7 +317,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineer-Infrastructure-and-Distributed-Systems_JR368687",
       "description": "",
-      "date": "2026-12-16T05:26:24.823Z"
+      "date": "2026-12-15T16:31:38.945Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR368681",
@@ -76,7 +328,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineer--Customer-Centric-Engineering_JR368681",
       "description": "",
-      "date": "2026-12-16T05:26:24.823Z"
+      "date": "2026-12-15T16:31:38.945Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR361790",
@@ -87,7 +339,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Ontario---Remote/Account-Executive--Data---Canadian-Federal-Government_JR361790",
       "description": "",
-      "date": "2026-12-16T05:26:24.823Z"
+      "date": "2026-12-15T16:31:38.945Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR370690",
@@ -98,7 +350,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Washington---Bellevue/Product-Security-Architect_JR370690",
       "description": "",
-      "date": "2026-12-16T05:26:24.823Z"
+      "date": "2026-12-15T16:31:38.945Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR369201",
@@ -109,7 +361,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Sr-Director-Product-Design---Messaging_JR369201-1",
       "description": "",
-      "date": "2026-12-16T05:26:24.823Z"
+      "date": "2026-12-15T16:31:38.945Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR367874",
@@ -120,7 +372,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Argentina---Buenos-Aires/Customer-Success-Manager--Senior-Manager_JR367874",
       "description": "",
-      "date": "2026-12-16T05:26:24.823Z"
+      "date": "2026-12-15T16:31:38.945Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR367464",
@@ -131,7 +383,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/District-of-Columbia---Washington/Customer-Success-Manager---Public-Sector--MuleSoft-_JR367464-1",
       "description": "",
-      "date": "2026-12-16T05:26:24.823Z"
+      "date": "2026-12-15T16:31:38.945Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR370514",
@@ -142,7 +394,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/New-York---New-York/Enterprise-Account-Executive---Apromore---Regrello_JR370514",
       "description": "",
-      "date": "2026-12-16T05:26:24.823Z"
+      "date": "2026-12-15T16:31:38.945Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR371766",
@@ -153,7 +405,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Account-Executive---Contentful_JR371766",
       "description": "",
-      "date": "2026-12-16T05:26:24.823Z"
+      "date": "2026-12-15T16:31:38.945Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR366826",
@@ -164,7 +416,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Virginia---Mclean/Network-Engineer_JR366826",
       "description": "",
-      "date": "2026-12-16T05:26:24.823Z"
+      "date": "2026-12-15T16:31:38.945Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR369665",
@@ -175,7 +427,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Washington---Bellevue/Software-Engineering-PMTS_JR369665",
       "description": "",
-      "date": "2026-12-16T05:26:24.823Z"
+      "date": "2026-12-15T16:31:38.945Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR367985",
@@ -186,260 +438,227 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Indiana---Indianapolis/Success-Architect_JR367985",
       "description": "",
-      "date": "2026-12-16T05:26:24.823Z"
+      "date": "2026-12-15T16:31:38.945Z"
     },
     {
-      "id": "wd-salesforce-External_Career_Site-JR370382",
-      "source": "Company · Salesforce",
-      "title": "Senior Marketing Designer",
-      "company": "Salesforce",
-      "location": "California - Remote",
+      "id": "wd-adobe-external_experienced-R174064",
+      "source": "Company · Adobe",
+      "title": "Senior Director, Solution Consulting, Asia ",
+      "company": "Adobe",
+      "location": "Singapore",
       "tags": [],
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---Remote/Senior-Marketing-Designer_JR370382",
+      "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Singapore/Senior-Director--Solution-Consulting--Asia-_R174064",
       "description": "",
-      "date": "2026-12-16T05:26:24.823Z"
+      "date": "2026-12-15T16:31:38.315Z"
     },
     {
-      "id": "wd-salesforce-External_Career_Site-JR372474",
-      "source": "Company · Salesforce",
-      "title": "Account Solution Engineer",
-      "company": "Salesforce",
-      "location": "4 Locations",
+      "id": "wd-adobe-external_experienced-R171055",
+      "source": "Company · Adobe",
+      "title": "Adobe Customer Value and Experience Account Executive - Public Sector",
+      "company": "Adobe",
+      "location": "McLean",
       "tags": [],
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---Remote/Account-Solution-Engineer_JR372474",
+      "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/McLean/Adobe-Customer-Solutions--ACS--Account-Executive---Public-Sector_R171055",
       "description": "",
-      "date": "2026-12-16T05:26:24.823Z"
+      "date": "2026-12-10T16:31:38.315Z"
     },
     {
-      "id": "wd-salesforce-External_Career_Site-JR372314",
-      "source": "Company · Salesforce",
-      "title": "Enagement Manager",
-      "company": "Salesforce",
-      "location": "New York - New York",
+      "id": "wd-adobe-external_experienced-R173837",
+      "source": "Company · Adobe",
+      "title": "Internal Product Manager 3",
+      "company": "Adobe",
+      "location": "San Jose",
       "tags": [],
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/New-York---New-York/Enagement-Manager_JR372314",
+      "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/Internal-Product-Manager-3_R173837",
       "description": "",
-      "date": "2026-12-16T05:26:24.823Z"
+      "date": "2026-12-10T16:31:38.315Z"
     },
     {
-      "id": "wd-salesforce-External_Career_Site-JR372486",
-      "source": "Company · Salesforce",
-      "title": "VP, AMERS Sales Hub Leader",
-      "company": "Salesforce",
-      "location": "6 Locations",
+      "id": "wd-adobe-external_experienced-R173852",
+      "source": "Company · Adobe",
+      "title": "Production Service Engineer 3",
+      "company": "Adobe",
+      "location": "San Jose",
       "tags": [],
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/VP--AMERS-Sales-Hub-Leader_JR372486",
+      "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/Production-Service-Engineer-3_R173852",
       "description": "",
-      "date": "2026-12-16T05:26:25.401Z"
+      "date": "2026-12-10T16:31:38.315Z"
     },
     {
-      "id": "wd-salesforce-External_Career_Site-JR371316",
-      "source": "Company · Salesforce",
-      "title": "Director, Revenue Analytics & Infrastructure",
-      "company": "Salesforce",
-      "location": "California - San Francisco",
+      "id": "wd-adobe-external_experienced-R173917",
+      "source": "Company · Adobe",
+      "title": "Sales & Solutions Specialist",
+      "company": "Adobe",
+      "location": "Remote India",
       "tags": [],
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Director--Revenue-Analytics---Infrastructure_JR371316",
+      "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Remote-India/Sales---Solutions-Specialist_R173917",
       "description": "",
-      "date": "2026-12-16T05:26:25.401Z"
+      "date": "2026-12-09T16:31:38.315Z"
     },
     {
-      "id": "wd-salesforce-External_Career_Site-JR360234",
-      "source": "Company · Salesforce",
-      "title": "Expert Agent Builder, Forward Deployed Engineering",
-      "company": "Salesforce",
-      "location": "California - San Francisco",
-      "tags": [],
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Expert-Agent-Builder--Forward-Deployed-Engineering_JR360234",
-      "description": "",
-      "date": "2026-12-16T05:26:25.401Z"
-    },
-    {
-      "id": "wd-salesforce-External_Career_Site-JR365133",
-      "source": "Company · Salesforce",
-      "title": "Staff & Senior Staff Software Engineer, Data Platform - Slack",
-      "company": "Salesforce",
-      "location": "4 Locations",
-      "tags": [],
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Staff---Senior-Staff-Data-Platform-Engineer---Slack_JR365133-1",
-      "description": "",
-      "date": "2026-12-16T05:26:25.401Z"
-    },
-    {
-      "id": "wd-salesforce-External_Career_Site-JR372224",
-      "source": "Company · Salesforce",
-      "title": "Principal Solution Engineer - KSA",
-      "company": "Salesforce",
-      "location": "Saudi Arabia - Riyadh",
-      "tags": [],
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Saudi-Arabia---Riyadh/Principal-Solution-Engineer---KSA_JR372224",
-      "description": "",
-      "date": "2026-12-16T05:26:25.401Z"
-    },
-    {
-      "id": "wd-salesforce-External_Career_Site-JR369941",
-      "source": "Company · Salesforce",
-      "title": "Customer Success Manager (Own from Salesforce)",
-      "company": "Salesforce",
-      "location": "6 Locations",
-      "tags": [],
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Illinois---Chicago/Customer-Success-Manager--Own-from-Salesforce-_JR369941",
-      "description": "",
-      "date": "2026-12-16T05:26:25.401Z"
-    },
-    {
-      "id": "wd-salesforce-External_Career_Site-JR361721",
-      "source": "Company · Salesforce",
-      "title": "VP, Security Engineering - Slack",
-      "company": "Salesforce",
-      "location": "7 Locations",
-      "tags": [],
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Senior-Director--Security-Engineering---Slack_JR361721-2",
-      "description": "",
-      "date": "2026-12-16T05:26:25.401Z"
-    },
-    {
-      "id": "wd-salesforce-External_Career_Site-JR370494",
-      "source": "Company · Salesforce",
-      "title": "Senior Manager, Financial Planning & Analysis",
-      "company": "Salesforce",
-      "location": "California - San Francisco",
-      "tags": [],
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Senior-Manager--Financial-Planning---Analysis_JR370494",
-      "description": "",
-      "date": "2026-12-16T05:26:25.401Z"
-    },
-    {
-      "id": "wd-salesforce-External_Career_Site-JR371448",
-      "source": "Company · Salesforce",
-      "title": "CS Enablement Manager- Qualified",
-      "company": "Salesforce",
-      "location": "District of Columbia - Washington",
-      "tags": [],
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/District-of-Columbia---Washington/CS-Enablement-Manager--Qualified_JR371448",
-      "description": "",
-      "date": "2026-12-16T05:26:25.401Z"
-    },
-    {
-      "id": "wd-salesforce-External_Career_Site-JR371450",
-      "source": "Company · Salesforce",
-      "title": "Customer Operations Director - Qualified",
-      "company": "Salesforce",
-      "location": "California - San Francisco",
-      "tags": [],
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Customer-Operations-Director---Qualified_JR371450",
-      "description": "",
-      "date": "2026-12-16T05:26:25.401Z"
-    },
-    {
-      "id": "wd-salesforce-External_Career_Site-JR368394",
-      "source": "Company · Salesforce",
-      "title": "Executive Assistant/Senior Executive Assistant",
-      "company": "Salesforce",
+      "id": "wd-adobe-external_experienced-R173949",
+      "source": "Company · Adobe",
+      "title": "Enterprise Account Director, Creativity and Productivity",
+      "company": "Adobe",
       "location": "3 Locations",
       "tags": [],
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Executive-Assistant-Senior-Executive-Assistant_JR368394",
+      "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Atlanta/Enterprise-Account-Director--Creativity-and-Productivity_R173949",
       "description": "",
-      "date": "2026-12-16T05:26:25.401Z"
+      "date": "2026-12-09T16:31:38.315Z"
     },
     {
-      "id": "wd-salesforce-External_Career_Site-JR372469",
-      "source": "Company · Salesforce",
-      "title": "Named Account Executive, Mid-Market: Non-Profit",
-      "company": "Salesforce",
-      "location": "8 Locations",
+      "id": "wd-adobe-external_experienced-R171692",
+      "source": "Company · Adobe",
+      "title": "Group Manager, Global Customer Operations & Growth",
+      "company": "Adobe",
+      "location": "2 Locations",
       "tags": [],
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/New-York---New-York/Named-Account-Executive--Mid-Market--Non-Profit_JR372469",
+      "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Noida/Group-Manager--Global-Customer-Operations---Growth_R171692",
       "description": "",
-      "date": "2026-12-16T05:26:25.401Z"
+      "date": "2026-12-08T16:31:38.315Z"
     },
     {
-      "id": "wd-salesforce-External_Career_Site-JR372322",
-      "source": "Company · Salesforce",
-      "title": "Senior Account Executive, Tableau, Department of War",
-      "company": "Salesforce",
-      "location": "Virginia - Mclean",
+      "id": "wd-adobe-external_experienced-R168181",
+      "source": "Company · Adobe",
+      "title": "Procurement Manager - Demand Intelligence & Strategic Consumption",
+      "company": "Adobe",
+      "location": "San Jose",
       "tags": [],
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Virginia---Mclean/Senior-Account-Executive--Tableau--Department-of-War_JR372322",
+      "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/Procurement-Manager---Demand-Intelligence---Strategic-Consumption_R168181",
       "description": "",
-      "date": "2026-12-16T05:26:25.401Z"
+      "date": "2026-12-07T16:31:38.315Z"
     },
     {
-      "id": "wd-salesforce-External_Career_Site-JR362355",
-      "source": "Company · Salesforce",
-      "title": "Senior Director, Qualified Success Architecture",
-      "company": "Salesforce",
-      "location": "California - San Francisco",
+      "id": "wd-adobe-external_experienced-R173894",
+      "source": "Company · Adobe",
+      "title": "Sr Analyst, Data Governance and Automation",
+      "company": "Adobe",
+      "location": "Lehi",
       "tags": [],
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Director--Qualified-Success-Architecture_JR362355-1",
+      "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Lehi/Sr-Analyst--Data-Governance-and-Automation_R173894",
       "description": "",
-      "date": "2026-12-16T05:26:25.401Z"
+      "date": "2026-12-07T16:31:38.315Z"
     },
     {
-      "id": "wd-salesforce-External_Career_Site-JR372352",
-      "source": "Company · Salesforce",
-      "title": "Lead Slack Solution Engineer, Germany & Austria",
-      "company": "Salesforce",
+      "id": "wd-adobe-external_experienced-R173877",
+      "source": "Company · Adobe",
+      "title": "Regional Manager-Licensing Advisory",
+      "company": "Adobe",
+      "location": "2 Locations",
+      "tags": [],
+      "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Noida/Regional-Manager-Licensing-Advisory_R173877",
+      "description": "",
+      "date": "2026-12-07T16:31:38.315Z"
+    },
+    {
+      "id": "wd-adobe-external_experienced-R171834",
+      "source": "Company · Adobe",
+      "title": "Lead Employee Relations Consultant",
+      "company": "Adobe",
+      "location": "San Jose",
+      "tags": [],
+      "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/Senior-Manager--Employee-Relations_R171834",
+      "description": "",
+      "date": "2026-12-02T16:31:38.315Z"
+    },
+    {
+      "id": "wd-adobe-external_experienced-R171719",
+      "source": "Company · Adobe",
+      "title": "Machine Learning Engineer",
+      "company": "Adobe",
+      "location": "San Jose",
+      "tags": [],
+      "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/Machine-Learning-Engineer_R171719",
+      "description": "",
+      "date": "2026-12-02T16:31:38.315Z"
+    },
+    {
+      "id": "wd-adobe-external_experienced-R173673",
+      "source": "Company · Adobe",
+      "title": "Software Development Engineer 3",
+      "company": "Adobe",
+      "location": "Noida",
+      "tags": [],
+      "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Noida/Software-Development-Engineer-3_R173673",
+      "description": "",
+      "date": "2026-11-27T16:31:38.315Z"
+    },
+    {
+      "id": "wd-adobe-external_experienced-R173790",
+      "source": "Company · Adobe",
+      "title": "Director, Deal Desk EMEA",
+      "company": "Adobe",
+      "location": "London",
+      "tags": [],
+      "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/London/Director--Deal-Desk-EMEA_R173790",
+      "description": "",
+      "date": "2026-11-26T16:31:38.315Z"
+    },
+    {
+      "id": "wd-adobe-external_experienced-R173769",
+      "source": "Company · Adobe",
+      "title": "Regional Security and Safety Manager Eastern EMEA",
+      "company": "Adobe",
+      "location": "Bucharest",
+      "tags": [],
+      "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Bucharest/Regional-Security-and-Safety-Manager-Eastern-EMEA_R173769",
+      "description": "",
+      "date": "2026-11-26T16:31:38.315Z"
+    },
+    {
+      "id": "wd-adobe-external_experienced-R170381",
+      "source": "Company · Adobe",
+      "title": "Sr. Analyst, External Reporting and Equity Accounting",
+      "company": "Adobe",
+      "location": "San Jose",
+      "tags": [],
+      "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/Sr-Analyst--External-Reporting-and-Equity-Accounting_R170381-1",
+      "description": "",
+      "date": "2026-11-19T16:31:38.315Z"
+    },
+    {
+      "id": "wd-adobe-external_experienced-R173687",
+      "source": "Company · Adobe",
+      "title": "Solutions Consulting Manager",
+      "company": "Adobe",
       "location": "3 Locations",
       "tags": [],
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Germany---Munich/Lead-Slack-Solution-Engineer--Germany---Austria_JR372352",
+      "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/Solutions-Consulting-Manager_R173687",
       "description": "",
-      "date": "2026-12-16T05:26:25.401Z"
+      "date": "2026-11-18T16:31:38.315Z"
     },
     {
-      "id": "wd-salesforce-External_Career_Site-JR372353",
-      "source": "Company · Salesforce",
-      "title": "Senior Manager, Workplace Events",
-      "company": "Salesforce",
-      "location": "India - Bangalore",
+      "id": "wd-adobe-external_experienced-R171389",
+      "source": "Company · Adobe",
+      "title": "Enterprise Sales Account Director - DHS/DOJ",
+      "company": "Adobe",
+      "location": "3 Locations",
       "tags": [],
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Senior-Manager--Workplace-Events_JR372353",
+      "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/McLean/Enterprise-Sales-Account-Director---DHS-DOJ_R171389",
       "description": "",
-      "date": "2026-12-16T05:26:25.401Z"
+      "date": "2026-11-16T16:31:38.315Z"
     },
     {
-      "id": "wd-salesforce-External_Career_Site-JR359834",
-      "source": "Company · Salesforce",
-      "title": "Enterprise Security Partner (Multiple Levels) - Analyst / Senior / Lead",
-      "company": "Salesforce",
-      "location": "7 Locations",
+      "id": "wd-adobe-external_experienced-R173261",
+      "source": "Company · Adobe",
+      "title": "Regional Security and Safety Manager for Western - EMEA",
+      "company": "Adobe",
+      "location": "Paris",
       "tags": [],
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/New-York---New-York/Enterprise-Security-Partner--Multiple-Levels----Senior-Analyst---Lead---Senior-Lead_JR359834",
+      "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Paris/Regional-Security-and-Safety-Manager-for-Western---EMEA_R173261",
       "description": "",
-      "date": "2026-12-16T05:26:25.401Z"
+      "date": "2026-11-16T16:31:38.315Z"
     },
     {
-      "id": "wd-salesforce-External_Career_Site-JR363149",
-      "source": "Company · Salesforce",
-      "title": "Offensive AI Security Researcher",
-      "company": "Salesforce",
-      "location": "Israel - Tel Aviv",
+      "id": "wd-adobe-external_experienced-R173441",
+      "source": "Company · Adobe",
+      "title": "Senior Manager, Labor Relations EMEA (Location: London or Amsterdam)",
+      "company": "Adobe",
+      "location": "2 Locations",
       "tags": [],
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Israel---Tel-Aviv/Offensive-Security--Red-Team_JR363149",
+      "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/London/Senior-Manager--Labor-Relations_R173441",
       "description": "",
-      "date": "2026-12-16T05:26:25.401Z"
-    },
-    {
-      "id": "wd-salesforce-External_Career_Site-JR365358",
-      "source": "Company · Salesforce",
-      "title": "Customer Success Manager",
-      "company": "Salesforce",
-      "location": "France - Paris",
-      "tags": [],
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/France---Paris/Customer-Success-Manager_JR365358-1",
-      "description": "",
-      "date": "2026-12-16T05:26:25.401Z"
-    },
-    {
-      "id": "wd-salesforce-External_Career_Site-JR372445",
-      "source": "Company · Salesforce",
-      "title": "Territory Account Executive",
-      "company": "Salesforce",
-      "location": "Brazil - Sao Paulo",
-      "tags": [],
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Brazil---Sao-Paulo/Territory-Account-Executive_JR372445-1",
-      "description": "",
-      "date": "2026-12-16T05:26:25.401Z"
+      "date": "2026-11-16T16:31:38.315Z"
     }
   ]
 }
