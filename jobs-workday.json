@@ -1,49 +1,521 @@
 {
-  "updatedAt": "2026-12-17T04:03:17.316Z",
+  "updatedAt": "2026-12-17T12:09:37.577Z",
   "jobs": [
     {
-      "id": "wd-nvidia-NVIDIAExternalCareerSite-JR2026403",
-      "source": "Company · NVIDIA",
-      "title": "Senior Software Engineer, Network Visibility Platform - DGX Cloud",
-      "company": "NVIDIA",
-      "location": "2 Locations",
+      "id": "wd-accenture-AccentureCareers-R00364944",
+      "source": "Company · Accenture",
+      "title": "Workday Financials Project Manager",
+      "company": "Accenture",
+      "location": "See listing",
       "tags": [],
-      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Software-Engineer--Network-Visibility-Platform---DGX-Cloud_JR2026403",
+      "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/IL---Chicago/Workday-Financials-Project-Manager_R00364944",
       "description": "",
-      "date": "2026-12-17T04:03:16.486Z"
+      "date": "2026-12-16T12:09:35.814Z"
     },
     {
-      "id": "wd-nvidia-NVIDIAExternalCareerSite-JR2029567",
-      "source": "Company · NVIDIA",
-      "title": "Senior SMT Engineer",
-      "company": "NVIDIA",
-      "location": "2 Locations",
+      "id": "wd-accenture-AccentureCareers-R00356264",
+      "source": "Company · Accenture",
+      "company": "Accenture",
+      "location": "See listing",
       "tags": [],
-      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-TX-Remote/Senior-SMT-Engineer_JR2029567",
+      "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareersundefined",
       "description": "",
-      "date": "2026-12-17T04:03:16.486Z"
+      "date": "2026-12-17T12:09:35.814Z"
     },
     {
-      "id": "wd-nvidia-NVIDIAExternalCareerSite-JR2031616",
-      "source": "Company · NVIDIA",
-      "title": "Advanced Cooling Research Intern, Data Center Engineering - Summer 2027",
-      "company": "NVIDIA",
-      "location": "3 Locations",
+      "id": "wd-accenture-AccentureCareers-R00365289",
+      "source": "Company · Accenture",
+      "title": "Analista Júnior de Compras - Híbrido",
+      "company": "Accenture",
+      "location": "See listing",
       "tags": [],
-      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Advanced-Cooling-Research-Intern--Data-Center-Engineering---Summer-2027_JR2031616",
+      "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Nova-Lima-Shopping-Alta-Vila/Assistente-de-Compras---Hbrido_R00365289",
       "description": "",
-      "date": "2026-12-17T04:03:16.486Z"
+      "date": "2026-12-16T12:09:35.814Z"
     },
     {
-      "id": "wd-nvidia-NVIDIAExternalCareerSite-JR2031670",
-      "source": "Company · NVIDIA",
-      "title": "Surrogate Modeling Intern, AI Thermals, Fluids and Materials - Summer 2027",
-      "company": "NVIDIA",
-      "location": "2 Locations",
+      "id": "wd-accenture-AccentureCareers-R00380425",
+      "source": "Company · Accenture",
+      "title": "Enablon Consultant",
+      "company": "Accenture",
+      "location": "See listing",
       "tags": [],
-      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Surrogate-Modeling-Intern--AI-Thermals--Fluids-and-Materials---Summer-2027_JR2031670",
+      "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Cluj-Napoca/Enablon-Consultant_R00380425",
       "description": "",
-      "date": "2026-12-17T04:03:16.486Z"
+      "date": "2026-12-16T12:09:35.814Z"
+    },
+    {
+      "id": "wd-accenture-AccentureCareers-R00299234",
+      "source": "Company · Accenture",
+      "title": "Lead Machine Learning Engineer/ AI Systems Architect",
+      "company": "Accenture",
+      "location": "See listing",
+      "tags": [],
+      "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Cluj-Napoca/Lead-Machine-Learning-Engineer--AI-Systems-Architect_R00299234-1",
+      "description": "",
+      "date": "2026-12-16T12:09:35.814Z"
+    },
+    {
+      "id": "wd-accenture-AccentureCareers-R00309693",
+      "source": "Company · Accenture",
+      "title": "Financial Industry Data Consultant",
+      "company": "Accenture",
+      "location": "See listing",
+      "tags": [],
+      "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Helsinki/Banking-data-consultant_R00309693",
+      "description": "",
+      "date": "2026-12-16T12:09:35.814Z"
+    },
+    {
+      "id": "wd-accenture-AccentureCareers-R00277514",
+      "source": "Company · Accenture",
+      "title": "Banking Technology Consultant",
+      "company": "Accenture",
+      "location": "See listing",
+      "tags": [],
+      "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Helsinki/Banking-Technology-Consultant_R00277514",
+      "description": "",
+      "date": "2026-12-16T12:09:35.814Z"
+    },
+    {
+      "id": "wd-accenture-AccentureCareers-R00366152",
+      "source": "Company · Accenture",
+      "title": "Management Consultant - Energy, Utilities & Renewables Industries",
+      "company": "Accenture",
+      "location": "See listing",
+      "tags": [],
+      "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Oslo/Management-Consultant---Energy--Utilities---Renewables-Industries_R00366152",
+      "description": "",
+      "date": "2026-12-16T12:09:35.814Z"
+    },
+    {
+      "id": "wd-accenture-AccentureCareers-R00380602",
+      "source": "Company · Accenture",
+      "title": "RPS Senior Analyst",
+      "company": "Accenture",
+      "location": "See listing",
+      "tags": [],
+      "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Kuala-Lumpur-Exchange-106/RPS-Senior-Analyst_R00380602-1",
+      "description": "",
+      "date": "2026-12-16T12:09:35.814Z"
+    },
+    {
+      "id": "wd-accenture-AccentureCareers-R00354812",
+      "source": "Company · Accenture",
+      "title": "Management Consultant– Software & Platforms",
+      "company": "Accenture",
+      "location": "See listing",
+      "tags": [],
+      "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Dublin/Management-Consultant--Software---Platforms_R00354812",
+      "description": "",
+      "date": "2026-12-16T12:09:35.814Z"
+    },
+    {
+      "id": "wd-accenture-AccentureCareers-R00381874",
+      "source": "Company · Accenture",
+      "title": "Intel Collection Associate | Trust & Safety (Geopolitical) - Mandarin Support",
+      "company": "Accenture",
+      "location": "See listing",
+      "tags": [],
+      "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Kuala-Lumpur/Intel-Collection-Associate---Trust---Safety--Geopolitical----Mandarin-Support_R00381874",
+      "description": "",
+      "date": "2026-12-16T12:09:35.814Z"
+    },
+    {
+      "id": "wd-accenture-AccentureCareers-R00381873",
+      "source": "Company · Accenture",
+      "title": "Digital Content Reviewer - Mandarin Support (Trust & Safety) | Fresh Graduates Welcome",
+      "company": "Accenture",
+      "location": "See listing",
+      "tags": [],
+      "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Kuala-Lumpur/Digital-Content-Reviewer---Mandarin-Support--Trust---Safety----Fresh-Graduates-Welcome_R00381873",
+      "description": "",
+      "date": "2026-12-16T12:09:35.814Z"
+    },
+    {
+      "id": "wd-accenture-AccentureCareers-R00358662",
+      "source": "Company · Accenture",
+      "title": "Associate Manager - Endur Business Analyst (Commodity Trading Industry)",
+      "company": "Accenture",
+      "location": "See listing",
+      "tags": [],
+      "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/London/Endur-Business-Analyst--Commodity-Trading-Industry--Technology-Associate-Manager_R00358662",
+      "description": "",
+      "date": "2026-12-16T12:09:35.814Z"
+    },
+    {
+      "id": "wd-accenture-AccentureCareers-R00364914",
+      "source": "Company · Accenture",
+      "title": "Legal Business operations Specialist",
+      "company": "Accenture",
+      "location": "See listing",
+      "tags": [],
+      "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Bengaluru-BDC9A/Legal-Business-operations-Specialist_R00364914",
+      "description": "",
+      "date": "2026-12-16T12:09:35.814Z"
+    },
+    {
+      "id": "wd-accenture-AccentureCareers-R00364889",
+      "source": "Company · Accenture",
+      "title": "Legal Business operations Associate Manager",
+      "company": "Accenture",
+      "location": "See listing",
+      "tags": [],
+      "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Bengaluru-BDC9A/Legal-Business-operations-Associate-Manager_R00364889-1",
+      "description": "",
+      "date": "2026-12-16T12:09:35.814Z"
+    },
+    {
+      "id": "wd-accenture-AccentureCareers-R00351897",
+      "source": "Company · Accenture",
+      "title": "Oracle Finance Record To Report (R2R) Specialist",
+      "company": "Accenture",
+      "location": "See listing",
+      "tags": [],
+      "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/TX---Austin/Oracle-Finance-Record-To-Report--R2R--Specialist_R00351897-1",
+      "description": "",
+      "date": "2026-12-15T12:09:35.814Z"
+    },
+    {
+      "id": "wd-accenture-AccentureCareers-R00381614",
+      "source": "Company · Accenture",
+      "title": "Senior Business Analyst IT",
+      "company": "Accenture",
+      "location": "See listing",
+      "tags": [],
+      "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Ebene/Senior-Business-Analyst-IT_R00381614",
+      "description": "",
+      "date": "2026-12-15T12:09:35.814Z"
+    },
+    {
+      "id": "wd-accenture-AccentureCareers-R00381613",
+      "source": "Company · Accenture",
+      "title": "Business Analyst IT",
+      "company": "Accenture",
+      "location": "See listing",
+      "tags": [],
+      "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Ebene/Business-Analyst-IT_R00381613",
+      "description": "",
+      "date": "2026-12-15T12:09:35.814Z"
+    },
+    {
+      "id": "wd-accenture-AccentureCareers-R00381758",
+      "source": "Company · Accenture",
+      "title": "Business Analyst",
+      "company": "Accenture",
+      "location": "See listing",
+      "tags": [],
+      "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Ebene/Business-Analyst_R00381758",
+      "description": "",
+      "date": "2026-12-15T12:09:35.814Z"
+    },
+    {
+      "id": "wd-accenture-AccentureCareers-R00380828",
+      "source": "Company · Accenture",
+      "title": "Non-Financial Risk & Controls and TPRM, Transformation Manager / Senior Manager",
+      "company": "Accenture",
+      "location": "See listing",
+      "tags": [],
+      "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/New-York-One-Manhattan-West-Corp/Risk-Consulting-Manager---Senior-Manager_R00380828",
+      "description": "",
+      "date": "2026-12-15T12:09:35.814Z"
+    },
+    {
+      "id": "wd-accenture-AccentureCareers-R00377552",
+      "source": "Company · Accenture",
+      "title": "Data & AI Strategy Analyst",
+      "company": "Accenture",
+      "location": "See listing",
+      "tags": [],
+      "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Stockholm/Data---AI-Strategy-Analyst_R00377552",
+      "description": "",
+      "date": "2026-12-15T12:09:37.577Z"
+    },
+    {
+      "id": "wd-accenture-AccentureCareers-R00377598",
+      "source": "Company · Accenture",
+      "title": "Data & AI Strategy Consultant",
+      "company": "Accenture",
+      "location": "See listing",
+      "tags": [],
+      "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Stockholm/Data---AI-Consultant_R00377598",
+      "description": "",
+      "date": "2026-12-15T12:09:37.577Z"
+    },
+    {
+      "id": "wd-accenture-AccentureCareers-R00377633",
+      "source": "Company · Accenture",
+      "title": "Data & AI Strategy Manager",
+      "company": "Accenture",
+      "location": "See listing",
+      "tags": [],
+      "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Stockholm/Data---AI-Strategy-Manager_R00377633",
+      "description": "",
+      "date": "2026-12-15T12:09:37.577Z"
+    },
+    {
+      "id": "wd-accenture-AccentureCareers-R00317006",
+      "source": "Company · Accenture",
+      "title": "Cyber Security Consultant",
+      "company": "Accenture",
+      "location": "See listing",
+      "tags": [],
+      "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Jakarta/Cyber-Security-Consultant_R00317006",
+      "description": "",
+      "date": "2026-12-15T12:09:37.577Z"
+    },
+    {
+      "id": "wd-accenture-AccentureCareers-R00380494",
+      "source": "Company · Accenture",
+      "title": "Financial Crime Model Risk Senior Manager",
+      "company": "Accenture",
+      "location": "See listing",
+      "tags": [],
+      "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/New-York-One-Manhattan-West-Corp/Financial-Crime-Model-Risk-Senior-Manager_R00380494",
+      "description": "",
+      "date": "2026-12-14T12:09:37.577Z"
+    },
+    {
+      "id": "wd-accenture-AccentureCareers-R00320178",
+      "source": "Company · Accenture",
+      "title": "Innovation counsel Manager - Global Services Legal",
+      "company": "Accenture",
+      "location": "See listing",
+      "tags": [],
+      "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Sao-Paulo-Torre-Paineira/Innovation-counsel-Manager-GLOBAL-SERVICES-LEGAL_R00320178",
+      "description": "",
+      "date": "2026-12-14T12:09:37.577Z"
+    },
+    {
+      "id": "wd-accenture-AccentureCareers-R00376811",
+      "source": "Company · Accenture",
+      "title": "Geographic Legal Counsel Specialist",
+      "company": "Accenture",
+      "location": "See listing",
+      "tags": [],
+      "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Sao-Paulo-Torre-Paineira/Geographic-Legal-Counsel-Specialist_R00376811",
+      "description": "",
+      "date": "2026-12-14T12:09:37.577Z"
+    },
+    {
+      "id": "wd-accenture-AccentureCareers-R00348592",
+      "source": "Company · Accenture",
+      "title": "Consultor(a) SAP  - Vaga Afirmativa PCD",
+      "company": "Accenture",
+      "location": "See listing",
+      "tags": [],
+      "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Pernambuco---Recife/Consultor-a--SAP----Vaga-Afirmativa-PCD_R00348592",
+      "description": "",
+      "date": "2026-12-14T12:09:37.577Z"
+    },
+    {
+      "id": "wd-accenture-AccentureCareers-R00368174",
+      "source": "Company · Accenture",
+      "title": "Consultor(a) Sênior CPI",
+      "company": "Accenture",
+      "location": "See listing",
+      "tags": [],
+      "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Pernambuco---Recife/Consultor-a--Snior-CPI_R00368174",
+      "description": "",
+      "date": "2026-12-14T12:09:37.577Z"
+    },
+    {
+      "id": "wd-accenture-AccentureCareers-R00253057",
+      "source": "Company · Accenture",
+      "title": "Consultor(a) SAP PS/PP/PM/QM/APM/PLM",
+      "company": "Accenture",
+      "location": "See listing",
+      "tags": [],
+      "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Pernambuco---Recife/Pessoa-Analista-e-Consultora--SAP-PP-PM-QM_R00253057",
+      "description": "",
+      "date": "2026-12-14T12:09:37.577Z"
+    },
+    {
+      "id": "wd-accenture-AccentureCareers-R00347896",
+      "source": "Company · Accenture",
+      "title": "Consultor(a) SAP ABAP",
+      "company": "Accenture",
+      "location": "See listing",
+      "tags": [],
+      "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Pernambuco---Recife/Consultor-a--SAP-ABAP_R00347896",
+      "description": "",
+      "date": "2026-12-14T12:09:37.577Z"
+    },
+    {
+      "id": "wd-accenture-AccentureCareers-R00253075",
+      "source": "Company · Accenture",
+      "title": "Consultor(a) SAP TM",
+      "company": "Accenture",
+      "location": "See listing",
+      "tags": [],
+      "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Pernambuco---Recife/Pessoa-Consultora---SAP-TM_R00253075",
+      "description": "",
+      "date": "2026-12-14T12:09:37.577Z"
+    },
+    {
+      "id": "wd-accenture-AccentureCareers-R00253071",
+      "source": "Company · Accenture",
+      "title": "Consultor(a) COUPA Funcional",
+      "company": "Accenture",
+      "location": "See listing",
+      "tags": [],
+      "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Pernambuco---Recife/Pessoas-Consultoras-COUPA_R00253071",
+      "description": "",
+      "date": "2026-12-14T12:09:37.577Z"
+    },
+    {
+      "id": "wd-accenture-AccentureCareers-R00253066",
+      "source": "Company · Accenture",
+      "title": "Consultor(a) Sênior - SAP SD",
+      "company": "Accenture",
+      "location": "See listing",
+      "tags": [],
+      "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Pernambuco---Recife/Analistas-e-Consultores-SAP-SD_R00253066",
+      "description": "",
+      "date": "2026-12-14T12:09:37.577Z"
+    },
+    {
+      "id": "wd-accenture-AccentureCareers-R00335657",
+      "source": "Company · Accenture",
+      "title": "Gerente e Consultor (a) - FSCM",
+      "company": "Accenture",
+      "location": "See listing",
+      "tags": [],
+      "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Pernambuco---Recife/Consultores-SAP-CO-FSCM-TDF-TRM-Mastersaf-OneSource-Tax_R00335657",
+      "description": "",
+      "date": "2026-12-14T12:09:37.577Z"
+    },
+    {
+      "id": "wd-accenture-AccentureCareers-R00253076",
+      "source": "Company · Accenture",
+      "title": "Consultor(a) SAP Data Migration",
+      "company": "Accenture",
+      "location": "See listing",
+      "tags": [],
+      "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Pernambuco---Recife/Analistas-e-Consultores-Data-migration_R00253076",
+      "description": "",
+      "date": "2026-12-14T12:09:37.577Z"
+    },
+    {
+      "id": "wd-accenture-AccentureCareers-R00253065",
+      "source": "Company · Accenture",
+      "title": "Consultor(a) SAP FI e FICO",
+      "company": "Accenture",
+      "location": "See listing",
+      "tags": [],
+      "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Pernambuco---Recife/Analistas-e-Consultores-SAP-FI---CO---TRM---Mastersaf_R00253065",
+      "description": "",
+      "date": "2026-12-14T12:09:37.577Z"
+    },
+    {
+      "id": "wd-accenture-AccentureCareers-R00253072",
+      "source": "Company · Accenture",
+      "title": "Consultores SAP HCM (PY) ou EH&S ou Success factors",
+      "company": "Accenture",
+      "location": "See listing",
+      "tags": [],
+      "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/So-Paulo---Sao-Paulo/Analistas-e-Consultores-SAP-HCM---EH-S-e-Success-Factors_R00253072-1",
+      "description": "",
+      "date": "2026-12-14T12:09:37.577Z"
+    },
+    {
+      "id": "wd-accenture-AccentureCareers-R00338693",
+      "source": "Company · Accenture",
+      "title": "Consultor(a) SAP CRM (Utilities/CCS/ISU)",
+      "company": "Accenture",
+      "location": "See listing",
+      "tags": [],
+      "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Recife-Armazem-9/Consultor-a--SAP-CRM--Utilities-CCS-ISU-_R00338693-1",
+      "description": "",
+      "date": "2026-12-14T12:09:37.577Z"
+    },
+    {
+      "id": "wd-accenture-AccentureCareers-R00338675",
+      "source": "Company · Accenture",
+      "title": "Consultor(a) SAP FICA (Utilities/CCS/ISU)",
+      "company": "Accenture",
+      "location": "See listing",
+      "tags": [],
+      "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Recife-Armazem-9/Consultor-a--SAP-FICA--Utilities-CCS-ISU-_R00338675",
+      "description": "",
+      "date": "2026-12-14T12:09:37.577Z"
+    },
+    {
+      "id": "wd-nvidia-NVIDIAExternalCareerSite-JR2032140",
+      "source": "Company · NVIDIA",
+      "title": "System Software Engineer",
+      "company": "NVIDIA",
+      "location": "Israel, Yokneam",
+      "tags": [],
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/System-Software-Engineer_JR2032140",
+      "description": "",
+      "date": "2026-12-17T12:09:34.767Z"
+    },
+    {
+      "id": "wd-nvidia-NVIDIAExternalCareerSite-JR2032134",
+      "source": "Company · NVIDIA",
+      "title": "Product Hardware Engineer",
+      "company": "NVIDIA",
+      "location": "Israel, Yokneam",
+      "tags": [],
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/Product-Hardware-Engineer_JR2032134",
+      "description": "",
+      "date": "2026-12-17T12:09:34.767Z"
+    },
+    {
+      "id": "wd-nvidia-NVIDIAExternalCareerSite-JR2013845",
+      "source": "Company · NVIDIA",
+      "title": "Chip Design Verification Engineer",
+      "company": "NVIDIA",
+      "location": "Israel, Tel Aviv",
+      "tags": [],
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Tel-Aviv/Chip-Design-Verification-Engineer_JR2013845",
+      "description": "",
+      "date": "2026-12-17T12:09:34.767Z"
+    },
+    {
+      "id": "wd-nvidia-NVIDIAExternalCareerSite-JR2030718",
+      "source": "Company · NVIDIA",
+      "title": "HR Operations Specialist",
+      "company": "NVIDIA",
+      "location": "India, Bengaluru",
+      "tags": [],
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Bengaluru/HR-Operations-Specialist_JR2030718-1",
+      "description": "",
+      "date": "2026-12-17T12:09:34.767Z"
+    },
+    {
+      "id": "wd-nvidia-NVIDIAExternalCareerSite-JR2032122",
+      "source": "Company · NVIDIA",
+      "title": "Physical Design Backend Engineer",
+      "company": "NVIDIA",
+      "location": "Israel, Tel Aviv",
+      "tags": [],
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Tel-Aviv/Physical-Design-Backend-Engineer_JR2032122-1",
+      "description": "",
+      "date": "2026-12-17T12:09:34.767Z"
+    },
+    {
+      "id": "wd-nvidia-NVIDIAExternalCareerSite-JR2014028",
+      "source": "Company · NVIDIA",
+      "title": "Senior Hardware System Engineer",
+      "company": "NVIDIA",
+      "location": "Israel, Yokneam",
+      "tags": [],
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/Senior-System-Failure-Analysis-Engineer_JR2014028",
+      "description": "",
+      "date": "2026-12-17T12:09:34.767Z"
+    },
+    {
+      "id": "wd-nvidia-NVIDIAExternalCareerSite-JR2030490",
+      "source": "Company · NVIDIA",
+      "title": "Senior Physical Design Engineer",
+      "company": "NVIDIA",
+      "location": "India, Bengaluru",
+      "tags": [],
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Bengaluru/Senior-Physical-Design-Engineer_JR2030490",
+      "description": "",
+      "date": "2026-12-17T12:09:34.767Z"
     },
     {
       "id": "wd-nvidia-NVIDIAExternalCareerSite-JR2031587",
@@ -54,7 +526,73 @@
       "tags": [],
       "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/AI-Factory-Digital-Twin-Intern---Summer-2027_JR2031587",
       "description": "",
-      "date": "2026-12-17T04:03:16.486Z"
+      "date": "2026-12-16T12:09:34.767Z"
+    },
+    {
+      "id": "wd-nvidia-NVIDIAExternalCareerSite-JR2013271",
+      "source": "Company · NVIDIA",
+      "title": "Senior Site Reliability Engineer - Kubernetes Platform",
+      "company": "NVIDIA",
+      "location": "3 Locations",
+      "tags": [],
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Site-Reliability-Engineer---HPC_JR2013271",
+      "description": "",
+      "date": "2026-12-16T12:09:34.767Z"
+    },
+    {
+      "id": "wd-nvidia-NVIDIAExternalCareerSite-JR2031670",
+      "source": "Company · NVIDIA",
+      "title": "Surrogate Modeling Intern, AI Thermals, Fluids and Materials - Summer 2027",
+      "company": "NVIDIA",
+      "location": "2 Locations",
+      "tags": [],
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Surrogate-Modeling-Intern--AI-Thermals--Fluids-and-Materials---Summer-2027_JR2031670",
+      "description": "",
+      "date": "2026-12-16T12:09:34.767Z"
+    },
+    {
+      "id": "wd-nvidia-NVIDIAExternalCareerSite-JR2030935",
+      "source": "Company · NVIDIA",
+      "title": "Senior Software Test Developer Engineer",
+      "company": "NVIDIA",
+      "location": "India, Bengaluru",
+      "tags": [],
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Bengaluru/Senior-Software-Test-Developer-Engineer_JR2030935",
+      "description": "",
+      "date": "2026-12-17T12:09:34.767Z"
+    },
+    {
+      "id": "wd-nvidia-NVIDIAExternalCareerSite-JR2026403",
+      "source": "Company · NVIDIA",
+      "title": "Senior Software Engineer, Network Visibility Platform - DGX Cloud",
+      "company": "NVIDIA",
+      "location": "2 Locations",
+      "tags": [],
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Software-Engineer--Network-Visibility-Platform---DGX-Cloud_JR2026403",
+      "description": "",
+      "date": "2026-12-16T12:09:34.767Z"
+    },
+    {
+      "id": "wd-nvidia-NVIDIAExternalCareerSite-JR2029567",
+      "source": "Company · NVIDIA",
+      "title": "Senior SMT Engineer",
+      "company": "NVIDIA",
+      "location": "2 Locations",
+      "tags": [],
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-TX-Remote/Senior-SMT-Engineer_JR2029567",
+      "description": "",
+      "date": "2026-12-16T12:09:34.767Z"
+    },
+    {
+      "id": "wd-nvidia-NVIDIAExternalCareerSite-JR2031616",
+      "source": "Company · NVIDIA",
+      "title": "Advanced Cooling Research Intern, Data Center Engineering - Summer 2027",
+      "company": "NVIDIA",
+      "location": "3 Locations",
+      "tags": [],
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Advanced-Cooling-Research-Intern--Data-Center-Engineering---Summer-2027_JR2031616",
+      "description": "",
+      "date": "2026-12-16T12:09:34.767Z"
     },
     {
       "id": "wd-nvidia-NVIDIAExternalCareerSite-JR2030793",
@@ -65,7 +603,7 @@
       "tags": [],
       "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Tel-Aviv/Principal-Software-Architect_JR2030793",
       "description": "",
-      "date": "2026-12-17T04:03:16.486Z"
+      "date": "2026-12-17T12:09:34.767Z"
     },
     {
       "id": "wd-nvidia-NVIDIAExternalCareerSite-JR2028565",
@@ -76,7 +614,7 @@
       "tags": [],
       "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Bengaluru/Senior-System-Software-Engineer---Tegra-MODS_JR2028565",
       "description": "",
-      "date": "2026-12-17T04:03:16.486Z"
+      "date": "2026-12-17T12:09:34.767Z"
     },
     {
       "id": "wd-nvidia-NVIDIAExternalCareerSite-JR2030238",
@@ -87,7 +625,7 @@
       "tags": [],
       "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Switzerland-Remote/Developer-Relations-Manager---Higher-Education-and-Research---Germany_JR2030238",
       "description": "",
-      "date": "2026-12-17T04:03:16.486Z"
+      "date": "2026-12-17T12:09:34.767Z"
     },
     {
       "id": "wd-nvidia-NVIDIAExternalCareerSite-JR2031485",
@@ -98,7 +636,7 @@
       "tags": [],
       "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/CUDA-Python-Technical-Product-Manager_JR2031485",
       "description": "",
-      "date": "2026-12-17T04:03:16.486Z"
+      "date": "2026-12-16T12:09:34.767Z"
     },
     {
       "id": "wd-nvidia-NVIDIAExternalCareerSite-JR2019940",
@@ -109,7 +647,7 @@
       "tags": [],
       "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/CUDA-Libraries-and-Frameworks-Product-Marketing-Manager_JR2019940",
       "description": "",
-      "date": "2026-12-17T04:03:16.486Z"
+      "date": "2026-12-16T12:09:34.767Z"
     },
     {
       "id": "wd-nvidia-NVIDIAExternalCareerSite-JR2029559",
@@ -120,7 +658,7 @@
       "tags": [],
       "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-TX-Remote/Senior-SMT-Engineer_JR2029559",
       "description": "",
-      "date": "2026-12-17T04:03:16.486Z"
+      "date": "2026-12-16T12:09:34.767Z"
     },
     {
       "id": "wd-nvidia-NVIDIAExternalCareerSite-JR2014108",
@@ -131,7 +669,7 @@
       "tags": [],
       "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-WA-Seattle/Senior-Full-Stack-Software-Engineer_JR2014108",
       "description": "",
-      "date": "2026-12-17T04:03:16.486Z"
+      "date": "2026-12-16T12:09:35.686Z"
     },
     {
       "id": "wd-nvidia-NVIDIAExternalCareerSite-JR2023144",
@@ -142,7 +680,7 @@
       "tags": [],
       "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Director--Industry-Analyst-Relations-and-Market-Intelligence_JR2023144-1",
       "description": "",
-      "date": "2026-12-17T04:03:16.486Z"
+      "date": "2026-12-16T12:09:35.686Z"
     },
     {
       "id": "wd-nvidia-NVIDIAExternalCareerSite-JR2031797",
@@ -153,7 +691,7 @@
       "tags": [],
       "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--Agentic-Cybersecurity---Summer-2027_JR2031797",
       "description": "",
-      "date": "2026-12-17T04:03:16.486Z"
+      "date": "2026-12-16T12:09:35.686Z"
     },
     {
       "id": "wd-nvidia-NVIDIAExternalCareerSite-JR2031906",
@@ -164,7 +702,7 @@
       "tags": [],
       "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Principal-System-Software-Engineer---Performance_JR2031906",
       "description": "",
-      "date": "2026-12-17T04:03:16.486Z"
+      "date": "2026-12-16T12:09:35.686Z"
     },
     {
       "id": "wd-nvidia-NVIDIAExternalCareerSite-JR2031938",
@@ -175,7 +713,7 @@
       "tags": [],
       "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Marketing-Engineering-Intern--OpenShell-for-Robotics-on-Jetson---Summer-2027_JR2031938",
       "description": "",
-      "date": "2026-12-17T04:03:16.486Z"
+      "date": "2026-12-16T12:09:35.686Z"
     },
     {
       "id": "wd-nvidia-NVIDIAExternalCareerSite-JR2031924",
@@ -186,7 +724,7 @@
       "tags": [],
       "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Systems-Software-Engineer---Autonomous-Vehicles_JR2031924",
       "description": "",
-      "date": "2026-12-17T04:03:16.486Z"
+      "date": "2026-12-16T12:09:35.686Z"
     },
     {
       "id": "wd-nvidia-NVIDIAExternalCareerSite-JR2031577",
@@ -197,7 +735,7 @@
       "tags": [],
       "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-ASIC-Design-Engineer_JR2031577-1",
       "description": "",
-      "date": "2026-12-17T04:03:16.486Z"
+      "date": "2026-12-16T12:09:35.686Z"
     },
     {
       "id": "wd-nvidia-NVIDIAExternalCareerSite-JR2031611",
@@ -208,7 +746,7 @@
       "tags": [],
       "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Linux-Kernel-Engineer_JR2031611",
       "description": "",
-      "date": "2026-12-17T04:03:16.486Z"
+      "date": "2026-12-16T12:09:35.686Z"
     },
     {
       "id": "wd-nvidia-NVIDIAExternalCareerSite-JR2031173",
@@ -219,7 +757,7 @@
       "tags": [],
       "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Remote/Senior-Cybersecurity-Engineer--Incident-Commander_JR2031173",
       "description": "",
-      "date": "2026-12-17T04:03:16.486Z"
+      "date": "2026-12-16T12:09:35.686Z"
     },
     {
       "id": "wd-nvidia-NVIDIAExternalCareerSite-JR2025580",
@@ -230,7 +768,7 @@
       "tags": [],
       "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/ASIC-Design-Engineer---Clocks-IP_JR2025580",
       "description": "",
-      "date": "2026-12-17T04:03:17.316Z"
+      "date": "2026-12-16T12:09:35.686Z"
     },
     {
       "id": "wd-nvidia-NVIDIAExternalCareerSite-JR2009482",
@@ -241,7 +779,7 @@
       "tags": [],
       "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-ASIC-Verification-Engineer_JR2009482",
       "description": "",
-      "date": "2026-12-17T04:03:17.316Z"
+      "date": "2026-12-16T12:09:35.686Z"
     },
     {
       "id": "wd-nvidia-NVIDIAExternalCareerSite-JR2022532",
@@ -252,7 +790,7 @@
       "tags": [],
       "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-ASIC-Design-Engineer---Clocks-IP_JR2022532",
       "description": "",
-      "date": "2026-12-17T04:03:17.316Z"
+      "date": "2026-12-16T12:09:35.686Z"
     },
     {
       "id": "wd-nvidia-NVIDIAExternalCareerSite-JR2009350",
@@ -263,7 +801,7 @@
       "tags": [],
       "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-SOC-Design-Engineer_JR2009350",
       "description": "",
-      "date": "2026-12-17T04:03:17.316Z"
+      "date": "2026-12-16T12:09:35.686Z"
     },
     {
       "id": "wd-nvidia-NVIDIAExternalCareerSite-JR2026353",
@@ -274,7 +812,7 @@
       "tags": [],
       "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Technical-Program-Manager---DFX-Software-Methodology_JR2026353",
       "description": "",
-      "date": "2026-12-17T04:03:17.316Z"
+      "date": "2026-12-16T12:09:35.686Z"
     },
     {
       "id": "wd-nvidia-NVIDIAExternalCareerSite-JR2013354",
@@ -285,7 +823,7 @@
       "tags": [],
       "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Technical-Program-Manager---VLSI_JR2013354",
       "description": "",
-      "date": "2026-12-17T04:03:17.316Z"
+      "date": "2026-12-16T12:09:35.686Z"
     },
     {
       "id": "wd-nvidia-NVIDIAExternalCareerSite-JR2031588",
@@ -296,7 +834,7 @@
       "tags": [],
       "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-TX-Remote/Senior-Supplier-Quality-Engineer_JR2031588",
       "description": "",
-      "date": "2026-12-17T04:03:17.316Z"
+      "date": "2026-12-16T12:09:35.686Z"
     },
     {
       "id": "wd-nvidia-NVIDIAExternalCareerSite-JR2031423",
@@ -307,7 +845,7 @@
       "tags": [],
       "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Service-Supply-Planning-Analyst_JR2031423",
       "description": "",
-      "date": "2026-12-17T04:03:17.316Z"
+      "date": "2026-12-16T12:09:35.686Z"
     },
     {
       "id": "wd-nvidia-NVIDIAExternalCareerSite-JR2012046",
@@ -318,7 +856,7 @@
       "tags": [],
       "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Software-Engineer--Hardware-Tools-and-Methodology-Development_JR2012046",
       "description": "",
-      "date": "2026-12-17T04:03:17.316Z"
+      "date": "2026-12-16T12:09:35.686Z"
     },
     {
       "id": "wd-nvidia-NVIDIAExternalCareerSite-JR2024638",
@@ -329,7 +867,7 @@
       "tags": [],
       "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Manager--Product-Development-Engineering---Qualification_JR2024638",
       "description": "",
-      "date": "2026-12-17T04:03:17.316Z"
+      "date": "2026-12-16T12:09:35.686Z"
     },
     {
       "id": "wd-nvidia-NVIDIAExternalCareerSite-JR2015659",
@@ -340,106 +878,127 @@
       "tags": [],
       "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Cell-Modeling-and-Verification-Engineer_JR2015659",
       "description": "",
-      "date": "2026-12-17T04:03:17.316Z"
+      "date": "2026-12-16T12:09:35.686Z"
     },
     {
-      "id": "wd-nvidia-NVIDIAExternalCareerSite-JR2031773",
-      "source": "Company · NVIDIA",
-      "title": "Senior Staff Executive Support Engineer",
-      "company": "NVIDIA",
-      "location": "US, CA, Santa Clara",
+      "id": "wd-salesforce-External_Career_Site-JR372980",
+      "source": "Company · Salesforce",
+      "title": "Forward Deployed Engineer - Belgium",
+      "company": "Salesforce",
+      "location": "Belgium - Brussels",
       "tags": [],
-      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Staff-Executive-Support-Engineer_JR2031773",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Belgium---Brussels/Forward-Deployed-Engineer---Belgium_JR372980",
       "description": "",
-      "date": "2026-12-17T04:03:17.316Z"
+      "date": "2026-12-17T12:09:34.277Z"
     },
     {
-      "id": "wd-nvidia-NVIDIAExternalCareerSite-JR2026996",
-      "source": "Company · NVIDIA",
-      "title": "Senior JTAG Methodology Engineer",
-      "company": "NVIDIA",
-      "location": "US, CA, Santa Clara",
+      "id": "wd-salesforce-External_Career_Site-JR372902",
+      "source": "Company · Salesforce",
+      "title": "Enterprise & Mid-Market Account Executive - Agentic Analytics",
+      "company": "Salesforce",
+      "location": "Switzerland - Lausanne",
       "tags": [],
-      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-DFT-Methodology-Engineer_JR2026996-1",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Switzerland---Lausanne/Enterprise---Mid-Market-Account-Executive---Agentic-Analytics_JR372902",
       "description": "",
-      "date": "2026-12-17T04:03:17.316Z"
+      "date": "2026-12-17T12:09:34.277Z"
     },
     {
-      "id": "wd-nvidia-NVIDIAExternalCareerSite-JR2020883",
-      "source": "Company · NVIDIA",
-      "title": "Senior ASIC Design Engineer - DFT",
-      "company": "NVIDIA",
-      "location": "US, CA, Santa Clara",
+      "id": "wd-salesforce-External_Career_Site-JR372895",
+      "source": "Company · Salesforce",
+      "title": "Enterprise Corporate Sales (ECS) Account Executive – Local Government (Netherlands)",
+      "company": "Salesforce",
+      "location": "Netherlands - Amsterdam",
       "tags": [],
-      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-ASIC-Design-Engineer---DFX_JR2020883",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Netherlands---Amsterdam/Enterprise-Corporate-Sales--ECS--Account-Executive---Local-Government--Netherlands-_JR372895",
       "description": "",
-      "date": "2026-12-17T04:03:17.316Z"
+      "date": "2026-12-17T12:09:34.277Z"
     },
     {
-      "id": "wd-nvidia-NVIDIAExternalCareerSite-JR2026202",
-      "source": "Company · NVIDIA",
-      "title": "Senior DFT Engineer - Post Silicon",
-      "company": "NVIDIA",
+      "id": "wd-salesforce-External_Career_Site-JR371839",
+      "source": "Company · Salesforce",
+      "title": "Named Account Executive - Automotive Industry",
+      "company": "Salesforce",
+      "location": "India - Bangalore",
+      "tags": [],
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Named-Account-Executive---Automotive-Industry_JR371839",
+      "description": "",
+      "date": "2026-12-17T12:09:34.277Z"
+    },
+    {
+      "id": "wd-salesforce-External_Career_Site-JR363190",
+      "source": "Company · Salesforce",
+      "company": "Salesforce",
+      "location": "See listing",
+      "tags": [],
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Siteundefined",
+      "description": "",
+      "date": "2026-12-17T12:09:34.277Z"
+    },
+    {
+      "id": "wd-salesforce-External_Career_Site-JR338174",
+      "source": "Company · Salesforce",
+      "title": "Software Engineering LMTS - Backend Distributed Systems",
+      "company": "Salesforce",
       "location": "2 Locations",
       "tags": [],
-      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-DFT-Engineer_JR2026202",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Software-Engineering-LMTS_JR338174",
       "description": "",
-      "date": "2026-12-17T04:03:17.316Z"
+      "date": "2026-12-17T12:09:34.277Z"
     },
     {
-      "id": "wd-nvidia-NVIDIAExternalCareerSite-JR2021098",
-      "source": "Company · NVIDIA",
-      "title": "Senior DFT Power Methodology Engineer",
-      "company": "NVIDIA",
-      "location": "US, CA, Santa Clara",
+      "id": "wd-salesforce-External_Career_Site-JR327146",
+      "source": "Company · Salesforce",
+      "title": "Salesforce Senior Technical Manager - Salesforce Marketing Cloud",
+      "company": "Salesforce",
+      "location": "4 Locations",
       "tags": [],
-      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-DFT-Power-Methodology-Engineer_JR2021098-1",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Salesforce-Senior-Technical-Manager_JR327146",
       "description": "",
-      "date": "2026-12-17T04:03:17.316Z"
+      "date": "2026-12-17T12:09:34.277Z"
     },
     {
-      "id": "wd-nvidia-NVIDIAExternalCareerSite-JR2022910",
-      "source": "Company · NVIDIA",
-      "title": "Senior Package Layout Engineer - Hardware",
-      "company": "NVIDIA",
-      "location": "6 Locations",
+      "id": "wd-salesforce-External_Career_Site-JR372859",
+      "source": "Company · Salesforce",
+      "title": "Sales Development Representative",
+      "company": "Salesforce",
+      "location": "Korea, Republic of - Seoul",
       "tags": [],
-      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Package-Layout-Engineer---Hardware_JR2022910-1",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Korea-Republic-of---Seoul/Sales-Development-Representative_JR372859",
       "description": "",
-      "date": "2026-12-17T04:03:17.316Z"
+      "date": "2026-12-17T12:09:34.277Z"
     },
     {
-      "id": "wd-nvidia-NVIDIAExternalCareerSite-JR2015873",
-      "source": "Company · NVIDIA",
-      "title": "ASIC Verification Engineer",
-      "company": "NVIDIA",
-      "location": "US, TX, Austin",
+      "id": "wd-salesforce-External_Career_Site-JR372345",
+      "source": "Company · Salesforce",
+      "title": "Senior Manager, Technical Consulting - Claudeforce / AIForce",
+      "company": "Salesforce",
+      "location": "2 Locations",
       "tags": [],
-      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-TX-Austin/ASIC-Verification-Engineer_JR2015873",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Senior-Manager--Technical-Consulting---Claudeforce---AIForce_JR372345-1",
       "description": "",
-      "date": "2026-12-17T04:03:17.316Z"
+      "date": "2026-12-17T12:09:34.277Z"
     },
     {
-      "id": "wd-nvidia-NVIDIAExternalCareerSite-JR2019840",
-      "source": "Company · NVIDIA",
-      "title": "ASIC Design Engineer - Hardware",
-      "company": "NVIDIA",
-      "location": "US, TX, Austin",
+      "id": "wd-salesforce-External_Career_Site-JR356515",
+      "source": "Company · Salesforce",
+      "title": "Associate Technical Support Engineer (French/German/ Italian/Portuguese Speaking)",
+      "company": "Salesforce",
+      "location": "India - Hyderabad",
       "tags": [],
-      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-TX-Austin/ASIC-Design-Engineer---Hardware_JR2019840",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Associate-Technical-Support-Engineer_JR356515",
       "description": "",
-      "date": "2026-12-17T04:03:17.316Z"
+      "date": "2026-12-17T12:09:34.277Z"
     },
     {
-      "id": "wd-nvidia-NVIDIAExternalCareerSite-JR2016917",
-      "source": "Company · NVIDIA",
-      "title": "Senior Formal Verification Engineer, GPU Kernels",
-      "company": "NVIDIA",
-      "location": "US, CA, Santa Clara",
+      "id": "wd-salesforce-External_Career_Site-JR344881",
+      "source": "Company · Salesforce",
+      "title": "Principal, Account Solution Engineer - IT/ITES",
+      "company": "Salesforce",
+      "location": "India - Mumbai",
       "tags": [],
-      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Formal-Verification-Engineer--GPU-Kernels_JR2016917",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Mumbai/Principal--Account-SE---IT-ITES_JR344881",
       "description": "",
-      "date": "2026-12-17T04:03:17.316Z"
+      "date": "2026-12-17T12:09:34.277Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR366387",
@@ -450,7 +1009,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Australia---Sydney/Commerical-Account-Executive---Data-Foundations--Mulesoft-Informatica-_JR366387",
       "description": "",
-      "date": "2026-12-17T04:03:15.992Z"
+      "date": "2026-12-17T12:09:34.277Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR317761",
@@ -461,7 +1020,18 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Taiwan---Remote/Named-Account-Executive_JR317761",
       "description": "",
-      "date": "2026-12-17T04:03:15.993Z"
+      "date": "2026-12-17T12:09:34.277Z"
+    },
+    {
+      "id": "wd-salesforce-External_Career_Site-JR370594",
+      "source": "Company · Salesforce",
+      "title": "Operations Manager",
+      "company": "Salesforce",
+      "location": "6 Locations",
+      "tags": [],
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Japan---Tokyo/Operations-Manager_JR370594",
+      "description": "",
+      "date": "2026-12-17T12:09:34.277Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR325037",
@@ -472,7 +1042,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Japan---Nagoya/Account-Executive--GRB-Sales--Nagoya-_JR325037",
       "description": "",
-      "date": "2026-12-17T04:03:15.993Z"
+      "date": "2026-12-17T12:09:34.277Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR360698",
@@ -483,7 +1053,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Australia---Melbourne/Account-Executive---Data-Foundations_JR360698",
       "description": "",
-      "date": "2026-12-17T04:03:15.993Z"
+      "date": "2026-12-17T12:09:34.277Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR372298",
@@ -494,7 +1064,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Ireland---Dublin/Senior-Recruiter_JR372298",
       "description": "",
-      "date": "2026-12-17T04:03:15.993Z"
+      "date": "2026-12-17T12:09:34.277Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR369105",
@@ -505,7 +1075,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Spain---Madrid/Cloud-Account-Executive--Regrello--Agentforce-Operations--covering-EMEA-Growth-Markets_JR369105",
       "description": "",
-      "date": "2026-12-17T04:03:15.993Z"
+      "date": "2026-12-17T12:09:34.277Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR367490",
@@ -516,7 +1086,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Australia---Sydney/Strategic-Account-Executive_JR367490",
       "description": "",
-      "date": "2026-12-17T04:03:15.993Z"
+      "date": "2026-12-17T12:09:34.277Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR371863",
@@ -527,7 +1097,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Head-of-Technical-Program-Management---Slack_JR371863-1",
       "description": "",
-      "date": "2026-12-17T04:03:15.993Z"
+      "date": "2026-12-16T12:09:34.277Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR369126",
@@ -538,7 +1108,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/User-Interface-User-Experience-Principal-Architect_JR369126-1",
       "description": "",
-      "date": "2026-12-17T04:03:15.993Z"
+      "date": "2026-12-16T12:09:34.894Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR372543",
@@ -549,7 +1119,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/United-Kingdom---London/Data-Scientist-Senior_JR372543",
       "description": "",
-      "date": "2026-12-17T04:03:15.993Z"
+      "date": "2026-12-16T12:09:34.894Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR372422",
@@ -560,7 +1130,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Illinois---Chicago/Senior-Principal-Partner-Success-Manager_JR372422",
       "description": "",
-      "date": "2026-12-17T04:03:15.993Z"
+      "date": "2026-12-16T12:09:34.894Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR372421",
@@ -571,7 +1141,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Illinois---Chicago/Business-Consultant-7_JR372421",
       "description": "",
-      "date": "2026-12-17T04:03:15.993Z"
+      "date": "2026-12-16T12:09:34.894Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR372562",
@@ -582,7 +1152,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/United-Kingdom---London/Forward-Deployed-Engineer_JR372562-1",
       "description": "",
-      "date": "2026-12-17T04:03:15.993Z"
+      "date": "2026-12-16T12:09:34.894Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR372420",
@@ -593,7 +1163,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Illinois---Chicago/Cloud-Account-Executive-7--NE--AMER_JR372420",
       "description": "",
-      "date": "2026-12-17T04:03:15.993Z"
+      "date": "2026-12-16T12:09:34.894Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR372561",
@@ -604,7 +1174,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/United-Kingdom---London/Forward-Deployed-Engineer_JR372561",
       "description": "",
-      "date": "2026-12-17T04:03:15.993Z"
+      "date": "2026-12-16T12:09:34.894Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR372419",
@@ -615,7 +1185,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Ireland---Dublin/Cloud-Account-Executive-8_JR372419",
       "description": "",
-      "date": "2026-12-17T04:03:15.993Z"
+      "date": "2026-12-16T12:09:34.894Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR372418",
@@ -626,7 +1196,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Specialist-Solution-Engineer-7--NE--AMER_JR372418",
       "description": "",
-      "date": "2026-12-17T04:03:15.993Z"
+      "date": "2026-12-16T12:09:34.894Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR372560",
@@ -637,7 +1207,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Australia---Sydney/Forward-Deployed-Engineer_JR372560",
       "description": "",
-      "date": "2026-12-17T04:03:15.993Z"
+      "date": "2026-12-17T12:09:34.894Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR372559",
@@ -648,7 +1218,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/United-Kingdom---London/Software-Engineering-SMTS_JR372559",
       "description": "",
-      "date": "2026-12-17T04:03:15.993Z"
+      "date": "2026-12-16T12:09:34.894Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR372415",
@@ -659,7 +1229,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Illinois---Remote/Specialist-Solution-Engineer-6_JR372415",
       "description": "",
-      "date": "2026-12-17T04:03:15.993Z"
+      "date": "2026-12-16T12:09:34.894Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR372544",
@@ -670,7 +1240,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Germany---Berlin/Software-Engineering-LMTS_JR372544",
       "description": "",
-      "date": "2026-12-17T04:03:16.580Z"
+      "date": "2026-12-16T12:09:34.894Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR372558",
@@ -681,7 +1251,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/United-Kingdom---London/Data-Scientist-Senior_JR372558",
       "description": "",
-      "date": "2026-12-17T04:03:16.580Z"
+      "date": "2026-12-16T12:09:34.894Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR368302",
@@ -692,7 +1262,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Senior-Production-Support-Engineer_JR368302",
       "description": "",
-      "date": "2026-12-17T04:03:16.580Z"
+      "date": "2026-12-16T12:09:34.894Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR372416",
@@ -703,7 +1273,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Ireland---Dublin/Cloud-Account-Executive-6_JR372416",
       "description": "",
-      "date": "2026-12-17T04:03:16.580Z"
+      "date": "2026-12-16T12:09:34.894Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR372414",
@@ -714,7 +1284,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Ireland---Dublin/Business-Development-Rep_JR372414",
       "description": "",
-      "date": "2026-12-17T04:03:16.580Z"
+      "date": "2026-12-16T12:09:34.894Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR370442",
@@ -725,7 +1295,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Senior-Product-Manager--AI-Native-Customer-Insights---Feedback_JR370442",
       "description": "",
-      "date": "2026-12-17T04:03:16.580Z"
+      "date": "2026-12-16T12:09:34.894Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR372557",
@@ -736,7 +1306,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/United-Kingdom---London/Software-Engineering-LMTS_JR372557",
       "description": "",
-      "date": "2026-12-17T04:03:16.580Z"
+      "date": "2026-12-16T12:09:34.894Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR372549",
@@ -747,139 +1317,18 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/United-Kingdom---London/User-Interface-User-Experience-Lead_JR372549",
       "description": "",
-      "date": "2026-12-17T04:03:16.580Z"
+      "date": "2026-12-16T12:09:34.894Z"
     },
     {
-      "id": "wd-salesforce-External_Career_Site-JR372807",
-      "source": "Company · Salesforce",
-      "title": "Principal Software Engineer - Edge Network",
-      "company": "Salesforce",
-      "location": "2 Locations",
+      "id": "wd-adobe-external_experienced-R173879",
+      "source": "Company · Adobe",
+      "title": "Payroll Analyst",
+      "company": "Adobe",
+      "location": "Dublin",
       "tags": [],
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Principal-Software-Engineer---Edge-Network_JR372807",
+      "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Dublin/Payroll-Analyst_R173879",
       "description": "",
-      "date": "2026-12-17T04:03:16.580Z"
-    },
-    {
-      "id": "wd-salesforce-External_Career_Site-JR372547",
-      "source": "Company · Salesforce",
-      "title": "Senior Data Scientist",
-      "company": "Salesforce",
-      "location": "United Kingdom - London",
-      "tags": [],
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/United-Kingdom---London/Senior-Data-Scientist_JR372547",
-      "description": "",
-      "date": "2026-12-17T04:03:16.580Z"
-    },
-    {
-      "id": "wd-salesforce-External_Career_Site-JR372413",
-      "source": "Company · Salesforce",
-      "title": "Cloud Account Executive 5",
-      "company": "Salesforce",
-      "location": "Australia - Sydney",
-      "tags": [],
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Australia---Sydney/Cloud-Account-Executive-5_JR372413",
-      "description": "",
-      "date": "2026-12-17T04:03:16.580Z"
-    },
-    {
-      "id": "wd-salesforce-External_Career_Site-JR372545",
-      "source": "Company · Salesforce",
-      "title": "Software Engineering SMTS",
-      "company": "Salesforce",
-      "location": "United Kingdom - London",
-      "tags": [],
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/United-Kingdom---London/Software-Engineering-SMTS_JR372545",
-      "description": "",
-      "date": "2026-12-17T04:03:16.580Z"
-    },
-    {
-      "id": "wd-salesforce-External_Career_Site-JR372542",
-      "source": "Company · Salesforce",
-      "title": "User Interface/User Experience Principal",
-      "company": "Salesforce",
-      "location": "United Kingdom - London",
-      "tags": [],
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/United-Kingdom---London/User-Interface-User-Experience-Principal_JR372542",
-      "description": "",
-      "date": "2026-12-17T04:03:16.580Z"
-    },
-    {
-      "id": "wd-salesforce-External_Career_Site-JR368053",
-      "source": "Company · Salesforce",
-      "title": "Director  Strategy & Programs",
-      "company": "Salesforce",
-      "location": "India - Bangalore",
-      "tags": [],
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Director--Strategy---Programs_JR368053",
-      "description": "",
-      "date": "2026-12-17T04:03:16.580Z"
-    },
-    {
-      "id": "wd-salesforce-External_Career_Site-JR372556",
-      "source": "Company · Salesforce",
-      "title": "Software Engineering PMTS",
-      "company": "Salesforce",
-      "location": "Germany - Berlin",
-      "tags": [],
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Germany---Berlin/Software-Engineering-PMTS_JR372556",
-      "description": "",
-      "date": "2026-12-17T04:03:16.580Z"
-    },
-    {
-      "id": "wd-salesforce-External_Career_Site-JR368713",
-      "source": "Company · Salesforce",
-      "title": "Real Estate Tech Workplace Manager",
-      "company": "Salesforce",
-      "location": "Illinois - Chicago",
-      "tags": [],
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Illinois---Chicago/REWS-Tech-Workplace-Manager_JR368713",
-      "description": "",
-      "date": "2026-12-17T04:03:16.580Z"
-    },
-    {
-      "id": "wd-salesforce-External_Career_Site-JR372555",
-      "source": "Company · Salesforce",
-      "title": "Software Engineering Architect",
-      "company": "Salesforce",
-      "location": "Germany - Berlin",
-      "tags": [],
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Germany---Berlin/Software-Engineering-Architect_JR372555",
-      "description": "",
-      "date": "2026-12-17T04:03:16.580Z"
-    },
-    {
-      "id": "wd-salesforce-External_Career_Site-JR371622",
-      "source": "Company · Salesforce",
-      "title": "Summer 2027 Intern - Slack Research, PhD",
-      "company": "Salesforce",
-      "location": "California - San Francisco",
-      "tags": [],
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Slack-Research--PhD_JR371622-1",
-      "description": "",
-      "date": "2026-12-17T04:03:16.580Z"
-    },
-    {
-      "id": "wd-salesforce-External_Career_Site-JR370070",
-      "source": "Company · Salesforce",
-      "title": "SVP & Chief Operating Officer, Missionforce",
-      "company": "Salesforce",
-      "location": "California - San Francisco",
-      "tags": [],
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/SVP---Chief-Operating-Officer--Missionforce_JR370070",
-      "description": "",
-      "date": "2026-12-17T04:03:16.580Z"
-    },
-    {
-      "id": "wd-salesforce-External_Career_Site-JR371560",
-      "source": "Company · Salesforce",
-      "title": "Manager, Global Priority Campaigns",
-      "company": "Salesforce",
-      "location": "2 Locations",
-      "tags": [],
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Georgia---Atlanta/Manager--Global-Priority-Campaigns_JR371560",
-      "description": "",
-      "date": "2026-12-17T04:03:16.580Z"
+      "date": "2026-12-17T12:09:34.327Z"
     },
     {
       "id": "wd-adobe-external_experienced-R174064",
@@ -890,7 +1339,7 @@
       "tags": [],
       "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Singapore/Senior-Director--Solution-Consulting--Asia-_R174064",
       "description": "",
-      "date": "2026-12-16T04:03:16.134Z"
+      "date": "2026-12-15T12:09:34.327Z"
     },
     {
       "id": "wd-adobe-external_experienced-R171055",
@@ -901,7 +1350,7 @@
       "tags": [],
       "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/McLean/Adobe-Customer-Solutions--ACS--Account-Executive---Public-Sector_R171055",
       "description": "",
-      "date": "2026-12-11T04:03:16.134Z"
+      "date": "2026-12-10T12:09:34.327Z"
     },
     {
       "id": "wd-adobe-external_experienced-R173837",
@@ -912,7 +1361,7 @@
       "tags": [],
       "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/Internal-Product-Manager-3_R173837",
       "description": "",
-      "date": "2026-12-11T04:03:16.134Z"
+      "date": "2026-12-10T12:09:34.327Z"
     },
     {
       "id": "wd-adobe-external_experienced-R173852",
@@ -923,7 +1372,7 @@
       "tags": [],
       "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/Production-Service-Engineer-3_R173852",
       "description": "",
-      "date": "2026-12-11T04:03:16.134Z"
+      "date": "2026-12-10T12:09:34.327Z"
     },
     {
       "id": "wd-adobe-external_experienced-R173917",
@@ -934,7 +1383,7 @@
       "tags": [],
       "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Remote-India/Sales---Solutions-Specialist_R173917",
       "description": "",
-      "date": "2026-12-10T04:03:16.134Z"
+      "date": "2026-12-09T12:09:34.327Z"
     },
     {
       "id": "wd-adobe-external_experienced-R173949",
@@ -945,7 +1394,7 @@
       "tags": [],
       "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Atlanta/Enterprise-Account-Director--Creativity-and-Productivity_R173949",
       "description": "",
-      "date": "2026-12-10T04:03:16.134Z"
+      "date": "2026-12-09T12:09:34.327Z"
     },
     {
       "id": "wd-adobe-external_experienced-R171692",
@@ -956,7 +1405,7 @@
       "tags": [],
       "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Noida/Group-Manager--Global-Customer-Operations---Growth_R171692",
       "description": "",
-      "date": "2026-12-09T04:03:16.134Z"
+      "date": "2026-12-08T12:09:34.327Z"
     },
     {
       "id": "wd-adobe-external_experienced-R168181",
@@ -967,7 +1416,7 @@
       "tags": [],
       "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/Procurement-Manager---Demand-Intelligence---Strategic-Consumption_R168181",
       "description": "",
-      "date": "2026-12-08T04:03:16.134Z"
+      "date": "2026-12-07T12:09:34.327Z"
     },
     {
       "id": "wd-adobe-external_experienced-R173894",
@@ -978,7 +1427,7 @@
       "tags": [],
       "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Lehi/Sr-Analyst--Data-Governance-and-Automation_R173894",
       "description": "",
-      "date": "2026-12-08T04:03:16.134Z"
+      "date": "2026-12-07T12:09:34.327Z"
     },
     {
       "id": "wd-adobe-external_experienced-R173877",
@@ -989,7 +1438,7 @@
       "tags": [],
       "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Noida/Regional-Manager-Licensing-Advisory_R173877",
       "description": "",
-      "date": "2026-12-08T04:03:16.134Z"
+      "date": "2026-12-07T12:09:34.327Z"
     },
     {
       "id": "wd-adobe-external_experienced-R171834",
@@ -1000,7 +1449,7 @@
       "tags": [],
       "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/Senior-Manager--Employee-Relations_R171834",
       "description": "",
-      "date": "2026-12-03T04:03:16.134Z"
+      "date": "2026-12-02T12:09:34.327Z"
     },
     {
       "id": "wd-adobe-external_experienced-R171719",
@@ -1011,7 +1460,7 @@
       "tags": [],
       "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/Machine-Learning-Engineer_R171719",
       "description": "",
-      "date": "2026-12-03T04:03:16.134Z"
+      "date": "2026-12-02T12:09:34.327Z"
     },
     {
       "id": "wd-adobe-external_experienced-R173673",
@@ -1022,18 +1471,7 @@
       "tags": [],
       "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Noida/Software-Development-Engineer-3_R173673",
       "description": "",
-      "date": "2026-11-28T04:03:16.134Z"
-    },
-    {
-      "id": "wd-adobe-external_experienced-R173790",
-      "source": "Company · Adobe",
-      "title": "Director, Deal Desk EMEA",
-      "company": "Adobe",
-      "location": "London",
-      "tags": [],
-      "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/London/Director--Deal-Desk-EMEA_R173790",
-      "description": "",
-      "date": "2026-11-27T04:03:16.134Z"
+      "date": "2026-11-27T12:09:34.327Z"
     },
     {
       "id": "wd-adobe-external_experienced-R173769",
@@ -1044,7 +1482,7 @@
       "tags": [],
       "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Bucharest/Regional-Security-and-Safety-Manager-Eastern-EMEA_R173769",
       "description": "",
-      "date": "2026-11-27T04:03:16.134Z"
+      "date": "2026-11-26T12:09:34.327Z"
     },
     {
       "id": "wd-adobe-external_experienced-R170381",
@@ -1055,7 +1493,7 @@
       "tags": [],
       "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/Sr-Analyst--External-Reporting-and-Equity-Accounting_R170381-1",
       "description": "",
-      "date": "2026-11-20T04:03:16.134Z"
+      "date": "2026-11-19T12:09:34.327Z"
     },
     {
       "id": "wd-adobe-external_experienced-R173687",
@@ -1066,7 +1504,7 @@
       "tags": [],
       "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/Solutions-Consulting-Manager_R173687",
       "description": "",
-      "date": "2026-11-19T04:03:16.134Z"
+      "date": "2026-11-18T12:09:34.327Z"
     },
     {
       "id": "wd-adobe-external_experienced-R171389",
@@ -1077,7 +1515,7 @@
       "tags": [],
       "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/McLean/Enterprise-Sales-Account-Director---DHS-DOJ_R171389",
       "description": "",
-      "date": "2026-11-17T04:03:16.134Z"
+      "date": "2026-11-17T12:09:34.327Z"
     },
     {
       "id": "wd-adobe-external_experienced-R173261",
@@ -1088,7 +1526,7 @@
       "tags": [],
       "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Paris/Regional-Security-and-Safety-Manager-for-Western---EMEA_R173261",
       "description": "",
-      "date": "2026-11-17T04:03:16.134Z"
+      "date": "2026-11-17T12:09:34.327Z"
     },
     {
       "id": "wd-adobe-external_experienced-R173441",
@@ -1099,7 +1537,7 @@
       "tags": [],
       "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/London/Senior-Manager--Labor-Relations_R173441",
       "description": "",
-      "date": "2026-11-17T04:03:16.134Z"
+      "date": "2026-11-17T12:09:34.327Z"
     },
     {
       "id": "wd-adobe-external_experienced-R171470",
@@ -1110,7 +1548,7 @@
       "tags": [],
       "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Francisco/Senior-Software-Development-Engineer_R171470",
       "description": "",
-      "date": "2026-11-17T04:03:16.797Z"
+      "date": "2026-11-17T12:09:35.007Z"
     },
     {
       "id": "wd-adobe-external_experienced-R173420",
@@ -1121,7 +1559,7 @@
       "tags": [],
       "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/Sr-Director--Revenue-Accounting_R173420",
       "description": "",
-      "date": "2026-11-17T04:03:16.797Z"
+      "date": "2026-11-17T12:09:35.007Z"
     },
     {
       "id": "wd-adobe-external_experienced-R173028",
@@ -1132,7 +1570,7 @@
       "tags": [],
       "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Bangalore/Manager--Firefly-FDE_R173028",
       "description": "",
-      "date": "2026-11-17T04:03:16.797Z"
+      "date": "2026-11-17T12:09:35.007Z"
     },
     {
       "id": "wd-adobe-external_experienced-R171220",
@@ -1143,7 +1581,7 @@
       "tags": [],
       "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/Director-and-Associate-General-Counsel--Corporate-Legal_R171220",
       "description": "",
-      "date": "2026-11-17T04:03:16.797Z"
+      "date": "2026-11-17T12:09:35.007Z"
     },
     {
       "id": "wd-adobe-external_experienced-R172776",
@@ -1154,7 +1592,7 @@
       "tags": [],
       "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/Director-of-Engineering--Real-Time-Experience--RTX-_R172776",
       "description": "",
-      "date": "2026-11-17T04:03:16.797Z"
+      "date": "2026-11-17T12:09:35.007Z"
     },
     {
       "id": "wd-adobe-external_experienced-R171924",
@@ -1165,7 +1603,7 @@
       "tags": [],
       "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Mexico-City/Sr-Technical-Account-Manager_R171924",
       "description": "",
-      "date": "2026-11-17T04:03:16.797Z"
+      "date": "2026-11-17T12:09:35.007Z"
     },
     {
       "id": "wd-adobe-external_experienced-R171875",
@@ -1176,7 +1614,7 @@
       "tags": [],
       "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/Staff-Security-Data-Engineer_R171875-1",
       "description": "",
-      "date": "2026-11-17T04:03:16.797Z"
+      "date": "2026-11-17T12:09:35.007Z"
     },
     {
       "id": "wd-adobe-external_experienced-R171717",
@@ -1187,7 +1625,7 @@
       "tags": [],
       "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/Sr-Staff-Engineer_R171717",
       "description": "",
-      "date": "2026-11-17T04:03:16.797Z"
+      "date": "2026-11-17T12:09:35.007Z"
     },
     {
       "id": "wd-adobe-external_experienced-R171768",
@@ -1198,7 +1636,7 @@
       "tags": [],
       "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/Staff-Machine-Learning-Engineer_R171768",
       "description": "",
-      "date": "2026-11-17T04:03:16.797Z"
+      "date": "2026-11-17T12:09:35.007Z"
     },
     {
       "id": "wd-adobe-external_experienced-R171638",
@@ -1209,7 +1647,7 @@
       "tags": [],
       "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/Sr-Manager--Cyber-Threat-Research---Intelligence_R171638",
       "description": "",
-      "date": "2026-11-17T04:03:16.797Z"
+      "date": "2026-11-17T12:09:35.007Z"
     },
     {
       "id": "wd-adobe-external_experienced-R171448",
@@ -1220,7 +1658,7 @@
       "tags": [],
       "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/Director-of-Technical-Accounting-and-External-Reporting--ESG-Controller_R171448",
       "description": "",
-      "date": "2026-11-17T04:03:16.797Z"
+      "date": "2026-11-17T12:09:35.007Z"
     },
     {
       "id": "wd-adobe-external_experienced-R169933",
@@ -1231,7 +1669,7 @@
       "tags": [],
       "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Noida/Enterprise-Architect--Martech---AI-_R169933",
       "description": "",
-      "date": "2026-11-17T04:03:16.797Z"
+      "date": "2026-11-17T12:09:35.007Z"
     },
     {
       "id": "wd-adobe-external_experienced-R171376",
@@ -1242,7 +1680,7 @@
       "tags": [],
       "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Seattle/Senior-Security-IAM-Engineer_R171376",
       "description": "",
-      "date": "2026-11-17T04:03:16.797Z"
+      "date": "2026-11-17T12:09:35.007Z"
     },
     {
       "id": "wd-adobe-external_experienced-R170952",
@@ -1253,7 +1691,7 @@
       "tags": [],
       "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Bangalore/Senior-Manager--Risk-Advisory---Assurance-Services--JAPAC-_R170952",
       "description": "",
-      "date": "2026-11-17T04:03:16.797Z"
+      "date": "2026-11-17T12:09:35.007Z"
     },
     {
       "id": "wd-adobe-external_experienced-R171262",
@@ -1264,7 +1702,7 @@
       "tags": [],
       "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/Software-Development-Engineer-4_R171262",
       "description": "",
-      "date": "2026-11-17T04:03:16.797Z"
+      "date": "2026-11-17T12:09:35.007Z"
     },
     {
       "id": "wd-adobe-external_experienced-R170230",
@@ -1275,7 +1713,7 @@
       "tags": [],
       "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Bangalore/Principal-Scientist---Adobe-Brand-Intelligence_R170230-1",
       "description": "",
-      "date": "2026-11-17T04:03:16.797Z"
+      "date": "2026-11-17T12:09:35.007Z"
     },
     {
       "id": "wd-adobe-external_experienced-R170641",
@@ -1286,7 +1724,7 @@
       "tags": [],
       "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Noida/Senior-Computer-Scientist--Architect-_R170641",
       "description": "",
-      "date": "2026-11-17T04:03:16.797Z"
+      "date": "2026-11-17T12:09:35.007Z"
     },
     {
       "id": "wd-adobe-external_experienced-R166065",
@@ -1297,469 +1735,29 @@
       "tags": [],
       "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Lehi/Procurement---Technology---Cloud-Category-Manager_R166065",
       "description": "",
-      "date": "2026-11-17T04:03:16.797Z"
+      "date": "2026-11-17T12:09:35.007Z"
     },
     {
-      "id": "wd-adobe-external_experienced-R174218",
+      "id": "wd-adobe-external_experienced-R174234",
       "source": "Company · Adobe",
-      "title": "Program Manager",
+      "title": "Lead Forward Deployed Engineer",
       "company": "Adobe",
       "location": "Bangalore",
       "tags": [],
-      "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Bangalore/Program-Manager_R174218",
+      "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Bangalore/Lead-Forward-Deployed-Engineer_R174234",
       "description": "",
-      "date": "2026-12-17T04:03:16.797Z"
+      "date": "2026-12-17T12:09:35.007Z"
     },
     {
-      "id": "wd-adobe-external_experienced-R174219",
+      "id": "wd-adobe-external_experienced-R173909",
       "source": "Company · Adobe",
-      "title": "Program Manager",
+      "title": "Supplier Onboarding Specialist",
       "company": "Adobe",
       "location": "Bangalore",
       "tags": [],
-      "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Bangalore/Program-Manager_R174219",
+      "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Bangalore/Purchasing-Analyst-3_R173909",
       "description": "",
-      "date": "2026-12-17T04:03:16.797Z"
-    },
-    {
-      "id": "wd-hp-ExternalCareerSite-3164195",
-      "source": "Company · HP",
-      "title": "Print Service Desk Technical Customer Support Engineer",
-      "company": "HP",
-      "location": "Dalian, Liaoning, China",
-      "tags": [],
-      "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Dalian-Liaoning-China/Print-Service-Desk-Technical-Customer-Support-Engineer---Level-4_3164195",
-      "description": "",
-      "date": "2026-12-11T04:03:16.272Z"
-    },
-    {
-      "id": "wd-hp-ExternalCareerSite-3170884",
-      "source": "Company · HP",
-      "title": "Technology Lead",
-      "company": "HP",
-      "location": "Bengaluru, Karnataka, India",
-      "tags": [],
-      "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karnataka-India/Technology-Lead_3170884",
-      "description": "",
-      "date": "2026-12-09T04:03:16.272Z"
-    },
-    {
-      "id": "wd-hp-ExternalCareerSite-UNI4648",
-      "source": "Company · HP",
-      "title": "User Experience Designer, Intelligent Experiences",
-      "company": "HP",
-      "location": "Singapore, South West, Singapore",
-      "tags": [],
-      "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Singapore-South-West-Singapore/User-Experience-Designer--Intelligent-Experiences_UNI4648-1",
-      "description": "",
-      "date": "2026-12-17T04:03:16.272Z"
-    },
-    {
-      "id": "wd-hp-ExternalCareerSite-UNI5022",
-      "source": "Company · HP",
-      "title": "商用PC产品大客户销售-校招岗",
-      "company": "HP",
-      "location": "Shenzhen, Guangdong, China",
-      "tags": [],
-      "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Shenzhen-Guangdong-China/PC-_UNI5022-1",
-      "description": "",
-      "date": "2026-12-17T04:03:16.272Z"
-    },
-    {
-      "id": "wd-hp-ExternalCareerSite-UNI5020",
-      "source": "Company · HP",
-      "title": "商用PC产品大客户销售-校招岗",
-      "company": "HP",
-      "location": "Guangzhou, Guangdong, China",
-      "tags": [],
-      "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Guangzhou-Guangdong-China/PC-_UNI5020-1",
-      "description": "",
-      "date": "2026-12-17T04:03:16.272Z"
-    },
-    {
-      "id": "wd-hp-ExternalCareerSite-UNI5026",
-      "source": "Company · HP",
-      "title": "CPS产品经理助理",
-      "company": "HP",
-      "location": "Beijing, Beijing, China",
-      "tags": [],
-      "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Beijing-Beijing-China/CPS_UNI5026-1",
-      "description": "",
-      "date": "2026-12-17T04:03:16.272Z"
-    },
-    {
-      "id": "wd-hp-ExternalCareerSite-UNI5021",
-      "source": "Company · HP",
-      "title": "HP  POLY产品销售-校招岗",
-      "company": "HP",
-      "location": "Shanghai, Shanghai, China",
-      "tags": [],
-      "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Shanghai-Shanghai-China/HP--POLY-_UNI5021-1",
-      "description": "",
-      "date": "2026-12-17T04:03:16.272Z"
-    },
-    {
-      "id": "wd-hp-ExternalCareerSite-3170972",
-      "source": "Company · HP",
-      "title": "Low Level Security Engineer",
-      "company": "HP",
-      "location": "Seongnam Si, Gyeonggi-do, Korea, Republic of",
-      "tags": [],
-      "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Seongnam-Si-Gyeonggi-do-Korea-Republic-of/Low-Level-Security-Engineer_3170972",
-      "description": "",
-      "date": "2026-12-17T04:03:16.272Z"
-    },
-    {
-      "id": "wd-hp-ExternalCareerSite-3170973",
-      "source": "Company · HP",
-      "title": "FW Security Engineer",
-      "company": "HP",
-      "location": "Seongnam Si, Gyeonggi-do, Korea, Republic of",
-      "tags": [],
-      "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Seongnam-Si-Gyeonggi-do-Korea-Republic-of/FW-Security-Engineer_3170973-1",
-      "description": "",
-      "date": "2026-12-17T04:03:16.272Z"
-    },
-    {
-      "id": "wd-hp-ExternalCareerSite-3168008",
-      "source": "Company · HP",
-      "title": "Software Product Manager Graduate Roles - HP Solutions (HPS)",
-      "company": "HP",
-      "location": "2 Locations",
-      "tags": [],
-      "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Fort-Collins-Colorado-United-States/Software-Product-Manager-Graduate-Roles---HP-Solutions--HPS-_3168008-1",
-      "description": "",
-      "date": "2026-12-17T04:03:16.272Z"
-    },
-    {
-      "id": "wd-hp-ExternalCareerSite-3156116",
-      "source": "Company · HP",
-      "title": "Planning Product Manager",
-      "company": "HP",
-      "location": "Austin, Texas, United States",
-      "tags": [],
-      "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Austin-Texas-United-States/Sr-Product-Manager---Collaboration_3156116-2",
-      "description": "",
-      "date": "2026-12-17T04:03:16.272Z"
-    },
-    {
-      "id": "wd-hp-ExternalCareerSite-3171995",
-      "source": "Company · HP",
-      "title": "Account Executive",
-      "company": "HP",
-      "location": "2 Locations",
-      "tags": [],
-      "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/All-Cities-Illinois-United-States-of-America/Account-Executive_3171995-1",
-      "description": "",
-      "date": "2026-12-17T04:03:16.272Z"
-    },
-    {
-      "id": "wd-hp-ExternalCareerSite-3172243",
-      "source": "Company · HP",
-      "title": "Chief of Staff to Print Finance Leader",
-      "company": "HP",
-      "location": "2 Locations",
-      "tags": [],
-      "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Spring-Texas-United-States/Chief-of-Staff-to-Print-Finance-Leader_3172243-1",
-      "description": "",
-      "date": "2026-12-17T04:03:16.272Z"
-    },
-    {
-      "id": "wd-hp-ExternalCareerSite-3171991",
-      "source": "Company · HP",
-      "title": "Personal Systems OPEX Senior Financial Analyst",
-      "company": "HP",
-      "location": "Tlaquepaque, Jalisco, Mexico",
-      "tags": [],
-      "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Tlaquepaque-Jalisco-Mexico/Personal-Systems-OPEX-Senior-Financial-Analyst_3171991-1",
-      "description": "",
-      "date": "2026-12-17T04:03:16.272Z"
-    },
-    {
-      "id": "wd-hp-ExternalCareerSite-3170380",
-      "source": "Company · HP",
-      "title": "PWI Inventory and SC Financial Analysis",
-      "company": "HP",
-      "location": "2 Locations",
-      "tags": [],
-      "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Corvallis-Oregon-United-States/PWI-Inventory-and-SC-Financial-Analysis_3170380-1",
-      "description": "",
-      "date": "2026-12-17T04:03:16.272Z"
-    },
-    {
-      "id": "wd-hp-ExternalCareerSite-3168177",
-      "source": "Company · HP",
-      "title": "Presales Technical Consultant",
-      "company": "HP",
-      "location": "All Cities, California, United States of America",
-      "tags": [],
-      "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/All-Cities-California-United-States-of-America/Presales-Technical-Consultant_3168177-1",
-      "description": "",
-      "date": "2026-12-17T04:03:16.272Z"
-    },
-    {
-      "id": "wd-hp-ExternalCareerSite-3168178",
-      "source": "Company · HP",
-      "title": "Presales Technical Consultant",
-      "company": "HP",
-      "location": "13 Locations",
-      "tags": [],
-      "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/All-Cities-California-United-States-of-America/Presales-Technical-Consultant_3168178-1",
-      "description": "",
-      "date": "2026-12-17T04:03:16.272Z"
-    },
-    {
-      "id": "wd-hp-ExternalCareerSite-3172247",
-      "source": "Company · HP",
-      "title": "International Captain",
-      "company": "HP",
-      "location": "Palo Alto, California, United States",
-      "tags": [],
-      "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Palo-Alto-California-United-States/International-Captain_3172247-1",
-      "description": "",
-      "date": "2026-12-17T04:03:16.272Z"
-    },
-    {
-      "id": "wd-hp-ExternalCareerSite-3165030",
-      "source": "Company · HP",
-      "title": "Systems Security Research Engineer",
-      "company": "HP",
-      "location": "Bristol, Bristol, City of, United Kingdom",
-      "tags": [],
-      "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bristol-Bristol-City-of-United-Kingdom/Endpoint-Security-Technical-Analyst_3165030-1",
-      "description": "",
-      "date": "2026-12-17T04:03:16.272Z"
-    },
-    {
-      "id": "wd-hp-ExternalCareerSite-3170756",
-      "source": "Company · HP",
-      "title": "Experienced Mechanical Design Engineer",
-      "company": "HP",
-      "location": "Corvallis, Oregon, United States of America",
-      "tags": [],
-      "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Corvallis-Oregon-United-States-of-America/Experienced-Mechanical-Design-Engineer_3170756",
-      "description": "",
-      "date": "2026-12-17T04:03:16.272Z"
-    },
-    {
-      "id": "wd-hp-ExternalCareerSite-3171703",
-      "source": "Company · HP",
-      "title": "Commercial Marketing Lead",
-      "company": "HP",
-      "location": "Mississauga, Ontario, Canada",
-      "tags": [],
-      "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Mississauga-Ontario-Canada/Commercial-Marketing-Lead_3171703-1",
-      "description": "",
-      "date": "2026-12-17T04:03:17.071Z"
-    },
-    {
-      "id": "wd-hp-ExternalCareerSite-3159320",
-      "source": "Company · HP",
-      "title": "Digital Transformation Intern",
-      "company": "HP",
-      "location": "Bogota, Distrito Capital de Bogotá, Colombia",
-      "tags": [],
-      "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bogota-Distrito-Capital-de-Bogot-Colombia/Digital-Transformation-Intern_3159320-1",
-      "description": "",
-      "date": "2026-12-17T04:03:17.071Z"
-    },
-    {
-      "id": "wd-hp-ExternalCareerSite-3169047",
-      "source": "Company · HP",
-      "title": "Retail Software Engineer",
-      "company": "HP",
-      "location": "Spring, Texas, United States",
-      "tags": [],
-      "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Spring-Texas-United-States/Retail-Software-Engineer_3169047-1",
-      "description": "",
-      "date": "2026-12-17T04:03:17.071Z"
-    },
-    {
-      "id": "wd-hp-ExternalCareerSite-3172342",
-      "source": "Company · HP",
-      "title": "Account Executive Enterprise",
-      "company": "HP",
-      "location": "Rome, Roma, Italy",
-      "tags": [],
-      "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Rome-Roma-Italy/Account-Executive-Enterprise_3172342-2",
-      "description": "",
-      "date": "2026-12-17T04:03:17.071Z"
-    },
-    {
-      "id": "wd-hp-ExternalCareerSite-3166607",
-      "source": "Company · HP",
-      "title": "Supply Chain Planning Architect - AI & SAP IBP",
-      "company": "HP",
-      "location": "2 Locations",
-      "tags": [],
-      "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Supply-Chain-Planning-Architect---AI---SAP-IBP_3166607-1",
-      "description": "",
-      "date": "2026-12-17T04:03:17.071Z"
-    },
-    {
-      "id": "wd-hp-ExternalCareerSite-3171572",
-      "source": "Company · HP",
-      "title": "MPS VAS EMEA Process Owner",
-      "company": "HP",
-      "location": "Ariana, Ariana, Tunisia",
-      "tags": [],
-      "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Ariana-Ariana-Tunisia/MPS-VAS-EMEA-Process-Owner_3171572-1",
-      "description": "",
-      "date": "2026-12-17T04:03:17.071Z"
-    },
-    {
-      "id": "wd-hp-ExternalCareerSite-3170249",
-      "source": "Company · HP",
-      "title": "Global HR Compliance Lead",
-      "company": "HP",
-      "location": "2 Locations",
-      "tags": [],
-      "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Tlaquepaque-Jalisco-Mexico/Global-HR-Compliance-Lead_3170249-1",
-      "description": "",
-      "date": "2026-12-17T04:03:17.071Z"
-    },
-    {
-      "id": "wd-hp-ExternalCareerSite-3170736",
-      "source": "Company · HP",
-      "title": "Senior Software Engineer – Agentic AI",
-      "company": "HP",
-      "location": "Bucharest, Bucureşti, Romania",
-      "tags": [],
-      "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bucharest-Bucureti-Romania/Senior-Software-Engineer---Agentic-AI_3170736-2",
-      "description": "",
-      "date": "2026-12-17T04:03:17.071Z"
-    },
-    {
-      "id": "wd-hp-ExternalCareerSite-3171977",
-      "source": "Company · HP",
-      "title": "Material Planner, Supply Chain",
-      "company": "HP",
-      "location": "Hsinchu, Hsinchu City, Taiwan Region",
-      "tags": [],
-      "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Hsinchu-Hsinchu-City-Taiwan-Region/Material-Planner--Supply-Chain_3171977-1",
-      "description": "",
-      "date": "2026-12-17T04:03:17.071Z"
-    },
-    {
-      "id": "wd-hp-ExternalCareerSite-3172054",
-      "source": "Company · HP",
-      "title": "Customer Solution Center Representative - Technical",
-      "company": "HP",
-      "location": "Bengaluru, Karnataka, India",
-      "tags": [],
-      "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karnataka-India/Customer-Solution-Center-Representative---Technical_3172054-1",
-      "description": "",
-      "date": "2026-12-17T04:03:17.071Z"
-    },
-    {
-      "id": "wd-hp-ExternalCareerSite-3172107",
-      "source": "Company · HP",
-      "title": "Customer Solution Center Representative - Technical",
-      "company": "HP",
-      "location": "Bengaluru, Karnataka, India",
-      "tags": [],
-      "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karnataka-India/Customer-Solution-Center-Representative---Technical_3172107",
-      "description": "",
-      "date": "2026-12-17T04:03:17.071Z"
-    },
-    {
-      "id": "wd-hp-ExternalCareerSite-3172057",
-      "source": "Company · HP",
-      "title": "Customer Solution Center Representative - Technical",
-      "company": "HP",
-      "location": "Bengaluru, Karnataka, India",
-      "tags": [],
-      "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karnataka-India/Customer-Solution-Center-Representative---Technical_3172057-1",
-      "description": "",
-      "date": "2026-12-17T04:03:17.071Z"
-    },
-    {
-      "id": "wd-hp-ExternalCareerSite-3168602",
-      "source": "Company · HP",
-      "title": "Commercial Inside Account Executive – German Speaking",
-      "company": "HP",
-      "location": "Sant Cugat del Valles, Barcelona, Spain",
-      "tags": [],
-      "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Commercial-Inside-Account-Executive---German-Speaking_3168602-1",
-      "description": "",
-      "date": "2026-12-17T04:03:17.071Z"
-    },
-    {
-      "id": "wd-hp-ExternalCareerSite-3172004",
-      "source": "Company · HP",
-      "title": "Customer Solution Center Representative - Technical",
-      "company": "HP",
-      "location": "Bengaluru, Karnataka, India",
-      "tags": [],
-      "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karnataka-India/Customer-Solution-Center-Representative---Technical_3172004-1",
-      "description": "",
-      "date": "2026-12-17T04:03:17.071Z"
-    },
-    {
-      "id": "wd-hp-ExternalCareerSite-3172073",
-      "source": "Company · HP",
-      "title": "Senior Linux Engineer - Agentic AI Box",
-      "company": "HP",
-      "location": "Taipei, Taipei City, Taiwan Region",
-      "tags": [],
-      "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Taipei-Taipei-City-Taiwan-Region/XMLNAME--Agentic-AI-Box--Senior-Linux-Engineer_3172073",
-      "description": "",
-      "date": "2026-12-16T04:03:17.071Z"
-    },
-    {
-      "id": "wd-hp-ExternalCareerSite-3172069",
-      "source": "Company · HP",
-      "title": "Senior BIOS/Firmware Technical Program Manager - Agentic AI Box",
-      "company": "HP",
-      "location": "Taipei, Taipei City, Taiwan Region",
-      "tags": [],
-      "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Taipei-Taipei-City-Taiwan-Region/XMLNAME--Agentic-AI-Box--Senior-BIOS-Firmware-Technical-Program-Manager_3172069",
-      "description": "",
-      "date": "2026-12-16T04:03:17.071Z"
-    },
-    {
-      "id": "wd-hp-ExternalCareerSite-3171446",
-      "source": "Company · HP",
-      "title": "Office Print Category Intern",
-      "company": "HP",
-      "location": "Ciudad de Mexico, Ciudad de Mexico, Mexico",
-      "tags": [],
-      "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Ciudad-de-Mexico-Ciudad-de-Mexico-Mexico/Office-Print-Category-Intern_3171446-1",
-      "description": "",
-      "date": "2026-12-16T04:03:17.071Z"
-    },
-    {
-      "id": "wd-hp-ExternalCareerSite-3171695",
-      "source": "Company · HP",
-      "title": "Small Medium Business (SMB) Analyst",
-      "company": "HP",
-      "location": "Bengaluru, Karnataka, India",
-      "tags": [],
-      "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karnataka-India/Small-Medium-Business--SMB--Analyst_3171695-1",
-      "description": "",
-      "date": "2026-12-16T04:03:17.071Z"
-    },
-    {
-      "id": "wd-hp-ExternalCareerSite-3169470",
-      "source": "Company · HP",
-      "title": "[Agentic AI] Technical Program Manager",
-      "company": "HP",
-      "location": "Spring, Texas, United States",
-      "tags": [],
-      "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Spring-Texas-United-States/Technical-Program-Manager_3169470-2",
-      "description": "",
-      "date": "2026-12-16T04:03:17.071Z"
-    },
-    {
-      "id": "wd-hp-ExternalCareerSite-3168562",
-      "source": "Company · HP",
-      "title": "[Agentic AI] Senior Enterprise Manageability & Policy Engineer",
-      "company": "HP",
-      "location": "2 Locations",
-      "tags": [],
-      "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Spring-Texas-United-States/Senior-Enterprise-Manageability---Policy-Engineer_3168562",
-      "description": "",
-      "date": "2026-12-16T04:03:17.071Z"
+      "date": "2026-12-17T12:09:35.007Z"
     }
   ]
 }
