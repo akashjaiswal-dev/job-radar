@@ -1,6 +1,578 @@
 {
-  "updatedAt": "2026-12-23T04:14:12.465Z",
+  "updatedAt": "2026-12-23T12:55:48.720Z",
   "jobs": [
+    {
+      "id": "wd-accenture-AccentureCareers-R00365607",
+      "source": "Company · Accenture",
+      "title": "Consultant – Information Assurance & Secure by Design",
+      "company": "Accenture",
+      "location": "See listing",
+      "tags": [],
+      "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Manchester/Consultant---Information-Assurance---Secure-by-Design_R00365607",
+      "description": "",
+      "date": "2026-12-23T12:55:46.880Z"
+    },
+    {
+      "id": "wd-accenture-AccentureCareers-R00381612",
+      "source": "Company · Accenture",
+      "title": "AI-Augmented Java Technical Architect",
+      "company": "Accenture",
+      "location": "See listing",
+      "tags": [],
+      "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Ebene/AI-Augmented-Java-Technical-Architect_R00381612",
+      "description": "",
+      "date": "2026-12-23T12:55:46.880Z"
+    },
+    {
+      "id": "wd-accenture-AccentureCareers-R00383453",
+      "source": "Company · Accenture",
+      "title": "Trust & Safety Specialist (Content Moderator) with Dutch and English",
+      "company": "Accenture",
+      "location": "See listing",
+      "tags": [],
+      "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Krakow-High-5ive-Development/Trust---Safety-Specialist--Content-Moderator--with-Dutch-and-English_R00383453-1",
+      "description": "",
+      "date": "2026-12-23T12:55:46.880Z"
+    },
+    {
+      "id": "wd-accenture-AccentureCareers-R00377598",
+      "source": "Company · Accenture",
+      "title": "Data & AI Strategy Consultant",
+      "company": "Accenture",
+      "location": "See listing",
+      "tags": [],
+      "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Stockholm/Data---AI-Consultant_R00377598",
+      "description": "",
+      "date": "2026-12-23T12:55:46.880Z"
+    },
+    {
+      "id": "wd-accenture-AccentureCareers-R00381720",
+      "source": "Company · Accenture",
+      "title": "Ingénieur(e) Data / Data Scientist – Industrie / Production",
+      "company": "Accenture",
+      "location": "See listing",
+      "tags": [],
+      "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Paris/Ingnieur-e--Data---Data-Scientist---Industrie---Production_R00381720",
+      "description": "",
+      "date": "2026-12-23T12:55:46.880Z"
+    },
+    {
+      "id": "wd-accenture-AccentureCareers-R00383585",
+      "source": "Company · Accenture",
+      "title": "Litigation and Dispute Mgmt Counsel Specialist",
+      "company": "Accenture",
+      "location": "See listing",
+      "tags": [],
+      "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Warsaw/Litigation-and-Dispute-Mgmt-Counsel-Specialist_R00383585",
+      "description": "",
+      "date": "2026-12-23T12:55:46.880Z"
+    },
+    {
+      "id": "wd-accenture-AccentureCareers-R00381996",
+      "source": "Company · Accenture",
+      "title": "Protective Services Associate Manager",
+      "company": "Accenture",
+      "location": "See listing",
+      "tags": [],
+      "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Bengaluru/Protective-Services-Associate-Manager_R00381996",
+      "description": "",
+      "date": "2026-12-23T12:55:46.880Z"
+    },
+    {
+      "id": "wd-accenture-AccentureCareers-R00362984",
+      "source": "Company · Accenture",
+      "title": "IT Service Management Specialist - Portuguese Support",
+      "company": "Accenture",
+      "location": "See listing",
+      "tags": [],
+      "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Kuala-Lumpur-Vertical-Corp-Tower-B/IT-Service-Management-Specialist---Portugese-Support_R00362984",
+      "description": "",
+      "date": "2026-12-23T12:55:46.880Z"
+    },
+    {
+      "id": "wd-accenture-AccentureCareers-R00364230",
+      "source": "Company · Accenture",
+      "title": "Workday Financials (Record to Report) Consultant",
+      "company": "Accenture",
+      "location": "See listing",
+      "tags": [],
+      "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/TX---Houston/Workday-Financials--Record-to-Report--Consultant_R00364230",
+      "description": "",
+      "date": "2026-12-22T12:55:46.880Z"
+    },
+    {
+      "id": "wd-accenture-AccentureCareers-R00377552",
+      "source": "Company · Accenture",
+      "title": "Data & AI Strategy Analyst",
+      "company": "Accenture",
+      "location": "See listing",
+      "tags": [],
+      "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Stockholm/Data---AI-Strategy-Analyst_R00377552",
+      "description": "",
+      "date": "2026-12-22T12:55:46.880Z"
+    },
+    {
+      "id": "wd-accenture-AccentureCareers-R00383578",
+      "source": "Company · Accenture",
+      "title": "Consultant / Manager Corporate & Commercial Banking & AI Consulting (all genders)",
+      "company": "Accenture",
+      "location": "See listing",
+      "tags": [],
+      "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Kronberg/Consultant---Manager-Corporate---Commercial-Banking---AI-Consulting--all-genders-_R00383578",
+      "description": "",
+      "date": "2026-12-22T12:55:46.880Z"
+    },
+    {
+      "id": "wd-accenture-AccentureCareers-R00294234",
+      "source": "Company · Accenture",
+      "title": "Experienced Consultant Retail Banking (all genders)",
+      "company": "Accenture",
+      "location": "See listing",
+      "tags": [],
+      "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Kronberg-Building-Beta/Experienced-Consulting-Banking--all-genders-_R00294234",
+      "description": "",
+      "date": "2026-12-22T12:55:46.880Z"
+    },
+    {
+      "id": "wd-accenture-AccentureCareers-R00294243",
+      "source": "Company · Accenture",
+      "title": "Senior Strategy Consultant Banking (all genders)",
+      "company": "Accenture",
+      "location": "See listing",
+      "tags": [],
+      "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Kronberg-Building-Beta/Experienced-Strategy-Consultant-Banking--all-genders-_R00294243",
+      "description": "",
+      "date": "2026-12-22T12:55:46.880Z"
+    },
+    {
+      "id": "wd-accenture-AccentureCareers-R00350368",
+      "source": "Company · Accenture",
+      "title": "AI-Enabled Process Consultant / Manager / Senior Manager",
+      "company": "Accenture",
+      "location": "See listing",
+      "tags": [],
+      "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/New-York-One-Manhattan-West-Corp/Process-Excellence-Consultant---Manager---Senior-Manager_R00350368-1",
+      "description": "",
+      "date": "2026-12-22T12:55:46.880Z"
+    },
+    {
+      "id": "wd-accenture-AccentureCareers-R00383488",
+      "source": "Company · Accenture",
+      "title": "Senior Manager - AI & Data- Process & Work Excellence",
+      "company": "Accenture",
+      "location": "See listing",
+      "tags": [],
+      "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Amsterdam/Senior-Manager---AI---Data--Process---Work-Excellence_R00383488",
+      "description": "",
+      "date": "2026-12-22T12:55:46.880Z"
+    },
+    {
+      "id": "wd-accenture-AccentureCareers-R00383509",
+      "source": "Company · Accenture",
+      "title": "Consultant - AI & Data - Process & Work Excellence",
+      "company": "Accenture",
+      "location": "See listing",
+      "tags": [],
+      "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Amsterdam/Consultant---AI---Data---Process---Work-Excellence_R00383509",
+      "description": "",
+      "date": "2026-12-22T12:55:46.880Z"
+    },
+    {
+      "id": "wd-accenture-AccentureCareers-R00381256",
+      "source": "Company · Accenture",
+      "title": "Marketing Strategy Manager and Senior manager to our Stockholm office",
+      "company": "Accenture",
+      "location": "See listing",
+      "tags": [],
+      "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Stockholm/Digital-Marketing-Strategy-Manager-Senior-manager-to-our-Stockholm-office_R00381256",
+      "description": "",
+      "date": "2026-12-22T12:55:46.880Z"
+    },
+    {
+      "id": "wd-accenture-AccentureCareers-R00337958",
+      "source": "Company · Accenture",
+      "title": "Senior Manager Govt Relation",
+      "company": "Accenture",
+      "location": "See listing",
+      "tags": [],
+      "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Mumbai/Senior-Manager-Govt-Relation_R00337958",
+      "description": "",
+      "date": "2026-12-22T12:55:46.880Z"
+    },
+    {
+      "id": "wd-accenture-AccentureCareers-R00383374",
+      "source": "Company · Accenture",
+      "title": "LIMS & Laboratory Applications Lead",
+      "company": "Accenture",
+      "location": "See listing",
+      "tags": [],
+      "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Melbourne-161-Collins-Street-Level-5/Laboratory-Technology-Associate-Manager_R00383374",
+      "description": "",
+      "date": "2026-12-22T12:55:46.880Z"
+    },
+    {
+      "id": "wd-accenture-AccentureCareers-R00383333",
+      "source": "Company · Accenture",
+      "title": "CyberSecurity Operations Consultant",
+      "company": "Accenture",
+      "location": "See listing",
+      "tags": [],
+      "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Porto/CyberSecurity-Operations-Consultant_R00383333",
+      "description": "",
+      "date": "2026-12-21T12:55:46.881Z"
+    },
+    {
+      "id": "wd-accenture-AccentureCareers-R00383331",
+      "source": "Company · Accenture",
+      "title": "CyberSecurity Operations Manager",
+      "company": "Accenture",
+      "location": "See listing",
+      "tags": [],
+      "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Porto/CyberSecurity-Operations-Manager_R00383331",
+      "description": "",
+      "date": "2026-12-21T12:55:48.720Z"
+    },
+    {
+      "id": "wd-accenture-AccentureCareers-R00383321",
+      "source": "Company · Accenture",
+      "title": "OT Associate Manager & Consultant",
+      "company": "Accenture",
+      "location": "See listing",
+      "tags": [],
+      "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/London/OT-Associate-Manager---Consultant_R00383321",
+      "description": "",
+      "date": "2026-12-21T12:55:48.720Z"
+    },
+    {
+      "id": "wd-accenture-AccentureCareers-R00381983",
+      "source": "Company · Accenture",
+      "title": "Protective Services Manager",
+      "company": "Accenture",
+      "location": "See listing",
+      "tags": [],
+      "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Seattle-1191-2nd-Avenue-Corp/Protective-Services-Manager_R00381983",
+      "description": "",
+      "date": "2026-12-21T12:55:48.720Z"
+    },
+    {
+      "id": "wd-accenture-AccentureCareers-R00361496",
+      "source": "Company · Accenture",
+      "title": "Enterprise AI Value Strategy Consultant / Manager / Senior Manager",
+      "company": "Accenture",
+      "location": "See listing",
+      "tags": [],
+      "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/New-York-One-Manhattan-West-Corp/Enterprise-AI-Value-Strategy-Consultant---Manager---Senior-Manager_R00361496",
+      "description": "",
+      "date": "2026-12-21T12:55:48.720Z"
+    },
+    {
+      "id": "wd-accenture-AccentureCareers-R00383313",
+      "source": "Company · Accenture",
+      "title": "Network Security Consultant",
+      "company": "Accenture",
+      "location": "See listing",
+      "tags": [],
+      "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/London/Network-Security-Consultant_R00383313",
+      "description": "",
+      "date": "2026-12-21T12:55:48.720Z"
+    },
+    {
+      "id": "wd-accenture-AccentureCareers-R00383310",
+      "source": "Company · Accenture",
+      "title": "SOC Modernization Consultant",
+      "company": "Accenture",
+      "location": "See listing",
+      "tags": [],
+      "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/London/SOC-Modernization-Consultant_R00383310",
+      "description": "",
+      "date": "2026-12-21T12:55:48.720Z"
+    },
+    {
+      "id": "wd-accenture-AccentureCareers-R00383309",
+      "source": "Company · Accenture",
+      "title": "SOC Modernisation Manager & Senior Manager",
+      "company": "Accenture",
+      "location": "See listing",
+      "tags": [],
+      "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/London/SOC-Modernisation-Manager---Senior-Manager_R00383309",
+      "description": "",
+      "date": "2026-12-21T12:55:48.720Z"
+    },
+    {
+      "id": "wd-accenture-AccentureCareers-R00350678",
+      "source": "Company · Accenture",
+      "title": "Threat Monitoring Lead",
+      "company": "Accenture",
+      "location": "See listing",
+      "tags": [],
+      "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/London/Threat-Monitoring-Lead_R00350678-1",
+      "description": "",
+      "date": "2026-12-21T12:55:48.720Z"
+    },
+    {
+      "id": "wd-accenture-AccentureCareers-R00383299",
+      "source": "Company · Accenture",
+      "title": "Secure AI Manager & Senior Manager",
+      "company": "Accenture",
+      "location": "See listing",
+      "tags": [],
+      "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/London-30-Fenchurch-Street/Secure-AI-Manager---Senior-Manager_R00383299-1",
+      "description": "",
+      "date": "2026-12-21T12:55:48.720Z"
+    },
+    {
+      "id": "wd-accenture-AccentureCareers-R00383279",
+      "source": "Company · Accenture",
+      "title": "Quantum Manager & Senior Manager",
+      "company": "Accenture",
+      "location": "See listing",
+      "tags": [],
+      "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/London-30-Fenchurch-Street/Quantum-Manager---Senior-Manager_R00383279",
+      "description": "",
+      "date": "2026-12-21T12:55:48.720Z"
+    },
+    {
+      "id": "wd-accenture-AccentureCareers-R00357761",
+      "source": "Company · Accenture",
+      "title": "Employment Counsel Manager (all genders)",
+      "company": "Accenture",
+      "location": "See listing",
+      "tags": [],
+      "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Dusseldorf/Employment-Counsel-Manager--all-genders-_R00357761-1",
+      "description": "",
+      "date": "2026-12-21T12:55:48.720Z"
+    },
+    {
+      "id": "wd-accenture-AccentureCareers-R00348592",
+      "source": "Company · Accenture",
+      "title": "Consultor(a) SAP  - Vaga Afirmativa PCD",
+      "company": "Accenture",
+      "location": "See listing",
+      "tags": [],
+      "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Pernambuco---Recife/Consultor-a--SAP----Vaga-Afirmativa-PCD_R00348592",
+      "description": "",
+      "date": "2026-12-21T12:55:48.720Z"
+    },
+    {
+      "id": "wd-accenture-AccentureCareers-R00368174",
+      "source": "Company · Accenture",
+      "title": "Consultor(a) Sênior CPI",
+      "company": "Accenture",
+      "location": "See listing",
+      "tags": [],
+      "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Pernambuco---Recife/Consultor-a--Snior-CPI_R00368174",
+      "description": "",
+      "date": "2026-12-21T12:55:48.720Z"
+    },
+    {
+      "id": "wd-accenture-AccentureCareers-R00253057",
+      "source": "Company · Accenture",
+      "title": "Consultor(a) SAP PS/PP/PM/QM/APM/PLM",
+      "company": "Accenture",
+      "location": "See listing",
+      "tags": [],
+      "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Pernambuco---Recife/Pessoa-Analista-e-Consultora--SAP-PP-PM-QM_R00253057",
+      "description": "",
+      "date": "2026-12-21T12:55:48.720Z"
+    },
+    {
+      "id": "wd-accenture-AccentureCareers-R00347896",
+      "source": "Company · Accenture",
+      "title": "Consultor(a) SAP ABAP",
+      "company": "Accenture",
+      "location": "See listing",
+      "tags": [],
+      "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Pernambuco---Recife/Consultor-a--SAP-ABAP_R00347896",
+      "description": "",
+      "date": "2026-12-21T12:55:48.720Z"
+    },
+    {
+      "id": "wd-accenture-AccentureCareers-R00253075",
+      "source": "Company · Accenture",
+      "title": "Consultor(a) SAP TM",
+      "company": "Accenture",
+      "location": "See listing",
+      "tags": [],
+      "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Pernambuco---Recife/Pessoa-Consultora---SAP-TM_R00253075",
+      "description": "",
+      "date": "2026-12-21T12:55:48.720Z"
+    },
+    {
+      "id": "wd-accenture-AccentureCareers-R00253071",
+      "source": "Company · Accenture",
+      "title": "Consultor(a) COUPA Funcional",
+      "company": "Accenture",
+      "location": "See listing",
+      "tags": [],
+      "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Pernambuco---Recife/Pessoas-Consultoras-COUPA_R00253071",
+      "description": "",
+      "date": "2026-12-21T12:55:48.720Z"
+    },
+    {
+      "id": "wd-accenture-AccentureCareers-R00253066",
+      "source": "Company · Accenture",
+      "title": "Consultor(a) Sênior - SAP SD",
+      "company": "Accenture",
+      "location": "See listing",
+      "tags": [],
+      "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Pernambuco---Recife/Analistas-e-Consultores-SAP-SD_R00253066",
+      "description": "",
+      "date": "2026-12-21T12:55:48.720Z"
+    },
+    {
+      "id": "wd-accenture-AccentureCareers-R00335657",
+      "source": "Company · Accenture",
+      "title": "Gerente e Consultor (a) - FSCM",
+      "company": "Accenture",
+      "location": "See listing",
+      "tags": [],
+      "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Pernambuco---Recife/Consultores-SAP-CO-FSCM-TDF-TRM-Mastersaf-OneSource-Tax_R00335657",
+      "description": "",
+      "date": "2026-12-21T12:55:48.720Z"
+    },
+    {
+      "id": "wd-accenture-AccentureCareers-R00253065",
+      "source": "Company · Accenture",
+      "title": "Consultor(a) SAP FI e FICO",
+      "company": "Accenture",
+      "location": "See listing",
+      "tags": [],
+      "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Pernambuco---Recife/Analistas-e-Consultores-SAP-FI---CO---TRM---Mastersaf_R00253065",
+      "description": "",
+      "date": "2026-12-21T12:55:48.720Z"
+    },
+    {
+      "id": "wd-salesforce-External_Career_Site-JR373792",
+      "source": "Company · Salesforce",
+      "title": "Account Executive (New Business) – Data Foundation: MuleSoft & Informatica",
+      "company": "Salesforce",
+      "location": "24 Locations",
+      "tags": [],
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Germany---Munich/Account-Executive--New-Business----Data-Foundation--MuleSoft---Informatica_JR373792",
+      "description": "",
+      "date": "2026-12-23T12:55:45.293Z"
+    },
+    {
+      "id": "wd-salesforce-External_Career_Site-JR373408",
+      "source": "Company · Salesforce",
+      "title": "Senior Offensive Security Researcher",
+      "company": "Salesforce",
+      "location": "Israel - Tel Aviv",
+      "tags": [],
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Israel---Tel-Aviv/Senior-Offensive-Security-Researcher_JR373408",
+      "description": "",
+      "date": "2026-12-23T12:55:45.293Z"
+    },
+    {
+      "id": "wd-salesforce-External_Career_Site-JR363149",
+      "source": "Company · Salesforce",
+      "title": "Offensive Security Researcher",
+      "company": "Salesforce",
+      "location": "Israel - Tel Aviv",
+      "tags": [],
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Israel---Tel-Aviv/Offensive-Security--Red-Team_JR363149",
+      "description": "",
+      "date": "2026-12-23T12:55:45.293Z"
+    },
+    {
+      "id": "wd-salesforce-External_Career_Site-JR373434",
+      "source": "Company · Salesforce",
+      "title": "Industry Advisor",
+      "company": "Salesforce",
+      "location": "Japan - Tokyo",
+      "tags": [],
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Japan---Tokyo/Industry-Advisor_JR373434",
+      "description": "",
+      "date": "2026-12-23T12:55:45.293Z"
+    },
+    {
+      "id": "wd-salesforce-External_Career_Site-JR373789",
+      "source": "Company · Salesforce",
+      "title": "Account Executive - Mid Market - Germany",
+      "company": "Salesforce",
+      "location": "5 Locations",
+      "tags": [],
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Germany---Frankfurt/Account-Executive---Mid-Market---Germany_JR373789",
+      "description": "",
+      "date": "2026-12-23T12:55:45.293Z"
+    },
+    {
+      "id": "wd-salesforce-External_Career_Site-JR370447",
+      "source": "Company · Salesforce",
+      "title": "Specialist Solution Engineer - Agentforce Operations",
+      "company": "Salesforce",
+      "location": "France - Paris",
+      "tags": [],
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/France---Paris/Specialist-Solution-Engineer---Agentforce-Operations_JR370447",
+      "description": "",
+      "date": "2026-12-23T12:55:45.293Z"
+    },
+    {
+      "id": "wd-salesforce-External_Career_Site-JR373781",
+      "source": "Company · Salesforce",
+      "title": "Senior Salesforce Developer- SMTS",
+      "company": "Salesforce",
+      "location": "2 Locations",
+      "tags": [],
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Senior-Salesforce-Developer--SMTS_JR373781",
+      "description": "",
+      "date": "2026-12-23T12:55:45.293Z"
+    },
+    {
+      "id": "wd-salesforce-External_Career_Site-JR371774",
+      "source": "Company · Salesforce",
+      "title": "Account Solution Engineer",
+      "company": "Salesforce",
+      "location": "United Kingdom - London",
+      "tags": [],
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/United-Kingdom---London/Account-Solution-Engineer_JR371774",
+      "description": "",
+      "date": "2026-12-23T12:55:45.293Z"
+    },
+    {
+      "id": "wd-salesforce-External_Career_Site-JR372327",
+      "source": "Company · Salesforce",
+      "title": "Senior Employee Recruiter",
+      "company": "Salesforce",
+      "location": "Japan - Tokyo",
+      "tags": [],
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Japan---Tokyo/Senior-Employee-Recruiter_JR372327",
+      "description": "",
+      "date": "2026-12-23T12:55:45.293Z"
+    },
+    {
+      "id": "wd-salesforce-External_Career_Site-JR358037",
+      "source": "Company · Salesforce",
+      "title": "Technical Support Engineer",
+      "company": "Salesforce",
+      "location": "2 Locations",
+      "tags": [],
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Technical-Support-Engineer_JR358037",
+      "description": "",
+      "date": "2026-12-23T12:55:45.293Z"
+    },
+    {
+      "id": "wd-salesforce-External_Career_Site-JR372520",
+      "source": "Company · Salesforce",
+      "title": "Software Engineering SMTS-SDET",
+      "company": "Salesforce",
+      "location": "2 Locations",
+      "tags": [],
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Software-Engineering-SMTS-SDET_JR372520",
+      "description": "",
+      "date": "2026-12-23T12:55:45.293Z"
+    },
+    {
+      "id": "wd-salesforce-External_Career_Site-JR371844",
+      "source": "Company · Salesforce",
+      "title": "Territory Account Executive - Travel, Transportation & Hospitality",
+      "company": "Salesforce",
+      "location": "India - Gurgaon",
+      "tags": [],
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Gurgaon/Territory-Account-Executive---Travel--Transportation---Hospitality_JR371844",
+      "description": "",
+      "date": "2026-12-23T12:55:45.293Z"
+    },
     {
       "id": "wd-salesforce-External_Career_Site-JR368161",
       "source": "Company · Salesforce",
@@ -10,7 +582,18 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Taiwan---Remote/Sales-Development-Representative--Taiwan-Market-_JR368161",
       "description": "",
-      "date": "2026-12-23T04:14:11.873Z"
+      "date": "2026-12-23T12:55:45.293Z"
+    },
+    {
+      "id": "wd-salesforce-External_Career_Site-JR369932",
+      "source": "Company · Salesforce",
+      "title": "Summer 2027 Intern- Technical Support",
+      "company": "Salesforce",
+      "location": "India - Bangalore",
+      "tags": [],
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Summer-2027-Intern--Technical-Support_JR369932",
+      "description": "",
+      "date": "2026-12-23T12:55:45.293Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR373209",
@@ -21,7 +604,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Japan---Tokyo---Remote/Technical-Architect---MuleSoft_JR373209",
       "description": "",
-      "date": "2026-12-23T04:14:11.874Z"
+      "date": "2026-12-23T12:55:45.293Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR361787",
@@ -32,7 +615,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Georgia---Remote/Named-Account-Executive--Higher-Education_JR361787",
       "description": "",
-      "date": "2026-12-23T04:14:11.874Z"
+      "date": "2026-12-22T12:55:45.293Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR373274",
@@ -43,7 +626,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineer-SMTS_JR373274",
       "description": "",
-      "date": "2026-12-23T04:14:11.874Z"
+      "date": "2026-12-22T12:55:45.293Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR349580",
@@ -54,7 +637,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Australia---Sydney/Senior-Principal-Forward-Deployed-Engineer---Agentic-Voice_JR349580",
       "description": "",
-      "date": "2026-12-23T04:14:11.874Z"
+      "date": "2026-12-23T12:55:45.293Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR372718",
@@ -65,7 +648,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineering-PMTS_JR372718",
       "description": "",
-      "date": "2026-12-23T04:14:11.874Z"
+      "date": "2026-12-22T12:55:45.293Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR371944",
@@ -76,7 +659,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Virginia---Mclean/AVP--Sales--Digital--Global-Public-Sector_JR371944",
       "description": "",
-      "date": "2026-12-23T04:14:11.874Z"
+      "date": "2026-12-22T12:55:45.293Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR372429",
@@ -87,7 +670,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/New-York---New-York/Industry-Security-Executive--Financial-Services--Office-of-the-CISO_JR372429",
       "description": "",
-      "date": "2026-12-23T04:14:11.874Z"
+      "date": "2026-12-22T12:55:45.862Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR372565",
@@ -98,7 +681,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Washington---Bellevue/Industry-Security-Executive--Healthcare---Life-Sciences--Office-of-the-CISO_JR372565-1",
       "description": "",
-      "date": "2026-12-23T04:14:11.874Z"
+      "date": "2026-12-22T12:55:45.862Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR364153",
@@ -109,7 +692,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---Irvine/Small--Medium-and-Growth-Business---Account-Executive---Irvine_JR364153",
       "description": "",
-      "date": "2026-12-23T04:14:11.874Z"
+      "date": "2026-12-22T12:55:45.862Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR366387",
@@ -120,7 +703,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Australia---Sydney/Commerical-Account-Executive---Data-Foundations--Mulesoft-Informatica-_JR366387",
       "description": "",
-      "date": "2026-12-23T04:14:11.874Z"
+      "date": "2026-12-23T12:55:45.862Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR368821",
@@ -131,7 +714,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Argentina---Buenos-Aires/Senior-Software-Engineering---Industry---Emerging-Solutions_JR368821",
       "description": "",
-      "date": "2026-12-23T04:14:11.874Z"
+      "date": "2026-12-22T12:55:45.862Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR352007",
@@ -142,7 +725,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Qualified-Success-Architect--University_JR352007",
       "description": "",
-      "date": "2026-12-23T04:14:11.874Z"
+      "date": "2026-12-22T12:55:45.862Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR364157",
@@ -153,7 +736,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Small--Medium-and-Growth-Business---Account-Executive---San-Francisco_JR364157",
       "description": "",
-      "date": "2026-12-23T04:14:11.874Z"
+      "date": "2026-12-22T12:55:45.862Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR371631",
@@ -164,7 +747,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Slack-Research--Undergrad_JR371631-2",
       "description": "",
-      "date": "2026-12-23T04:14:11.874Z"
+      "date": "2026-12-22T12:55:45.862Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR367484",
@@ -175,18 +758,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Texas---Austin/Strategic-Account-Executive_JR367484-1",
       "description": "",
-      "date": "2026-12-23T04:14:11.874Z"
-    },
-    {
-      "id": "wd-salesforce-External_Career_Site-JR373427",
-      "source": "Company · Salesforce",
-      "title": "Named Account Executive, Malaysia",
-      "company": "Salesforce",
-      "location": "Singapore - Singapore",
-      "tags": [],
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Singapore---Singapore/Named-Account-Executive--Malaysia_JR373427",
-      "description": "",
-      "date": "2026-12-23T04:14:11.874Z"
+      "date": "2026-12-22T12:55:45.862Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR372898",
@@ -197,7 +769,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Israel---Tel-Aviv/Senior-Software-Engineer---Recover-Team--Platform-Security_JR372898",
       "description": "",
-      "date": "2026-12-23T04:14:11.874Z"
+      "date": "2026-12-22T12:55:45.862Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR372191",
@@ -208,7 +780,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/AI-ML-Technical-Architect-Senior-Technical-Architect_JR372191",
       "description": "",
-      "date": "2026-12-23T04:14:11.874Z"
+      "date": "2026-12-22T12:55:45.862Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR363330",
@@ -219,7 +791,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Switzerland---Lausanne/Named-Account-Executive_JR363330",
       "description": "",
-      "date": "2026-12-23T04:14:11.874Z"
+      "date": "2026-12-22T12:55:45.862Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR368314",
@@ -230,7 +802,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/LMTS---Lead-AI-ML-Engineer--LLM-Post-Training-_JR368314",
       "description": "",
-      "date": "2026-12-23T04:14:12.465Z"
+      "date": "2026-12-22T12:55:45.862Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR371840",
@@ -241,18 +813,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Mumbai/Enterprise-Account-Executive---IT-ITES_JR371840",
       "description": "",
-      "date": "2026-12-23T04:14:12.465Z"
-    },
-    {
-      "id": "wd-salesforce-External_Career_Site-JR339999",
-      "source": "Company · Salesforce",
-      "title": "PMTS, Software Engineering",
-      "company": "Salesforce",
-      "location": "India - Bangalore",
-      "tags": [],
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Principal-Member-of-Technical-Staff--PMTS----Core-Metadata-Platform--Informatica-CDGC-_JR339999",
-      "description": "",
-      "date": "2026-12-23T04:14:12.465Z"
+      "date": "2026-12-22T12:55:45.862Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR373440",
@@ -263,7 +824,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Salesforce-Project-Manager_JR373440-1",
       "description": "",
-      "date": "2026-12-23T04:14:12.465Z"
+      "date": "2026-12-22T12:55:45.862Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR355896",
@@ -274,7 +835,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Senior-Salesforce-Project-Manager--Salesforce-Implementation-Experience-Mandatory-_JR355896",
       "description": "",
-      "date": "2026-12-23T04:14:12.465Z"
+      "date": "2026-12-22T12:55:45.862Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR313065",
@@ -285,7 +846,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Australia---Sydney/Enterprise-Account-Executive_JR313065",
       "description": "",
-      "date": "2026-12-23T04:14:12.465Z"
+      "date": "2026-12-22T12:55:45.862Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR242535",
@@ -296,7 +857,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Australia---Sydney/Account-Executive---Commercial_JR242535",
       "description": "",
-      "date": "2026-12-23T04:14:12.465Z"
+      "date": "2026-12-22T12:55:45.862Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR371615",
@@ -307,7 +868,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Principal-Member-of-Technical-Staff---Core-Migration_JR371615",
       "description": "",
-      "date": "2026-12-22T04:14:12.465Z"
+      "date": "2026-12-21T12:55:45.862Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR373421",
@@ -318,128 +879,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Lead-AI-Engineer---Agent-Optimization---RL_JR373421",
       "description": "",
-      "date": "2026-12-22T04:14:12.465Z"
-    },
-    {
-      "id": "wd-salesforce-External_Career_Site-JR373378",
-      "source": "Company · Salesforce",
-      "title": "Forward Deployed Engineer",
-      "company": "Salesforce",
-      "location": "Norway - Oslo",
-      "tags": [],
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Norway---Oslo/Forward-Deployed-Engineer_JR373378",
-      "description": "",
-      "date": "2026-12-23T04:14:12.465Z"
-    },
-    {
-      "id": "wd-salesforce-External_Career_Site-JR373412",
-      "source": "Company · Salesforce",
-      "title": "Software Engineer",
-      "company": "Salesforce",
-      "location": "New York - New York",
-      "tags": [],
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/New-York---New-York/Software-Engineering_JR373412",
-      "description": "",
-      "date": "2026-12-22T04:14:12.465Z"
-    },
-    {
-      "id": "wd-salesforce-External_Career_Site-JR368846",
-      "source": "Company · Salesforce",
-      "title": "Principal Software Engineer, Infrastructure & Service Mesh",
-      "company": "Salesforce",
-      "location": "2 Locations",
-      "tags": [],
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Infrastructure-Service-Mesh-Principal--Software-Engineer_JR368846",
-      "description": "",
-      "date": "2026-12-22T04:14:12.465Z"
-    },
-    {
-      "id": "wd-salesforce-External_Career_Site-JR370176",
-      "source": "Company · Salesforce",
-      "title": "Security GRC Senior Analyst",
-      "company": "Salesforce",
-      "location": "2 Locations",
-      "tags": [],
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Washington---Bellevue/Security-GRC-Senior-Analyst_JR370176",
-      "description": "",
-      "date": "2026-12-22T04:14:12.465Z"
-    },
-    {
-      "id": "wd-salesforce-External_Career_Site-JR369964",
-      "source": "Company · Salesforce",
-      "title": "Senior Software Engineer - Management Plane Engineering",
-      "company": "Salesforce",
-      "location": "2 Locations",
-      "tags": [],
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Senior-Software-Engineer---Management-Plane-Engineering_JR369964",
-      "description": "",
-      "date": "2026-12-22T04:14:12.465Z"
-    },
-    {
-      "id": "wd-salesforce-External_Career_Site-JR369641",
-      "source": "Company · Salesforce",
-      "title": "Senior Member of Technical Staff: Autonomous AI Security",
-      "company": "Salesforce",
-      "location": "2 Locations",
-      "tags": [],
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Washington---Bellevue/Senior-Member-of-Technical-Staff--Autonomous-AI-Security_JR369641",
-      "description": "",
-      "date": "2026-12-22T04:14:12.465Z"
-    },
-    {
-      "id": "wd-salesforce-External_Career_Site-JR366525",
-      "source": "Company · Salesforce",
-      "title": "Influencer Marketing Manager",
-      "company": "Salesforce",
-      "location": "5 Locations",
-      "tags": [],
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Influencer-Marketing-Manager_JR366525",
-      "description": "",
-      "date": "2026-12-22T04:14:12.465Z"
-    },
-    {
-      "id": "wd-salesforce-External_Career_Site-JR277567",
-      "source": "Company · Salesforce",
-      "title": "SMB Account Executive - Agentforce",
-      "company": "Salesforce",
-      "location": "2 Locations",
-      "tags": [],
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/New-York---New-York/SMB-Account-Executive---Agentforce---Data-Cloud_JR277567",
-      "description": "",
-      "date": "2026-12-22T04:14:12.465Z"
-    },
-    {
-      "id": "wd-salesforce-External_Career_Site-JR344578",
-      "source": "Company · Salesforce",
-      "title": "Enterprise Account Executive, Apromore",
-      "company": "Salesforce",
-      "location": "11 Locations",
-      "tags": [],
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Enterprise-Account-Executive--Apromore-Specialist_JR344578",
-      "description": "",
-      "date": "2026-12-22T04:14:12.465Z"
-    },
-    {
-      "id": "wd-salesforce-External_Career_Site-JR363305",
-      "source": "Company · Salesforce",
-      "title": "Staff Software Engineer, Data Infrastructure",
-      "company": "Salesforce",
-      "location": "4 Locations",
-      "tags": [],
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Staff-Software-Engineer--Data-Infrastructure_JR363305-1",
-      "description": "",
-      "date": "2026-12-22T04:14:12.465Z"
-    },
-    {
-      "id": "wd-salesforce-External_Career_Site-JR364628",
-      "source": "Company · Salesforce",
-      "title": "Software Engineer Junior — AI, Automation & Data",
-      "company": "Salesforce",
-      "location": "Mexico - Mexico City",
-      "tags": [],
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Mexico---Mexico-City/Software-Engineer-Junior---Automation---Reliability_JR364628",
-      "description": "",
-      "date": "2026-12-22T04:14:12.465Z"
+      "date": "2026-12-21T12:55:45.862Z"
     }
   ]
 }
