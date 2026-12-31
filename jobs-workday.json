@@ -1,6 +1,446 @@
 {
-  "updatedAt": "2026-12-31T13:43:19.703Z",
+  "updatedAt": "2026-12-31T22:59:46.454Z",
   "jobs": [
+    {
+      "id": "wd-nvidia-NVIDIAExternalCareerSite-JR2023908",
+      "source": "Company · NVIDIA",
+      "title": "Senior Software Development Engineer in Test - Datacenter Server OS",
+      "company": "NVIDIA",
+      "location": "US, CA, Santa Clara",
+      "tags": [],
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Software-Development-Engineer-in-Test---Datacenter-Server-OS_JR2023908",
+      "description": "",
+      "date": "2026-12-31T22:59:45.740Z"
+    },
+    {
+      "id": "wd-nvidia-NVIDIAExternalCareerSite-JR2032365",
+      "source": "Company · NVIDIA",
+      "title": "Senior Account Manager – Healthcare ISV",
+      "company": "NVIDIA",
+      "location": "3 Locations",
+      "tags": [],
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Account-Manager---Healthcare-ISV_JR2032365",
+      "description": "",
+      "date": "2026-12-31T22:59:45.740Z"
+    },
+    {
+      "id": "wd-nvidia-NVIDIAExternalCareerSite-JR2026448",
+      "source": "Company · NVIDIA",
+      "title": "Facilities Services Manager",
+      "company": "NVIDIA",
+      "location": "US, CA, Santa Clara",
+      "tags": [],
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Facilities-Services-Manager_JR2026448",
+      "description": "",
+      "date": "2026-12-31T22:59:45.740Z"
+    },
+    {
+      "id": "wd-nvidia-NVIDIAExternalCareerSite-JR2024570",
+      "source": "Company · NVIDIA",
+      "title": "Senior Distributed Software Engineer, Golang - DGX Cloud",
+      "company": "NVIDIA",
+      "location": "2 Locations",
+      "tags": [],
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Distributed-Software-Engineer--Golang---DGX-Cloud_JR2024570-1",
+      "description": "",
+      "date": "2026-12-31T22:59:45.740Z"
+    },
+    {
+      "id": "wd-nvidia-NVIDIAExternalCareerSite-JR2020790",
+      "source": "Company · NVIDIA",
+      "title": "Senior DFT Engineer",
+      "company": "NVIDIA",
+      "location": "US, CA, Santa Clara",
+      "tags": [],
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-DFT-Engineer_JR2020790",
+      "description": "",
+      "date": "2026-12-31T22:59:45.740Z"
+    },
+    {
+      "id": "wd-nvidia-NVIDIAExternalCareerSite-JR2032362",
+      "source": "Company · NVIDIA",
+      "title": "Principal SONiC-SAI Networking Architect",
+      "company": "NVIDIA",
+      "location": "2 Locations",
+      "tags": [],
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Ukraine-Kyiv/Principal-SONiC-SAI-Networking-Architect_JR2032362",
+      "description": "",
+      "date": "2026-12-31T22:59:45.740Z"
+    },
+    {
+      "id": "wd-nvidia-NVIDIAExternalCareerSite-JR2032461",
+      "source": "Company · NVIDIA",
+      "title": "Senior Software Development Engineer in Test, Confidential Computing - SDET",
+      "company": "NVIDIA",
+      "location": "US, CA, Santa Clara",
+      "tags": [],
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Software-Development-Engineer-in-Test--Confidential-Computing---SDET_JR2032461",
+      "description": "",
+      "date": "2026-12-31T22:59:45.740Z"
+    },
+    {
+      "id": "wd-nvidia-NVIDIAExternalCareerSite-JR2032634",
+      "source": "Company · NVIDIA",
+      "title": "Senior Technical Marketing Engineer, Quantum Computing",
+      "company": "NVIDIA",
+      "location": "US, CA, Remote",
+      "tags": [],
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Remote/Senior-Technical-Marketing-Engineer--Quantum-Computing_JR2032634",
+      "description": "",
+      "date": "2026-12-31T22:59:45.740Z"
+    },
+    {
+      "id": "wd-nvidia-NVIDIAExternalCareerSite-JR2032635",
+      "source": "Company · NVIDIA",
+      "title": "Senior Technical Marketing Engineer, Quantum Computing Applications",
+      "company": "NVIDIA",
+      "location": "US, CA, Remote",
+      "tags": [],
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Remote/Senior-Technical-Marketing-Engineer--Quantum-Computing-Applications_JR2032635",
+      "description": "",
+      "date": "2026-12-31T22:59:45.740Z"
+    },
+    {
+      "id": "wd-nvidia-NVIDIAExternalCareerSite-JR2032499",
+      "source": "Company · NVIDIA",
+      "title": "Senior Product Manager - Data Center GPU",
+      "company": "NVIDIA",
+      "location": "US, CA, Santa Clara",
+      "tags": [],
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Product-Manager---Data-Center-GPU_JR2032499",
+      "description": "",
+      "date": "2026-12-31T22:59:45.740Z"
+    },
+    {
+      "id": "wd-nvidia-NVIDIAExternalCareerSite-JR2022585",
+      "source": "Company · NVIDIA",
+      "title": "Global Account Manager, Developer Relations - Amazon",
+      "company": "NVIDIA",
+      "location": "3 Locations",
+      "tags": [],
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Global-Account-Manager--Developer-Relations---Amazon_JR2022585",
+      "description": "",
+      "date": "2026-12-31T22:59:45.740Z"
+    },
+    {
+      "id": "wd-nvidia-NVIDIAExternalCareerSite-JR2021271",
+      "source": "Company · NVIDIA",
+      "title": "Senior AI Network Modeling Architect",
+      "company": "NVIDIA",
+      "location": "Israel, Tel Aviv",
+      "tags": [],
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Tel-Aviv/Senior-Network-Modeling-Architect_JR2021271",
+      "description": "",
+      "date": "2026-12-31T22:59:45.740Z"
+    },
+    {
+      "id": "wd-nvidia-NVIDIAExternalCareerSite-JR2024421",
+      "source": "Company · NVIDIA",
+      "title": "Principal Block and File Storage Software Engineer, Linux - DGX Cloud",
+      "company": "NVIDIA",
+      "location": "US, CA, Santa Clara",
+      "tags": [],
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Principal-Block-File-Storage-Software-Engineer--Linux---DGX-Cloud_JR2024421",
+      "description": "",
+      "date": "2026-12-31T22:59:45.740Z"
+    },
+    {
+      "id": "wd-nvidia-NVIDIAExternalCareerSite-JR2015072",
+      "source": "Company · NVIDIA",
+      "title": "Senior Software Verification Engineer",
+      "company": "NVIDIA",
+      "location": "2 Locations",
+      "tags": [],
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Raanana/Senior-Software-Verification-Engineer_JR2015072",
+      "description": "",
+      "date": "2026-12-31T22:59:45.740Z"
+    },
+    {
+      "id": "wd-nvidia-NVIDIAExternalCareerSite-JR2029951",
+      "source": "Company · NVIDIA",
+      "title": "Physical Design CAD Engineer",
+      "company": "NVIDIA",
+      "location": "2 Locations",
+      "tags": [],
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/Physical-Design-CAD-Engineer_JR2029951-1",
+      "description": "",
+      "date": "2026-12-31T22:59:45.740Z"
+    },
+    {
+      "id": "wd-nvidia-NVIDIAExternalCareerSite-JR2029865",
+      "source": "Company · NVIDIA",
+      "title": "Physical Design Backend STA Engineer",
+      "company": "NVIDIA",
+      "location": "2 Locations",
+      "tags": [],
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/Physical-Design-Backend-STA-Engineer_JR2029865",
+      "description": "",
+      "date": "2026-12-31T22:59:45.740Z"
+    },
+    {
+      "id": "wd-nvidia-NVIDIAExternalCareerSite-JR2021473",
+      "source": "Company · NVIDIA",
+      "title": "Principal Chip Lead, Silicon Co-Design Group",
+      "company": "NVIDIA",
+      "location": "US, CA, Santa Clara",
+      "tags": [],
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Principal-Chip-Lead--Silicon-Co-Design-Group_JR2021473",
+      "description": "",
+      "date": "2026-12-30T22:59:45.740Z"
+    },
+    {
+      "id": "wd-nvidia-NVIDIAExternalCareerSite-JR2025466",
+      "source": "Company · NVIDIA",
+      "title": "Senior System Integration and Validation Engineer",
+      "company": "NVIDIA",
+      "location": "US, CA, Santa Clara",
+      "tags": [],
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-System-Integration-and-Validation-Engineer_JR2025466",
+      "description": "",
+      "date": "2026-12-30T22:59:45.740Z"
+    },
+    {
+      "id": "wd-nvidia-NVIDIAExternalCareerSite-JR2012481",
+      "source": "Company · NVIDIA",
+      "title": "Senior Manager, System Co-Design Manager - SCG Team",
+      "company": "NVIDIA",
+      "location": "US, CA, Santa Clara",
+      "tags": [],
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Manager--System-Co-Design-Manager---SCG-Team_JR2012481",
+      "description": "",
+      "date": "2026-12-30T22:59:45.740Z"
+    },
+    {
+      "id": "wd-nvidia-NVIDIAExternalCareerSite-JR2029043",
+      "source": "Company · NVIDIA",
+      "title": "Senior Power and Thermal Architect",
+      "company": "NVIDIA",
+      "location": "US, CA, Santa Clara",
+      "tags": [],
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Power-and-Thermal-Architect_JR2029043-1",
+      "description": "",
+      "date": "2026-12-30T22:59:45.740Z"
+    },
+    {
+      "id": "wd-nvidia-NVIDIAExternalCareerSite-JR2020424",
+      "source": "Company · NVIDIA",
+      "title": "System Verification Co-Design Engineer - Speed and Rel",
+      "company": "NVIDIA",
+      "location": "US, CA, Santa Clara",
+      "tags": [],
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/System-Verification-Co-Design-Engineer---Speed-and-Rel_JR2020424",
+      "description": "",
+      "date": "2026-12-30T22:59:46.454Z"
+    },
+    {
+      "id": "wd-nvidia-NVIDIAExternalCareerSite-JR2027684",
+      "source": "Company · NVIDIA",
+      "title": "SRAM Design Engineer",
+      "company": "NVIDIA",
+      "location": "US, CA, Santa Clara",
+      "tags": [],
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/SRAM-Design-Engineer_JR2027684",
+      "description": "",
+      "date": "2026-12-30T22:59:46.454Z"
+    },
+    {
+      "id": "wd-nvidia-NVIDIAExternalCareerSite-JR2022177",
+      "source": "Company · NVIDIA",
+      "title": "Principal System Power Management and Performance Architect",
+      "company": "NVIDIA",
+      "location": "3 Locations",
+      "tags": [],
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Principal-System-Power-Management-and-Performance-Architect_JR2022177",
+      "description": "",
+      "date": "2026-12-30T22:59:46.454Z"
+    },
+    {
+      "id": "wd-nvidia-NVIDIAExternalCareerSite-JR2022380",
+      "source": "Company · NVIDIA",
+      "title": "Senior System Integration Engineer, Memory",
+      "company": "NVIDIA",
+      "location": "5 Locations",
+      "tags": [],
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-System-Integration-Engineer--Memory_JR2022380",
+      "description": "",
+      "date": "2026-12-30T22:59:46.454Z"
+    },
+    {
+      "id": "wd-nvidia-NVIDIAExternalCareerSite-JR2031191",
+      "source": "Company · NVIDIA",
+      "title": "Senior Software Engineer, AI Storage Infrastructure",
+      "company": "NVIDIA",
+      "location": "2 Locations",
+      "tags": [],
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Software-Engineer--AI-Storage-Infrastructure_JR2031191",
+      "description": "",
+      "date": "2026-12-30T22:59:46.454Z"
+    },
+    {
+      "id": "wd-nvidia-NVIDIAExternalCareerSite-JR2032156",
+      "source": "Company · NVIDIA",
+      "title": "Platform Software Engineer – Factory",
+      "company": "NVIDIA",
+      "location": "India, Bengaluru",
+      "tags": [],
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Bengaluru/Platform-Software-Engineer---Factory_JR2032156",
+      "description": "",
+      "date": "2026-12-31T22:59:46.454Z"
+    },
+    {
+      "id": "wd-nvidia-NVIDIAExternalCareerSite-JR2032599",
+      "source": "Company · NVIDIA",
+      "title": "HPC Operations Engineer - EDA Infrastructure",
+      "company": "NVIDIA",
+      "location": "India, Bengaluru",
+      "tags": [],
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Bengaluru/HPC-Operations-Engineer---EDA-Infrastructure_JR2032599",
+      "description": "",
+      "date": "2026-12-31T22:59:46.454Z"
+    },
+    {
+      "id": "wd-nvidia-NVIDIAExternalCareerSite-JR2032483",
+      "source": "Company · NVIDIA",
+      "title": "Global Commodity Manager",
+      "company": "NVIDIA",
+      "location": "US, CA, Santa Clara",
+      "tags": [],
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Global-Commodity-Manager_JR2032483",
+      "description": "",
+      "date": "2026-12-30T22:59:46.454Z"
+    },
+    {
+      "id": "wd-nvidia-NVIDIAExternalCareerSite-JR2030634",
+      "source": "Company · NVIDIA",
+      "title": "NPI PCB Material Program Manager",
+      "company": "NVIDIA",
+      "location": "US, CA, Santa Clara",
+      "tags": [],
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NPI-PCB-Material-Program-Manager_JR2030634-1",
+      "description": "",
+      "date": "2026-12-30T22:59:46.454Z"
+    },
+    {
+      "id": "wd-nvidia-NVIDIAExternalCareerSite-JR2031575",
+      "source": "Company · NVIDIA",
+      "title": "Senior Materials Planner",
+      "company": "NVIDIA",
+      "location": "US, CA, Santa Clara",
+      "tags": [],
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Materials-Planner_JR2031575",
+      "description": "",
+      "date": "2026-12-30T22:59:46.454Z"
+    },
+    {
+      "id": "wd-nvidia-NVIDIAExternalCareerSite-JR2026658",
+      "source": "Company · NVIDIA",
+      "title": "Senior Storage Infrastructure Software Engineer - EDA Infrastructure",
+      "company": "NVIDIA",
+      "location": "4 Locations",
+      "tags": [],
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Storage-Infrastructure-Software-Engineer_JR2026658",
+      "description": "",
+      "date": "2026-12-30T22:59:46.454Z"
+    },
+    {
+      "id": "wd-nvidia-NVIDIAExternalCareerSite-JR2032242",
+      "source": "Company · NVIDIA",
+      "title": "Senior Performance Engineer - DGX Cloud",
+      "company": "NVIDIA",
+      "location": "5 Locations",
+      "tags": [],
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Performance-Engineer---DGX-Cloud_JR2032242",
+      "description": "",
+      "date": "2026-12-30T22:59:46.454Z"
+    },
+    {
+      "id": "wd-nvidia-NVIDIAExternalCareerSite-JR2028130",
+      "source": "Company · NVIDIA",
+      "title": "Senior Systems Design Engineer",
+      "company": "NVIDIA",
+      "location": "US, CA, Santa Clara",
+      "tags": [],
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Systems-Design-Engineer_JR2028130",
+      "description": "",
+      "date": "2026-12-30T22:59:46.454Z"
+    },
+    {
+      "id": "wd-nvidia-NVIDIAExternalCareerSite-JR2027873",
+      "source": "Company · NVIDIA",
+      "title": "Senior Perception Software Engineer",
+      "company": "NVIDIA",
+      "location": "4 Locations",
+      "tags": [],
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Remote/Senior-Perception-Software-Engineer_JR2027873",
+      "description": "",
+      "date": "2026-12-30T22:59:46.454Z"
+    },
+    {
+      "id": "wd-nvidia-NVIDIAExternalCareerSite-JR2020277",
+      "source": "Company · NVIDIA",
+      "title": "PCB Design Layout Engineer",
+      "company": "NVIDIA",
+      "location": "US, CA, Santa Clara",
+      "tags": [],
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PCB-Design-Layout-Engineer_JR2020277",
+      "description": "",
+      "date": "2026-12-30T22:59:46.454Z"
+    },
+    {
+      "id": "wd-nvidia-NVIDIAExternalCareerSite-JR2028394",
+      "source": "Company · NVIDIA",
+      "title": "Senior System Software Engineer – Data Center GPU Compute Diagnostics",
+      "company": "NVIDIA",
+      "location": "US, NC, Durham",
+      "tags": [],
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-NC-Durham/System-Software-Engineer---Data-Center-GPU-Compute-Diagnostics_JR2028394",
+      "description": "",
+      "date": "2026-12-30T22:59:46.454Z"
+    },
+    {
+      "id": "wd-nvidia-NVIDIAExternalCareerSite-JR2032315",
+      "source": "Company · NVIDIA",
+      "title": "Failure Analysis Hardware Engineer",
+      "company": "NVIDIA",
+      "location": "Israel, Yokneam",
+      "tags": [],
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/Failure-Analysis-Hardware-Engineer_JR2032315",
+      "description": "",
+      "date": "2026-12-30T22:59:46.454Z"
+    },
+    {
+      "id": "wd-nvidia-NVIDIAExternalCareerSite-JR2032434",
+      "source": "Company · NVIDIA",
+      "title": "Senior IC Post-Silicon Test Engineer",
+      "company": "NVIDIA",
+      "location": "Israel, Yokneam",
+      "tags": [],
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/Senior-IC-Post-Silicon-Test-Engineer_JR2032434",
+      "description": "",
+      "date": "2026-12-30T22:59:46.454Z"
+    },
+    {
+      "id": "wd-nvidia-NVIDIAExternalCareerSite-JR2032382",
+      "source": "Company · NVIDIA",
+      "title": "Senior System Software Engineer - LInux Kernel and OS",
+      "company": "NVIDIA",
+      "location": "US, CA, Remote",
+      "tags": [],
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Remote/Senior-System-Software-Engineer_JR2032382",
+      "description": "",
+      "date": "2026-12-30T22:59:46.454Z"
+    },
+    {
+      "id": "wd-nvidia-NVIDIAExternalCareerSite-JR2029837",
+      "source": "Company · NVIDIA",
+      "title": "Senior Data Engineer, Operational Excellence - EDA Infrastructure",
+      "company": "NVIDIA",
+      "location": "5 Locations",
+      "tags": [],
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Remote/Senior-Data-Engineer--Operational-Excellence---EDA-Infrastructure_JR2029837",
+      "description": "",
+      "date": "2026-12-30T22:59:46.454Z"
+    },
     {
       "id": "wd-salesforce-External_Career_Site-JR373992",
       "source": "Company · Salesforce",
@@ -10,7 +450,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Ireland---Dublin/Associate-Manager-Sponsorship-Marketing_JR373992",
       "description": "",
-      "date": "2026-12-31T13:43:19.118Z"
+      "date": "2026-12-31T22:59:45.396Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR372887",
@@ -21,7 +461,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/United-Kingdom---London/Senior-Manager--Field-Marketing_JR372887",
       "description": "",
-      "date": "2026-12-31T13:43:19.119Z"
+      "date": "2026-12-31T22:59:45.396Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR373969",
@@ -32,7 +472,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Ireland---Dublin/Senior-Manager--Software-Engineering_JR373969",
       "description": "",
-      "date": "2026-12-31T13:43:19.119Z"
+      "date": "2026-12-31T22:59:45.396Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR368921",
@@ -43,7 +483,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Sr-Infrastructure-Engineer_JR368921",
       "description": "",
-      "date": "2026-12-30T13:43:19.119Z"
+      "date": "2026-12-30T22:59:45.396Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR373810",
@@ -54,7 +494,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/New-York---New-York/Enterprise-Account-Executive---Listen-Labs_JR373810",
       "description": "",
-      "date": "2026-12-30T13:43:19.119Z"
+      "date": "2026-12-30T22:59:45.396Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR372222",
@@ -65,7 +505,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Illinois---Chicago/REWS-Data-Insights-Manager_JR372222",
       "description": "",
-      "date": "2026-12-30T13:43:19.119Z"
+      "date": "2026-12-30T22:59:45.396Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR357622",
@@ -76,7 +516,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineering-SMTS_JR357622",
       "description": "",
-      "date": "2026-12-30T13:43:19.119Z"
+      "date": "2026-12-30T22:59:45.396Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR373274",
@@ -87,7 +527,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineer-SMTS_JR373274",
       "description": "",
-      "date": "2026-12-30T13:43:19.119Z"
+      "date": "2026-12-30T22:59:45.396Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR372393",
@@ -98,7 +538,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Colorado---Denver/Customer-Success-Manager--Contentful_JR372393",
       "description": "",
-      "date": "2026-12-30T13:43:19.119Z"
+      "date": "2026-12-30T22:59:45.396Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR373889",
@@ -109,7 +549,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/New-York---Remote/Customer-Success-Manager--Senior-Manager_JR373889",
       "description": "",
-      "date": "2026-12-30T13:43:19.119Z"
+      "date": "2026-12-30T22:59:45.396Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR373972",
@@ -120,7 +560,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Illinois---Chicago/Account-Executive--Small-Business--Non-Profit_JR373972",
       "description": "",
-      "date": "2026-12-30T13:43:19.119Z"
+      "date": "2026-12-30T22:59:45.396Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR368008",
@@ -131,7 +571,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Georgia---Atlanta/Senior-Software-Engineer--Data-Ingestion_JR368008-1",
       "description": "",
-      "date": "2026-12-30T13:43:19.119Z"
+      "date": "2026-12-30T22:59:45.396Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR365639",
@@ -142,7 +582,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Senior-Software-Engineer--Data-Infrastructure_JR365639-1",
       "description": "",
-      "date": "2026-12-30T13:43:19.119Z"
+      "date": "2026-12-30T22:59:45.396Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR317953",
@@ -153,7 +593,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/New-York---New-York/Solution-Engineer--Pre-Sales----All-Levels_JR317953",
       "description": "",
-      "date": "2026-12-30T13:43:19.119Z"
+      "date": "2026-12-30T22:59:45.396Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR373114",
@@ -164,7 +604,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Senior-Corporate-Counsel--Corporate---Securities_JR373114-1",
       "description": "",
-      "date": "2026-12-30T13:43:19.119Z"
+      "date": "2026-12-30T22:59:45.396Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR373868",
@@ -175,7 +615,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Israel---Tel-Aviv/Senior-Algorithm-Engineer--Optimization-Engineering_JR373868-1",
       "description": "",
-      "date": "2026-12-30T13:43:19.119Z"
+      "date": "2026-12-30T22:59:45.396Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR368314",
@@ -186,7 +626,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/LMTS---Lead-AI-ML-Engineer--LLM-Post-Training-_JR368314",
       "description": "",
-      "date": "2026-12-30T13:43:19.119Z"
+      "date": "2026-12-30T22:59:45.396Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR371733",
@@ -197,7 +637,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Finland---Espoo/Account-Executive---Public-Sector-Finland_JR371733",
       "description": "",
-      "date": "2026-12-30T13:43:19.119Z"
+      "date": "2026-12-30T22:59:45.396Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR343815",
@@ -208,7 +648,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/New-York---New-York-City-Metro---Remote/Qualified-Solution-Engineer_JR343815",
       "description": "",
-      "date": "2026-12-30T13:43:19.119Z"
+      "date": "2026-12-30T22:59:45.396Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR373923",
@@ -219,7 +659,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Portugal---Lisbon/Principal-Solution-Engineer_JR373923",
       "description": "",
-      "date": "2026-12-30T13:43:19.119Z"
+      "date": "2026-12-30T22:59:45.396Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR370176",
@@ -230,7 +670,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Washington---Bellevue/Security-GRC-Senior-Analyst_JR370176",
       "description": "",
-      "date": "2026-12-29T13:43:19.703Z"
+      "date": "2026-12-29T22:59:45.923Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR368394",
@@ -241,7 +681,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Executive-Assistant-Senior-Executive-Assistant_JR368394",
       "description": "",
-      "date": "2026-12-29T13:43:19.703Z"
+      "date": "2026-12-29T22:59:45.923Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR353085",
@@ -252,7 +692,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Product-Management--Enterprise-Security_JR353085",
       "description": "",
-      "date": "2026-12-29T13:43:19.703Z"
+      "date": "2026-12-29T22:59:45.923Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR371259",
@@ -263,7 +703,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Director--Technical-Consulting---FSC-Cloud-and--Financial-Services_JR371259",
       "description": "",
-      "date": "2026-12-29T13:43:19.703Z"
+      "date": "2026-12-29T22:59:45.923Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR373721",
@@ -274,7 +714,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Director--Revenue-Strategy_JR373721",
       "description": "",
-      "date": "2026-12-29T13:43:19.703Z"
+      "date": "2026-12-29T22:59:45.923Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR373289",
@@ -285,7 +725,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Qualified-Business-Development-Rep_JR373289",
       "description": "",
-      "date": "2026-12-29T13:43:19.703Z"
+      "date": "2026-12-29T22:59:45.923Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR371696",
@@ -296,7 +736,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Associate-Product-Designer--Slack--Early-Career-_JR371696",
       "description": "",
-      "date": "2026-12-29T13:43:19.703Z"
+      "date": "2026-12-29T22:59:45.923Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR370356",
@@ -307,7 +747,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Switzerland---Zurich/Solution-Engineer--Agentforce-Operations---Zurich---Geneva_JR370356",
       "description": "",
-      "date": "2026-12-29T13:43:19.703Z"
+      "date": "2026-12-29T22:59:45.923Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR373886",
@@ -318,7 +758,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/New-York---New-York/Chief-of-Staff_JR373886",
       "description": "",
-      "date": "2026-12-29T13:43:19.703Z"
+      "date": "2026-12-29T22:59:45.923Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR368069",
@@ -329,7 +769,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Sweden---Stockholm/Enterprise-AE--Data-Foundation---Stockholm_JR368069",
       "description": "",
-      "date": "2026-12-29T13:43:19.703Z"
+      "date": "2026-12-29T22:59:45.923Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR367749",
@@ -340,7 +780,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Sweden---Stockholm/Sr-Enterprise-AE---Data-Foundation---Sweden_JR367749",
       "description": "",
-      "date": "2026-12-29T13:43:19.703Z"
+      "date": "2026-12-29T22:59:45.923Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR372092",
@@ -351,7 +791,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Denmark---Copenhagen/Territory-Account-Executive----NGO-Mid-Market--DK---NOR-_JR372092",
       "description": "",
-      "date": "2026-12-29T13:43:19.703Z"
+      "date": "2026-12-29T22:59:45.923Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR338174",
@@ -362,7 +802,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Software-Engineering-LMTS_JR338174",
       "description": "",
-      "date": "2026-12-29T13:43:19.703Z"
+      "date": "2026-12-29T22:59:45.923Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR372098",
@@ -373,7 +813,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Switzerland---Lausanne/Named-Account-Executive--NGO-Nonprofit--Switzerland_JR372098-1",
       "description": "",
-      "date": "2026-12-29T13:43:19.703Z"
+      "date": "2026-12-29T22:59:45.923Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR373877",
@@ -384,7 +824,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Norway---Oslo/Sr-Account-Executive---Retail---FMCG---Oslo_JR373877",
       "description": "",
-      "date": "2026-12-29T13:43:19.703Z"
+      "date": "2026-12-29T22:59:45.923Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR373318",
@@ -395,7 +835,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Principal-Product-Designer--3rd-Party-Connections---Productivity_JR373318",
       "description": "",
-      "date": "2026-12-28T13:43:19.703Z"
+      "date": "2026-12-28T22:59:45.923Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR371338",
@@ -406,7 +846,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Illinois---Chicago/Sales-Development-Representative--Nonprofit--Early-Career-_JR371338-1",
       "description": "",
-      "date": "2026-12-28T13:43:19.703Z"
+      "date": "2026-12-28T22:59:45.923Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR362155",
@@ -417,7 +857,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Staff-iOS-Developer-Experience-Engineer---Slack_JR362155-1",
       "description": "",
-      "date": "2026-12-28T13:43:19.703Z"
+      "date": "2026-12-28T22:59:45.923Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR368713",
@@ -428,7 +868,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Illinois---Chicago/REWS-Tech-Workplace-Manager_JR368713",
       "description": "",
-      "date": "2026-12-28T13:43:19.703Z"
+      "date": "2026-12-28T22:59:45.923Z"
     },
     {
       "id": "wd-salesforce-External_Career_Site-JR347430",
@@ -439,7 +879,7 @@
       "tags": [],
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Illinois---Chicago/Business-Development-Associate_JR347430-1",
       "description": "",
-      "date": "2026-12-28T13:43:19.703Z"
+      "date": "2026-12-28T22:59:45.923Z"
     }
   ]
 }
